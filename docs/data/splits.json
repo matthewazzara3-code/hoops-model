@@ -1,848 +1,58 @@
 {
- "updated": "2026-11-28T17:06:31.363253-05:00",
+ "updated": "2026-11-28T22:00:14.850650-05:00",
  "error": null,
  "games": [
-  {
-   "event_id": "35099423",
-   "away": "Drake",
-   "home": "North Dakota State",
-   "when": "Sat 11/28 \u00b7 6:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "North Dakota State",
-      "odds": 170,
-      "handle": 33,
-      "bets": 25,
-      "model_agrees": true
-     },
-     {
-      "label": "Drake",
-      "odds": -205,
-      "handle": 67,
-      "bets": 75,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Drake -4.5",
-      "odds": -104,
-      "handle": 20,
-      "bets": 47,
-      "model_agrees": "False"
-     },
-     {
-      "label": "North Dakota State +4.5",
-      "odds": -116,
-      "handle": 80,
-      "bets": 53,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 141.5",
-      "odds": -115,
-      "handle": 98,
-      "bets": 57,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 141.5",
-      "odds": -105,
-      "handle": 2,
-      "bets": 43,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401927367",
-   "model": {
-    "margin": -0.01,
-    "total": 145.19,
-    "home_spread": 0.0
-   }
-  },
-  {
-   "event_id": "35099425",
-   "away": "VMI",
-   "home": "Richmond",
-   "when": "Sat 11/28 \u00b7 6:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Richmond",
-      "odds": -1450,
-      "handle": 78,
-      "bets": 98,
-      "model_agrees": true
-     },
-     {
-      "label": "VMI",
-      "odds": 850,
-      "handle": 22,
-      "bets": 2,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Richmond -14.5",
-      "odds": -118,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "True"
-     },
-     {
-      "label": "VMI +14.5",
-      "odds": -102,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 149.5",
-      "odds": -109,
-      "handle": 3,
-      "bets": 20,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 149.5",
-      "odds": -111,
-      "handle": 97,
-      "bets": 80,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401911242",
-   "model": {
-    "margin": 18.3,
-    "total": 152.26,
-    "home_spread": -18.5
-   }
-  },
-  {
-   "event_id": "35099424",
-   "away": "South Alabama",
-   "home": "South Dakota State",
-   "when": "Sat 11/28 \u00b7 6:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "South Dakota State",
-      "odds": -122,
-      "handle": 19,
-      "bets": 59,
-      "model_agrees": true
-     },
-     {
-      "label": "South Alabama",
-      "odds": 102,
-      "handle": 81,
-      "bets": 41,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "South Dakota State -1.5",
-      "odds": -109,
-      "handle": 100,
-      "bets": 57,
-      "model_agrees": "True"
-     },
-     {
-      "label": "South Alabama +1.5",
-      "odds": -111,
-      "handle": 0,
-      "bets": 43,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 137.5",
-      "odds": -116,
-      "handle": 5,
-      "bets": 43,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 137.5",
-      "odds": -104,
-      "handle": 95,
-      "bets": 57,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401929413",
-   "model": {
-    "margin": 4.85,
-    "total": 143.78,
-    "home_spread": -5.0
-   }
-  },
-  {
-   "event_id": "35099422",
-   "away": "Bucknell",
-   "home": "Pennsylvania",
-   "when": "Sat 11/28 \u00b7 6:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Pennsylvania",
-      "odds": -1350,
-      "handle": 100,
-      "bets": 96,
-      "model_agrees": false
-     },
-     {
-      "label": "Bucknell",
-      "odds": 800,
-      "handle": 0,
-      "bets": 4,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Pennsylvania -14.5",
-      "odds": -105,
-      "handle": 99,
-      "bets": 60,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Bucknell +14.5",
-      "odds": -116,
-      "handle": 1,
-      "bets": 40,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 147.5",
-      "odds": -110,
-      "handle": 61,
-      "bets": 25,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 147.5",
-      "odds": -110,
-      "handle": 39,
-      "bets": 75,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401921186",
-   "model": {
-    "margin": 14.67,
-    "total": 152.46,
-    "home_spread": -14.5
-   }
-  },
-  {
-   "event_id": "35099430",
-   "away": "Saint Josephs",
-   "home": "Monmouth",
-   "when": "Sat 11/28 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Monmouth",
-      "odds": 164,
-      "handle": 0,
-      "bets": 9,
-      "model_agrees": true
-     },
-     {
-      "label": "Saint Josephs",
-      "odds": -198,
-      "handle": 100,
-      "bets": 91,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Saint Josephs -4.5",
-      "odds": -112,
-      "handle": 86,
-      "bets": 73,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Monmouth +4.5",
-      "odds": -108,
-      "handle": 14,
-      "bets": 27,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 147.5",
-      "odds": -106,
-      "handle": 37,
-      "bets": 60,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 147.5",
-      "odds": -114,
-      "handle": 63,
-      "bets": 40,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401920197",
-   "model": {
-    "margin": -3.05,
-    "total": 144.01,
-    "home_spread": 3.0
-   }
-  },
-  {
-   "event_id": "35099426",
-   "away": "Bethune-Cookman",
-   "home": "San Francisco",
-   "when": "Sat 11/28 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "San Francisco",
-      "odds": -535,
-      "handle": 78,
-      "bets": 96,
-      "model_agrees": false
-     },
-     {
-      "label": "Bethune-Cookman",
-      "odds": 400,
-      "handle": 22,
-      "bets": 4,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "San Francisco -9.5",
-      "odds": -112,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Bethune-Cookman +9.5",
-      "odds": -108,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 146.5",
-      "odds": -116,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 146.5",
-      "odds": -105,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401921065",
-   "model": {
-    "margin": 5.79,
-    "total": 153.4,
-    "home_spread": -6.0
-   }
-  },
-  {
-   "event_id": "35099428",
-   "away": "Portland State",
-   "home": "Southern Illinois",
-   "when": "Sat 11/28 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Southern Illinois",
-      "odds": -270,
-      "handle": 100,
-      "bets": 96,
-      "model_agrees": false
-     },
-     {
-      "label": "Portland State",
-      "odds": 220,
-      "handle": 0,
-      "bets": 4,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Southern Illinois -6.5",
-      "odds": -110,
-      "handle": 65,
-      "bets": 79,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Portland State +6.5",
-      "odds": -110,
-      "handle": 35,
-      "bets": 21,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 155.5",
-      "odds": -105,
-      "handle": 52,
-      "bets": 29,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 155.5",
-      "odds": -115,
-      "handle": 48,
-      "bets": 71,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401920954",
-   "model": {
-    "margin": 3.07,
-    "total": 154.65,
-    "home_spread": -3.0
-   }
-  },
-  {
-   "event_id": "35099429",
-   "away": "Rider",
-   "home": "Army",
-   "when": "Sat 11/28 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Army",
-      "odds": -345,
-      "handle": 51,
-      "bets": 94,
-      "model_agrees": true
-     },
-     {
-      "label": "Rider",
-      "odds": 275,
-      "handle": 49,
-      "bets": 6,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Army -6.5",
-      "odds": -112,
-      "handle": 94,
-      "bets": 50,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Rider +6.5",
-      "odds": -108,
-      "handle": 6,
-      "bets": 50,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 135.5",
-      "odds": -109,
-      "handle": 100,
-      "bets": 83,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 135.5",
-      "odds": -111,
-      "handle": 0,
-      "bets": 17,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401912232",
-   "model": {
-    "margin": 14.45,
-    "total": 140.86,
-    "home_spread": -14.5
-   }
-  },
-  {
-   "event_id": "35099431",
-   "away": "Utah Tech",
-   "home": "Santa Clara",
-   "when": "Sat 11/28 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Santa Clara",
-      "odds": -2400,
-      "handle": 100,
-      "bets": 97,
-      "model_agrees": false
-     },
-     {
-      "label": "Utah Tech",
-      "odds": 1200,
-      "handle": 0,
-      "bets": 3,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Santa Clara -16.5",
-      "odds": -115,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Utah Tech +16.5",
-      "odds": -105,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 165.5",
-      "odds": -108,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 165.5",
-      "odds": -112,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401917550",
-   "model": {
-    "margin": 12.23,
-    "total": 167.31,
-    "home_spread": -12.0
-   }
-  },
-  {
-   "event_id": "35099427",
-   "away": "Morehead State",
-   "home": "Charleston Southern",
-   "when": "Sat 11/28 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Charleston Southern",
-      "odds": -155,
-      "handle": 66,
-      "bets": 48,
-      "model_agrees": true
-     },
-     {
-      "label": "Morehead State",
-      "odds": 130,
-      "handle": 34,
-      "bets": 52,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Charleston Southern -3.5",
-      "odds": -108,
-      "handle": 98,
-      "bets": 40,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Morehead State +3.5",
-      "odds": -112,
-      "handle": 2,
-      "bets": 60,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 150.5",
-      "odds": -111,
-      "handle": 100,
-      "bets": 71,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 150.5",
-      "odds": -108,
-      "handle": 0,
-      "bets": 29,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401911381",
-   "model": {
-    "margin": 7.62,
-    "total": 146.61,
-    "home_spread": -7.5
-   }
-  },
-  {
-   "event_id": "35099432",
-   "away": "South Carolina State",
-   "home": "Duquesne",
-   "when": "Sat 11/28 \u00b7 7:30 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Duquesne",
-      "odds": -2100,
-      "handle": 57,
-      "bets": 89,
-      "model_agrees": false
-     },
-     {
-      "label": "South Carolina State",
-      "odds": 1100,
-      "handle": 43,
-      "bets": 11,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Duquesne -17.5",
-      "odds": -105,
-      "handle": 3,
-      "bets": 67,
-      "model_agrees": "False"
-     },
-     {
-      "label": "South Carolina State +17.5",
-      "odds": -115,
-      "handle": 97,
-      "bets": 33,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 141.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 141.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401925783",
-   "model": {
-    "margin": 11.05,
-    "total": 143.32,
-    "home_spread": -11.0
-   }
-  },
-  {
-   "event_id": "35099433",
-   "away": "California",
-   "home": "Minnesota",
-   "when": "Sat 11/28 \u00b7 8:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Minnesota",
-      "odds": -278,
-      "handle": 99,
-      "bets": 97,
-      "model_agrees": true
-     },
-     {
-      "label": "California",
-      "odds": 225,
-      "handle": 1,
-      "bets": 3,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Minnesota -6.5",
-      "odds": -107,
-      "handle": 92,
-      "bets": 73,
-      "model_agrees": "True"
-     },
-     {
-      "label": "California +6.5",
-      "odds": -113,
-      "handle": 8,
-      "bets": 27,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 143.5",
-      "odds": -106,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 143.5",
-      "odds": -114,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401916308",
-   "model": {
-    "margin": 6.91,
-    "total": 143.34,
-    "home_spread": -7.0
-   }
-  },
-  {
-   "event_id": "35099434",
-   "away": "Stonehill",
-   "home": "Notre Dame",
-   "when": "Sat 11/28 \u00b7 8:00 PM ET",
-   "markets": {
-    "spread": [
-     {
-      "label": "Notre Dame -29.5",
-      "odds": -111,
-      "handle": 67,
-      "bets": 75,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Stonehill +29.5",
-      "odds": -109,
-      "handle": 33,
-      "bets": 25,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 149.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 63,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 149.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 38,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401919851",
-   "model": {
-    "margin": 28.32,
-    "total": 160.42,
-    "home_spread": -28.5
-   }
-  },
   {
    "event_id": "35099435",
    "away": "Loyola Marymount",
    "home": "UC San Diego",
-   "when": "Sat 11/28 \u00b7 10:00 PM ET",
+   "when": "Sat 11/28 \u00b7 10:05 PM ET",
    "markets": {
     "moneyline": [
      {
       "label": "UC San Diego",
-      "odds": -130,
-      "handle": 57,
-      "bets": 41,
+      "odds": -135,
+      "handle": 50,
+      "bets": 39,
       "model_agrees": false
      },
      {
       "label": "Loyola Marymount",
-      "odds": 110,
-      "handle": 43,
-      "bets": 59,
+      "odds": 114,
+      "handle": 50,
+      "bets": 61,
       "model_agrees": true
      }
     ],
     "spread": [
      {
-      "label": "UC San Diego -1.5",
-      "odds": -113,
-      "handle": 90,
-      "bets": 50,
+      "label": "UC San Diego -2.5",
+      "odds": -107,
+      "handle": 99,
+      "bets": 61,
       "model_agrees": "False"
      },
      {
-      "label": "Loyola Marymount +1.5",
-      "odds": -107,
-      "handle": 10,
-      "bets": 50,
+      "label": "Loyola Marymount +2.5",
+      "odds": -113,
+      "handle": 1,
+      "bets": 39,
       "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 153.5",
-      "odds": -106,
-      "handle": 14,
-      "bets": 67,
+      "odds": -108,
+      "handle": 99,
+      "bets": 52,
       "model_agrees": "True"
      },
      {
       "label": "Under 153.5",
-      "odds": -114,
-      "handle": 86,
-      "bets": 33,
+      "odds": -112,
+      "handle": 1,
+      "bets": 48,
       "model_agrees": "False"
      }
     ]
@@ -864,42 +74,42 @@
      {
       "label": "Louisville",
       "odds": -238,
-      "handle": 71,
-      "bets": 91
+      "handle": 20,
+      "bets": 76
      },
      {
       "label": "Creighton",
       "odds": 195,
-      "handle": 29,
-      "bets": 9
+      "handle": 80,
+      "bets": 24
      }
     ],
     "spread": [
      {
       "label": "Louisville -6.5",
-      "odds": -115,
-      "handle": 38,
-      "bets": 48
+      "odds": -108,
+      "handle": 43,
+      "bets": 47
      },
      {
       "label": "Creighton +6.5",
-      "odds": -105,
-      "handle": 62,
-      "bets": 52
+      "odds": -112,
+      "handle": 57,
+      "bets": 53
      }
     ],
     "total": [
      {
       "label": "Over 158.5",
       "odds": -110,
-      "handle": 98,
-      "bets": 73
+      "handle": 83,
+      "bets": 63
      },
      {
       "label": "Under 158.5",
       "odds": -110,
-      "handle": 2,
-      "bets": 27
+      "handle": 17,
+      "bets": 38
      }
     ]
    },

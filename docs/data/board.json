@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "2026-11-28T22:12:45.947189-05:00",
+ "updated": "2026-11-29T02:07:04.752092-05:00",
  "games": [
   {
    "id": "401920890",
@@ -369,7 +369,16 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "spread": {
+     "home": 0,
+     "away": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -422,7 +431,19 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": -48,
+     "away": 48
+    },
+    "spread": {
+     "home": 0
+    },
+    "total": {
+     "over": -33,
+     "under": 33
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1323,7 +1344,16 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1535,7 +1565,16 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": -46,
+     "away": 46
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1800,7 +1839,18 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": -49
+    },
+    "spread": {
+     "home": -41
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -2065,7 +2115,15 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -2118,7 +2176,15 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "spread": {
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -2860,7 +2926,15 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -3259,7 +3333,20 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "spread": {
+     "home": 40,
+     "away": -40
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": [
     "401927367-moneyline"
@@ -3898,7 +3985,16 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": [
     "401920954-moneyline"
@@ -4380,7 +4476,19 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "spread": {
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": [
     "401911381-spread",
@@ -4507,125 +4615,6 @@
    "picks": [
     "401925783-spread"
    ]
-  },
-  {
-   "id": "401916308",
-   "date": "2026-11-29T01:00Z",
-   "neutral": true,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "135",
-    "name": "Minnesota Golden Gophers",
-    "short": "Minnesota",
-    "abbr": "MINN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-    "score": 54,
-    "rank": null
-   },
-   "away": {
-    "id": "25",
-    "name": "California Golden Bears",
-    "short": "California",
-    "abbr": "CAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
-    "score": 66,
-    "rank": null
-   },
-   "odds": {
-    "provider": "DraftKings",
-    "home_spread": -6.5,
-    "home_spread_odds": -107.0,
-    "away_spread_odds": -113.0,
-    "total": 143.5,
-    "over_odds": -106.0,
-    "under_odds": -114.0,
-    "home_ml": -278.0,
-    "away_ml": 225.0
-   },
-   "open": {
-    "home_spread": -6.5,
-    "total": 143.5,
-    "home_ml": -278.0,
-    "away_ml": 225.0
-   },
-   "tv": "BTN",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 75.1,
-     "away_pts": 68.2,
-     "margin": 6.91,
-     "total": 143.34,
-     "pace": 67.1,
-     "home_spread": -7.0,
-     "home_win": 0.714,
-     "home_ml": -249,
-     "away_ml": 249
-    },
-    "known": true,
-    "games_played": [
-     7,
-     7
-    ],
-    "markets": {
-     "spread": {
-      "edge": 0.41,
-      "home": {
-       "line": -6.5,
-       "odds": -107.0,
-       "p": 0.504,
-       "ev": -0.025
-      },
-      "away": {
-       "line": 6.5,
-       "odds": -113.0,
-       "p": 0.496,
-       "ev": -0.065
-      }
-     },
-     "total": {
-      "edge": -0.16,
-      "over": {
-       "line": 143.5,
-       "odds": -106.0,
-       "p": 0.499,
-       "ev": -0.03
-      },
-      "under": {
-       "line": 143.5,
-       "odds": -114.0,
-       "p": 0.501,
-       "ev": -0.059
-      }
-     },
-     "moneyline": {
-      "edge": 0.009,
-      "home": {
-       "odds": -278.0,
-       "p": 0.706,
-       "ev": -0.041
-      },
-      "away": {
-       "odds": 225.0,
-       "p": 0.294,
-       "ev": -0.043
-      }
-     }
-    },
-    "blend": {
-     "margin": 6.62,
-     "total": 143.45,
-     "home_spread": -6.5,
-     "home_win": 0.706,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
   },
   {
    "id": "401919851",
@@ -4789,20 +4778,139 @@
    "picks": []
   },
   {
+   "id": "401916308",
+   "date": "2026-11-29T01:00Z",
+   "neutral": true,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "135",
+    "name": "Minnesota Golden Gophers",
+    "short": "Minnesota",
+    "abbr": "MINN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "score": 54,
+    "rank": null
+   },
+   "away": {
+    "id": "25",
+    "name": "California Golden Bears",
+    "short": "California",
+    "abbr": "CAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+    "score": 66,
+    "rank": null
+   },
+   "odds": {
+    "provider": "DraftKings",
+    "home_spread": -6.5,
+    "home_spread_odds": -107.0,
+    "away_spread_odds": -113.0,
+    "total": 143.5,
+    "over_odds": -106.0,
+    "under_odds": -114.0,
+    "home_ml": -278.0,
+    "away_ml": 225.0
+   },
+   "open": {
+    "home_spread": -6.5,
+    "total": 143.5,
+    "home_ml": -278.0,
+    "away_ml": 225.0
+   },
+   "tv": "BTN",
+   "odds_closed": true,
+   "eval": {
+    "model": {
+     "home_pts": 75.1,
+     "away_pts": 68.2,
+     "margin": 6.91,
+     "total": 143.34,
+     "pace": 67.1,
+     "home_spread": -7.0,
+     "home_win": 0.714,
+     "home_ml": -249,
+     "away_ml": 249
+    },
+    "known": true,
+    "games_played": [
+     7,
+     7
+    ],
+    "markets": {
+     "spread": {
+      "edge": 0.41,
+      "home": {
+       "line": -6.5,
+       "odds": -107.0,
+       "p": 0.504,
+       "ev": -0.025
+      },
+      "away": {
+       "line": 6.5,
+       "odds": -113.0,
+       "p": 0.496,
+       "ev": -0.065
+      }
+     },
+     "total": {
+      "edge": -0.16,
+      "over": {
+       "line": 143.5,
+       "odds": -106.0,
+       "p": 0.499,
+       "ev": -0.03
+      },
+      "under": {
+       "line": 143.5,
+       "odds": -114.0,
+       "p": 0.501,
+       "ev": -0.059
+      }
+     },
+     "moneyline": {
+      "edge": 0.009,
+      "home": {
+       "odds": -278.0,
+       "p": 0.706,
+       "ev": -0.041
+      },
+      "away": {
+       "odds": 225.0,
+       "p": 0.294,
+       "ev": -0.043
+      }
+     }
+    },
+    "blend": {
+     "margin": 6.62,
+     "total": 143.45,
+     "home_spread": -6.5,
+     "home_win": 0.706,
+     "weight": 0.7
+    }
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
    "id": "401917551",
    "date": "2026-11-29T03:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "15:45 - 1st",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "28",
     "name": "UC San Diego Tritons",
     "short": "UC San Diego",
     "abbr": "UCSD",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
-    "score": 5,
+    "score": 84,
     "rank": null
    },
    "away": {
@@ -4811,7 +4919,7 @@
     "short": "LMU",
     "abbr": "LMU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
-    "score": 7,
+    "score": 77,
     "rank": null
    },
    "odds": {
@@ -4912,16 +5020,16 @@
    "date": "2026-11-29T03:30Z",
    "neutral": true,
    "conf": false,
-   "state": "pre",
-   "detail": "11/28 - 10:30 PM EST",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "156",
     "name": "Creighton Bluejays",
     "short": "Creighton",
     "abbr": "CREI",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
-    "score": 0,
+    "score": 69,
     "rank": null
    },
    "away": {
@@ -4930,7 +5038,7 @@
     "short": "Louisville",
     "abbr": "LOU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-    "score": 0,
+    "score": 96,
     "rank": 25
    },
    "odds": {
@@ -4945,12 +5053,13 @@
     "away_ml": -238.0
    },
    "open": {
-    "home_spread": -3.5,
-    "total": 157.5,
-    "home_ml": 130.0,
-    "away_ml": -155.0
+    "home_spread": 6.5,
+    "total": 158.5,
+    "home_ml": 195.0,
+    "away_ml": -238.0
    },
    "tv": "ESPN",
+   "odds_closed": true,
    "eval": {
     "model": {
      "home_pts": 78.0,
@@ -5022,22 +5131,7 @@
     }
    },
    "sharp": {},
-   "passes": [
-    {
-     "market": "spread",
-     "side": "home",
-     "line": 6.5,
-     "odds": -112.0,
-     "p": 0.544,
-     "ev": 0.03,
-     "edge": 4.51,
-     "label": "Creighton +6.5",
-     "blend_line": 5.2,
-     "sharp": null,
-     "moved": 10.0,
-     "reason": "DK line moved 10.0 pts against it"
-    }
-   ],
+   "passes": [],
    "picks": []
   }
  ]

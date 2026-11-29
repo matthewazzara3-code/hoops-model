@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:07:04.752092-05:00",
+ "updated": "2026-11-29T02:55:08.297812-05:00",
  "error": null,
  "games": [
   {
@@ -12,15 +12,15 @@
      {
       "label": "Colgate",
       "odds": -122,
-      "handle": 81,
-      "bets": 50,
+      "handle": 2,
+      "bets": 29,
       "model_agrees": null
      },
      {
       "label": "Merrimack",
       "odds": 102,
-      "handle": 19,
-      "bets": 50,
+      "handle": 98,
+      "bets": 71,
       "model_agrees": null
      }
     ],
@@ -89,13 +89,13 @@
       "label": "Maine -2.5",
       "odds": -108,
       "handle": 100,
-      "bets": 57
+      "bets": 63
      },
      {
       "label": "Niagara +2.5",
       "odds": -111,
       "handle": 0,
-      "bets": 43
+      "bets": 38
      }
     ],
     "total": [
@@ -231,13 +231,13 @@
       "label": "UMass Lowell -1.5",
       "odds": -116,
       "handle": 100,
-      "bets": 78
+      "bets": 80
      },
      {
       "label": "Radford +1.5",
       "odds": -104,
       "handle": 0,
-      "bets": 22
+      "bets": 20
      }
     ],
     "total": [
@@ -320,14 +320,14 @@
      {
       "label": "Florida Atlantic",
       "odds": 110,
-      "handle": 16,
-      "bets": 19
+      "handle": 99,
+      "bets": 22
      },
      {
       "label": "Davidson",
       "odds": -130,
-      "handle": 84,
-      "bets": 81
+      "handle": 1,
+      "bets": 78
      }
     ],
     "spread": [
@@ -373,14 +373,14 @@
       "label": "New Mexico",
       "odds": 105,
       "handle": 70,
-      "bets": 21,
+      "bets": 20,
       "model_agrees": null
      },
      {
       "label": "Utah State",
       "odds": -125,
       "handle": 30,
-      "bets": 79,
+      "bets": 80,
       "model_agrees": null
      }
     ],
@@ -402,15 +402,15 @@
     ],
     "total": [
      {
-      "label": "Over 163.5",
-      "odds": -109,
+      "label": "Over 162.5",
+      "odds": -116,
       "handle": 100,
       "bets": 100,
       "model_agrees": null
      },
      {
-      "label": "Under 163.5",
-      "odds": -111,
+      "label": "Under 162.5",
+      "odds": -105,
       "handle": 0,
       "bets": 0,
       "model_agrees": null
@@ -423,6 +423,58 @@
     "total": 148.64,
     "home_spread": 0.0
    }
+  },
+  {
+   "event_id": "35105695",
+   "away": "North Dakota",
+   "home": "Green Bay",
+   "when": "Sun 11/29 \u00b7 2:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Green Bay",
+      "odds": -485,
+      "handle": 9,
+      "bets": 89
+     },
+     {
+      "label": "North Dakota",
+      "odds": 370,
+      "handle": 91,
+      "bets": 11
+     }
+    ],
+    "spread": [
+     {
+      "label": "Green Bay -9.5",
+      "odds": -112,
+      "handle": 18,
+      "bets": 33
+     },
+     {
+      "label": "North Dakota +9.5",
+      "odds": -108,
+      "handle": 82,
+      "bets": 67
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 148.5",
+      "odds": -114,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 148.5",
+      "odds": -106,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
   },
   {
    "event_id": "35105689",
@@ -477,58 +529,6 @@
    "model": null
   },
   {
-   "event_id": "35105695",
-   "away": "North Dakota",
-   "home": "Green Bay",
-   "when": "Sun 11/29 \u00b7 2:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Green Bay",
-      "odds": -485,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "North Dakota",
-      "odds": 370,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Green Bay -9.5",
-      "odds": -112,
-      "handle": 100,
-      "bets": 50
-     },
-     {
-      "label": "North Dakota +9.5",
-      "odds": -108,
-      "handle": 0,
-      "bets": 50
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 148.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 148.5",
-      "odds": -106,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
    "event_id": "35105693",
    "away": "NJIT",
    "home": "Sacred Heart",
@@ -560,6 +560,58 @@
       "odds": -110,
       "handle": 100,
       "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35105696",
+   "away": "Quinnipiac",
+   "home": "Yale",
+   "when": "Sun 11/29 \u00b7 2:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Yale",
+      "odds": -535,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Quinnipiac",
+      "odds": 400,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Yale -9.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Quinnipiac +9.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 140.5",
+      "odds": -111,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 140.5",
+      "odds": -109,
+      "handle": 0,
+      "bets": 0
      }
     ]
    },
@@ -611,58 +663,6 @@
     "total": 146.61,
     "home_spread": -7.5
    }
-  },
-  {
-   "event_id": "35105696",
-   "away": "Quinnipiac",
-   "home": "Yale",
-   "when": "Sun 11/29 \u00b7 2:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Yale",
-      "odds": -535,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Quinnipiac",
-      "odds": 400,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Yale -9.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Quinnipiac +9.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 141.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 141.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
   },
   {
    "event_id": "35105692",
@@ -738,14 +738,14 @@
     ],
     "total": [
      {
-      "label": "Over 169.5",
-      "odds": -110,
+      "label": "Over 170.5",
+      "odds": -109,
       "handle": 0,
       "bets": 0
      },
      {
-      "label": "Under 169.5",
-      "odds": -110,
+      "label": "Under 170.5",
+      "odds": -111,
       "handle": 100,
       "bets": 100
      }
@@ -1011,30 +1011,6 @@
    "model": null
   },
   {
-   "event_id": "35105707",
-   "away": "West Florida",
-   "home": "Florida State",
-   "when": "Sun 11/29 \u00b7 3:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Florida State",
-      "odds": -50000,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "West Florida",
-      "odds": 4000,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
    "event_id": "35105708",
    "away": "Western Carolina",
    "home": "Charlotte",
@@ -1056,14 +1032,38 @@
     ],
     "total": [
      {
-      "label": "Over 145.5",
-      "odds": -114,
+      "label": "Over 146.5",
+      "odds": -108,
       "handle": 100,
       "bets": 100
      },
      {
-      "label": "Under 145.5",
-      "odds": -106,
+      "label": "Under 146.5",
+      "odds": -111,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35105707",
+   "away": "West Florida",
+   "home": "Florida State",
+   "when": "Sun 11/29 \u00b7 3:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Florida State",
+      "odds": -50000,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "West Florida",
+      "odds": 4000,
       "handle": 0,
       "bets": 0
      }
@@ -1151,13 +1151,13 @@
     "moneyline": [
      {
       "label": "Saint Louis",
-      "odds": -218,
+      "odds": -205,
       "handle": 100,
       "bets": 100
      },
      {
       "label": "South Florida",
-      "odds": 180,
+      "odds": 170,
       "handle": 0,
       "bets": 0
      }
@@ -1279,44 +1279,6 @@
    "model": null
   },
   {
-   "event_id": "35105718",
-   "away": "UTSA",
-   "home": "SIU Edwardsville",
-   "when": "Sun 11/29 \u00b7 4:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "SIU Edwardsville",
-      "odds": -112,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "UTSA",
-      "odds": -108,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 143.5",
-      "odds": -106,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Under 143.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
    "event_id": "35105710",
    "away": "Grambling",
    "home": "Southern Miss",
@@ -1401,113 +1363,35 @@
    }
   },
   {
-   "event_id": "35105716",
-   "away": "Queens NC",
-   "home": "Houston",
-   "when": "Sun 11/29 \u00b7 4:00 PM ET",
-   "markets": {
-    "spread": [
-     {
-      "label": "Houston -36.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": null
-     },
-     {
-      "label": "Queens NC +36.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": null
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 155.5",
-      "odds": -107,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": null
-     },
-     {
-      "label": "Under 155.5",
-      "odds": -113,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": null
-     }
-    ]
-   },
-   "espn_id": "401928797",
-   "model": {
-    "margin": 35.43,
-    "total": 154.24,
-    "home_spread": -35.5
-   }
-  },
-  {
-   "event_id": "35105717",
-   "away": "Tarleton State",
-   "home": "Texas Southern",
+   "event_id": "35105718",
+   "away": "UTSA",
+   "home": "SIU Edwardsville",
    "when": "Sun 11/29 \u00b7 4:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Texas Southern",
-      "odds": 185,
-      "handle": 4,
-      "bets": 50,
-      "model_agrees": null
+      "label": "SIU Edwardsville",
+      "odds": -112,
+      "handle": 100,
+      "bets": 100
      },
      {
-      "label": "Tarleton State",
-      "odds": -225,
-      "handle": 96,
-      "bets": 50,
-      "model_agrees": null
+      "label": "UTSA",
+      "odds": -108,
+      "handle": 0,
+      "bets": 0
      }
     ],
     "total": [
      {
-      "label": "Over 152.5",
-      "odds": -108,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": null
-     },
-     {
-      "label": "Under 152.5",
-      "odds": -112,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": null
-     }
-    ]
-   },
-   "espn_id": "401911031",
-   "model": {
-    "margin": 0.5,
-    "total": 139.37,
-    "home_spread": -0.5
-   }
-  },
-  {
-   "event_id": "35105712",
-   "away": "Iona",
-   "home": "Bryant",
-   "when": "Sun 11/29 \u00b7 4:00 PM ET",
-   "markets": {
-    "total": [
-     {
-      "label": "Over 126.5",
-      "odds": -108,
+      "label": "Over 143.5",
+      "odds": -106,
       "handle": 0,
       "bets": 0
      },
      {
-      "label": "Under 126.5",
-      "odds": -112,
+      "label": "Under 143.5",
+      "odds": -114,
       "handle": 100,
       "bets": 100
      }
@@ -1607,6 +1491,122 @@
     "total": 154.65,
     "home_spread": -3.0
    }
+  },
+  {
+   "event_id": "35105716",
+   "away": "Queens NC",
+   "home": "Houston",
+   "when": "Sun 11/29 \u00b7 4:00 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "Houston -36.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     },
+     {
+      "label": "Queens NC +36.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 155.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     },
+     {
+      "label": "Under 155.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401928797",
+   "model": {
+    "margin": 35.43,
+    "total": 154.24,
+    "home_spread": -35.5
+   }
+  },
+  {
+   "event_id": "35105717",
+   "away": "Tarleton State",
+   "home": "Texas Southern",
+   "when": "Sun 11/29 \u00b7 4:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Texas Southern",
+      "odds": 185,
+      "handle": 4,
+      "bets": 50,
+      "model_agrees": null
+     },
+     {
+      "label": "Tarleton State",
+      "odds": -225,
+      "handle": 96,
+      "bets": 50,
+      "model_agrees": null
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 152.5",
+      "odds": -108,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     },
+     {
+      "label": "Under 152.5",
+      "odds": -112,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401911031",
+   "model": {
+    "margin": 0.5,
+    "total": 139.37,
+    "home_spread": -0.5
+   }
+  },
+  {
+   "event_id": "35105712",
+   "away": "Iona",
+   "home": "Bryant",
+   "when": "Sun 11/29 \u00b7 4:00 PM ET",
+   "markets": {
+    "total": [
+     {
+      "label": "Over 126.5",
+      "odds": -108,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 126.5",
+      "odds": -112,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
   },
   {
    "event_id": "35105721",
@@ -1734,15 +1734,15 @@
      {
       "label": "North Texas -1.5",
       "odds": 107,
-      "handle": 90,
-      "bets": 50,
+      "handle": 79,
+      "bets": 33,
       "model_agrees": "True"
      },
      {
       "label": "Drake +1.5",
       "odds": -130,
-      "handle": 10,
-      "bets": 50,
+      "handle": 21,
+      "bets": 67,
       "model_agrees": "False"
      }
     ],

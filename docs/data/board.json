@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "2026-11-28T22:00:14.850650-05:00",
+ "updated": "2026-11-28T22:12:45.947189-05:00",
  "games": [
   {
    "id": "401920890",
@@ -4513,16 +4513,16 @@
    "date": "2026-11-29T01:00Z",
    "neutral": true,
    "conf": false,
-   "state": "in",
-   "detail": "1:32 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "135",
     "name": "Minnesota Golden Gophers",
     "short": "Minnesota",
     "abbr": "MINN",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-    "score": 51,
+    "score": 54,
     "rank": null
    },
    "away": {
@@ -4531,7 +4531,7 @@
     "short": "California",
     "abbr": "CAL",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
-    "score": 62,
+    "score": 66,
     "rank": null
    },
    "odds": {
@@ -4793,8 +4793,8 @@
    "date": "2026-11-29T03:00Z",
    "neutral": false,
    "conf": false,
-   "state": "pre",
-   "detail": "11/28 - 10:00 PM EST",
+   "state": "in",
+   "detail": "15:45 - 1st",
    "completed": false,
    "home": {
     "id": "28",
@@ -4802,7 +4802,7 @@
     "short": "UC San Diego",
     "abbr": "UCSD",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
-    "score": 0,
+    "score": 5,
     "rank": null
    },
    "away": {
@@ -4811,7 +4811,7 @@
     "short": "LMU",
     "abbr": "LMU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
-    "score": 0,
+    "score": 7,
     "rank": null
    },
    "odds": {
@@ -4826,12 +4826,13 @@
     "away_ml": 114.0
    },
    "open": {
-    "home_spread": -2.5,
-    "total": 156.5,
-    "home_ml": -125.0,
-    "away_ml": 105.0
+    "home_spread": -1.5,
+    "total": 153.5,
+    "home_ml": -130.0,
+    "away_ml": 110.0
    },
    "tv": "ESPN+",
+   "odds_closed": true,
    "eval": {
     "model": {
      "home_pts": 79.0,
@@ -4902,50 +4903,8 @@
      "weight": 0.7
     }
    },
-   "sharp": {
-    "moneyline": {
-     "home": 11,
-     "away": -11
-    },
-    "spread": {
-     "home": 38,
-     "away": -38
-    },
-    "total": {
-     "over": 47,
-     "under": -47
-    }
-   },
-   "passes": [
-    {
-     "market": "spread",
-     "side": "away",
-     "line": 2.5,
-     "odds": -113.0,
-     "p": 0.551,
-     "ev": 0.039,
-     "edge": 5.34,
-     "label": "LMU +2.5",
-     "blend_line": 0.9,
-     "sharp": "opposed",
-     "moved": -0.0,
-     "reason": "Sharp money on the other side (handle beats bets by 38)"
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 153.5,
-     "odds": -108.0,
-     "p": 0.55,
-     "ev": 0.06,
-     "edge": 7.33,
-     "label": "Over 153.5",
-     "blend_line": 155.7,
-     "sharp": "agrees",
-     "moved": 3.0,
-     "reason": "DK line moved 3.0 pts against it"
-    }
-   ],
+   "sharp": {},
+   "passes": [],
    "picks": []
   },
   {
@@ -4975,7 +4934,7 @@
     "rank": 25
    },
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "home_spread": 6.5,
     "home_spread_odds": -112.0,
     "away_spread_odds": -108.0,

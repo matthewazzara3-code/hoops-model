@@ -1,5 +1,502 @@
 {
- "updated": "2026-11-29T23:06:50.099094-05:00",
+ "updated": "2026-11-30T02:55:33.010141-05:00",
  "error": null,
- "games": []
+ "games": [
+  {
+   "event_id": "35112194",
+   "away": "Rider",
+   "home": "UConn",
+   "when": "Mon 11/30 \u00b7 6:30 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "UConn -44.5",
+      "odds": -108,
+      "handle": 34,
+      "bets": 17
+     },
+     {
+      "label": "Rider +44.5",
+      "odds": -111,
+      "handle": 66,
+      "bets": 83
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 138.5",
+      "odds": -113,
+      "handle": 82,
+      "bets": 25
+     },
+     {
+      "label": "Under 138.5",
+      "odds": -107,
+      "handle": 18,
+      "bets": 75
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35112213",
+   "away": "Binghamton",
+   "home": "Fairleigh Dickinson",
+   "when": "Mon 11/30 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Fairleigh Dickinson",
+      "odds": -155,
+      "handle": 8,
+      "bets": 38
+     },
+     {
+      "label": "Binghamton",
+      "odds": 130,
+      "handle": 92,
+      "bets": 63
+     }
+    ],
+    "spread": [
+     {
+      "label": "Fairleigh Dickinson -3.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Binghamton +3.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 137.5",
+      "odds": -104,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 137.5",
+      "odds": -116,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35112214",
+   "away": "Florida A&M",
+   "home": "Kennesaw State",
+   "when": "Mon 11/30 \u00b7 7:00 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "Kennesaw State -25.5",
+      "odds": -117,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     },
+     {
+      "label": "Florida A&M +25.5",
+      "odds": -104,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 156.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     },
+     {
+      "label": "Under 156.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401922254",
+   "model": {
+    "margin": 15.2,
+    "total": 153.34,
+    "home_spread": -15.0
+   }
+  },
+  {
+   "event_id": "35112195",
+   "away": "SE Missouri State",
+   "home": "Wichita State",
+   "when": "Mon 11/30 \u00b7 7:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Wichita State",
+      "odds": -4000,
+      "handle": 1,
+      "bets": 60
+     },
+     {
+      "label": "SE Missouri State",
+      "odds": 1600,
+      "handle": 99,
+      "bets": 40
+     }
+    ],
+    "spread": [
+     {
+      "label": "Wichita State -19.5",
+      "odds": -112,
+      "handle": 100,
+      "bets": 57
+     },
+     {
+      "label": "SE Missouri State +19.5",
+      "odds": -108,
+      "handle": 0,
+      "bets": 43
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 150.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 150.5",
+      "odds": -111,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35112196",
+   "away": "Lindenwood",
+   "home": "Missouri State",
+   "when": "Mon 11/30 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Missouri State",
+      "odds": -355,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Lindenwood",
+      "odds": 280,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Missouri State -7.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Lindenwood +7.5",
+      "odds": -112,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 140.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 140.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35112198",
+   "away": "Washington State",
+   "home": "Murray State",
+   "when": "Mon 11/30 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Murray State",
+      "odds": -700,
+      "handle": 13,
+      "bets": 62,
+      "model_agrees": null
+     },
+     {
+      "label": "Washington State",
+      "odds": 500,
+      "handle": 87,
+      "bets": 38,
+      "model_agrees": null
+     }
+    ],
+    "spread": [
+     {
+      "label": "Murray State -10.5",
+      "odds": -112,
+      "handle": 50,
+      "bets": 50,
+      "model_agrees": null
+     },
+     {
+      "label": "Washington State +10.5",
+      "odds": -108,
+      "handle": 50,
+      "bets": 50,
+      "model_agrees": null
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 156.5",
+      "odds": -112,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     },
+     {
+      "label": "Under 156.5",
+      "odds": -108,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401919043",
+   "model": {
+    "margin": 19.68,
+    "total": 170.1,
+    "home_spread": -19.5
+   }
+  },
+  {
+   "event_id": "35112199",
+   "away": "Montana State",
+   "home": "South Dakota",
+   "when": "Mon 11/30 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "South Dakota",
+      "odds": 170,
+      "handle": 60,
+      "bets": 13
+     },
+     {
+      "label": "Montana State",
+      "odds": -205,
+      "handle": 40,
+      "bets": 88
+     }
+    ],
+    "spread": [
+     {
+      "label": "Montana State -4.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "South Dakota +4.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 146.5",
+      "odds": -111,
+      "handle": 100,
+      "bets": 50
+     },
+     {
+      "label": "Under 146.5",
+      "odds": -109,
+      "handle": 0,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35112215",
+   "away": "Chicago State",
+   "home": "Evansville",
+   "when": "Mon 11/30 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Evansville",
+      "odds": -355,
+      "handle": 100,
+      "bets": 75
+     },
+     {
+      "label": "Chicago State",
+      "odds": 280,
+      "handle": 0,
+      "bets": 25
+     }
+    ],
+    "spread": [
+     {
+      "label": "Evansville -8.5",
+      "odds": -109,
+      "handle": 99,
+      "bets": 67
+     },
+     {
+      "label": "Chicago State +8.5",
+      "odds": -111,
+      "handle": 1,
+      "bets": 33
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 132.5",
+      "odds": -109,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 132.5",
+      "odds": -111,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35112216",
+   "away": "Western Illinois",
+   "home": "Houston Christian",
+   "when": "Mon 11/30 \u00b7 8:00 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "Houston Christian -13.5",
+      "odds": -113,
+      "handle": 9,
+      "bets": 33
+     },
+     {
+      "label": "Western Illinois +13.5",
+      "odds": -107,
+      "handle": 91,
+      "bets": 67
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 135.5",
+      "odds": -112,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 135.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35112197",
+   "away": "Montana",
+   "home": "Arizona State",
+   "when": "Mon 11/30 \u00b7 9:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Arizona State",
+      "odds": -6500,
+      "handle": 17,
+      "bets": 75
+     },
+     {
+      "label": "Montana",
+      "odds": 2000,
+      "handle": 83,
+      "bets": 25
+     }
+    ],
+    "spread": [
+     {
+      "label": "Arizona State -23.5",
+      "odds": -114,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Montana +23.5",
+      "odds": -106,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 142.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 50
+     },
+     {
+      "label": "Under 142.5",
+      "odds": -112,
+      "handle": 0,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  }
+ ]
 }

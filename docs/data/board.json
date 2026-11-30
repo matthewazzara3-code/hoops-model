@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29T23:06:50.099094-05:00",
+ "updated": "2026-11-30T02:55:33.010141-05:00",
  "games": [
   {
    "id": "401923306",
@@ -1376,7 +1376,15 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "spread": {
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1535,7 +1543,18 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 49
+    },
+    "spread": {
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },

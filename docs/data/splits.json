@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:55:33.010141-05:00",
+ "updated": "2026-11-30T03:56:17.514560-05:00",
  "error": null,
  "games": [
   {
@@ -76,14 +76,14 @@
     ],
     "total": [
      {
-      "label": "Over 137.5",
-      "odds": -104,
+      "label": "Over 136.5",
+      "odds": -111,
       "handle": 0,
       "bets": 0
      },
      {
-      "label": "Under 137.5",
-      "odds": -116,
+      "label": "Under 136.5",
+      "odds": -109,
       "handle": 100,
       "bets": 100
      }
@@ -149,13 +149,13 @@
       "label": "Wichita State",
       "odds": -4000,
       "handle": 1,
-      "bets": 60
+      "bets": 67
      },
      {
       "label": "SE Missouri State",
       "odds": 1600,
       "handle": 99,
-      "bets": 40
+      "bets": 33
      }
     ],
     "spread": [
@@ -189,6 +189,68 @@
    },
    "espn_id": null,
    "model": null
+  },
+  {
+   "event_id": "35112198",
+   "away": "Washington State",
+   "home": "Murray State",
+   "when": "Mon 11/30 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Murray State",
+      "odds": -700,
+      "handle": 13,
+      "bets": 67,
+      "model_agrees": null
+     },
+     {
+      "label": "Washington State",
+      "odds": 500,
+      "handle": 87,
+      "bets": 33,
+      "model_agrees": null
+     }
+    ],
+    "spread": [
+     {
+      "label": "Murray State -10.5",
+      "odds": -112,
+      "handle": 50,
+      "bets": 50,
+      "model_agrees": null
+     },
+     {
+      "label": "Washington State +10.5",
+      "odds": -108,
+      "handle": 50,
+      "bets": 50,
+      "model_agrees": null
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 156.5",
+      "odds": -112,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     },
+     {
+      "label": "Under 156.5",
+      "odds": -108,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401919043",
+   "model": {
+    "margin": 19.68,
+    "total": 170.1,
+    "home_spread": -19.5
+   }
   },
   {
    "event_id": "35112196",
@@ -241,68 +303,6 @@
    },
    "espn_id": null,
    "model": null
-  },
-  {
-   "event_id": "35112198",
-   "away": "Washington State",
-   "home": "Murray State",
-   "when": "Mon 11/30 \u00b7 8:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Murray State",
-      "odds": -700,
-      "handle": 13,
-      "bets": 62,
-      "model_agrees": null
-     },
-     {
-      "label": "Washington State",
-      "odds": 500,
-      "handle": 87,
-      "bets": 38,
-      "model_agrees": null
-     }
-    ],
-    "spread": [
-     {
-      "label": "Murray State -10.5",
-      "odds": -112,
-      "handle": 50,
-      "bets": 50,
-      "model_agrees": null
-     },
-     {
-      "label": "Washington State +10.5",
-      "odds": -108,
-      "handle": 50,
-      "bets": 50,
-      "model_agrees": null
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 156.5",
-      "odds": -112,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": null
-     },
-     {
-      "label": "Under 156.5",
-      "odds": -108,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": null
-     }
-    ]
-   },
-   "espn_id": "401919043",
-   "model": {
-    "margin": 19.68,
-    "total": 170.1,
-    "home_spread": -19.5
-   }
   },
   {
    "event_id": "35112199",
@@ -457,13 +457,13 @@
       "label": "Arizona State",
       "odds": -6500,
       "handle": 17,
-      "bets": 75
+      "bets": 78
      },
      {
       "label": "Montana",
       "odds": 2000,
       "handle": 83,
-      "bets": 25
+      "bets": 22
      }
     ],
     "spread": [

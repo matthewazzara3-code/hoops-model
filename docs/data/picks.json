@@ -158,7 +158,7 @@
   "model_version": "1.2",
   "model_line": -0.5,
   "close_line": 5.5,
-  "close_odds": -111.0
+  "close_odds": -118.0
  },
  {
   "market": "total",
@@ -180,8 +180,8 @@
   "matchup": "Syracuse @ Oklahoma",
   "model_version": "1.2",
   "model_line": 151.8,
-  "close_line": 146.5,
-  "close_odds": -109.0
+  "close_line": 145.5,
+  "close_odds": -111.0
  },
  {
   "market": "moneyline",
@@ -249,8 +249,8 @@
   "matchup": "Alcorn St @ Iowa State",
   "model_version": "1.2",
   "model_line": -35.5,
-  "close_line": 42.5,
-  "close_odds": -106.0
+  "close_line": 43.5,
+  "close_odds": -112.0
  },
  {
   "market": "spread",
@@ -456,8 +456,8 @@
   "matchup": "Furman @ Troy",
   "model_version": "1.2",
   "model_line": 152.27,
-  "close_line": 146.5,
-  "close_odds": -107.0
+  "close_line": 145.5,
+  "close_odds": -115.0
  },
  {
   "market": "total",
@@ -502,8 +502,8 @@
   "matchup": "Alabama A&M @ Chattanooga",
   "model_version": "1.2",
   "model_line": 152.47,
-  "close_line": 143.5,
-  "close_odds": -115.0
+  "close_line": 144.5,
+  "close_odds": -105.0
  },
  {
   "market": "spread",
@@ -548,8 +548,8 @@
   "matchup": "Mercyhurst @ West Virginia",
   "model_version": "1.2",
   "model_line": -22.0,
-  "close_line": 30.5,
-  "close_odds": -110.0
+  "close_line": 28.5,
+  "close_odds": -103.0
  },
  {
   "market": "total",
@@ -571,8 +571,8 @@
   "matchup": "Mercyhurst @ West Virginia",
   "model_version": "1.2",
   "model_line": 140.37,
-  "close_line": 132.5,
-  "close_odds": -112.0
+  "close_line": 131.5,
+  "close_odds": -116.0
  },
  {
   "market": "spread",
@@ -595,7 +595,53 @@
   "model_version": "1.2",
   "model_line": -23.5,
   "close_line": -18.5,
-  "close_odds": -112.0
+  "close_odds": -107.0
+ },
+ {
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "odds": -120.0,
+  "p": 0.569,
+  "ev": 0.044,
+  "edge": 0.093,
+  "label": "Georgia St ML",
+  "blend_line": 0.569,
+  "sharp": null,
+  "moved": 0.05,
+  "id": "401929390-moneyline",
+  "game_id": "401929390",
+  "date": "2026-12-01",
+  "made_at": "2026-12-01T11:35:27.335099-05:00",
+  "tip": "2026-12-02T00:00Z",
+  "matchup": "Mercer @ Georgia St",
+  "model_version": "1.2",
+  "model_line": 0.615,
+  "close_line": null,
+  "close_odds": -120.0
+ },
+ {
+  "market": "total",
+  "side": "over",
+  "line": 155.5,
+  "odds": -104.0,
+  "p": 0.533,
+  "ev": 0.045,
+  "edge": 4.69,
+  "label": "Over 155.5",
+  "blend_line": 156.9,
+  "sharp": "agrees",
+  "moved": -1.0,
+  "id": "401925814-total",
+  "game_id": "401925814",
+  "date": "2026-12-01",
+  "made_at": "2026-12-01T11:35:27.335099-05:00",
+  "tip": "2026-12-02T00:00Z",
+  "matchup": "Wofford @ La Salle",
+  "model_version": "1.2",
+  "model_line": 160.19,
+  "close_line": 155.5,
+  "close_odds": -104.0
  },
  {
   "market": "spread",
@@ -617,8 +663,8 @@
   "matchup": "Columbia @ St John's",
   "model_version": "1.2",
   "model_line": -17.0,
-  "close_line": 27.5,
-  "close_odds": -108.0
+  "close_line": 26.5,
+  "close_odds": -109.0
  },
  {
   "market": "spread",

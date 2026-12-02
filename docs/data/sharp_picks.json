@@ -1,5 +1,43 @@
 [
  {
+  "id": "401921879-moneyline-away",
+  "game_id": "401921879",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T03:30Z",
+  "matchup": "Washington @ USC",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 750,
+  "label": "Washington",
+  "handle": 44,
+  "bets": 7,
+  "diff": 37,
+  "made_at": "2026-12-02T16:59:07.973926-05:00",
+  "model_agrees": false,
+  "close_line": null,
+  "close_odds": 750.0
+ },
+ {
+  "id": "401921879-total-over",
+  "game_id": "401921879",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T03:30Z",
+  "matchup": "Washington @ USC",
+  "market": "total",
+  "side": "over",
+  "line": 149.5,
+  "odds": -113,
+  "label": "Over 149.5",
+  "handle": 100,
+  "bets": 50,
+  "diff": 50,
+  "made_at": "2026-12-02T16:59:07.973926-05:00",
+  "model_agrees": "True",
+  "close_line": 149.5,
+  "close_odds": -113.0
+ },
+ {
   "id": "401917556-moneyline-away",
   "game_id": "401917556",
   "date": "2026-12-02",
@@ -169,6 +207,25 @@
   "model_agrees": "False",
   "close_line": 141.5,
   "close_odds": -111.0
+ },
+ {
+  "id": "401918058-total-over",
+  "game_id": "401918058",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T02:00Z",
+  "matchup": "California @ Utah",
+  "market": "total",
+  "side": "over",
+  "line": 141.5,
+  "odds": -108,
+  "label": "Over 141.5",
+  "handle": 91,
+  "bets": 50,
+  "diff": 41,
+  "made_at": "2026-12-02T16:59:07.973926-05:00",
+  "model_agrees": "True",
+  "close_line": 141.5,
+  "close_odds": -108.0
  },
  {
   "id": "401921878-spread-away",
@@ -491,7 +548,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 154.0
+  "close_odds": 150.0
  },
  {
   "id": "401919203-moneyline-away",
@@ -700,7 +757,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "True",
   "close_line": 1.5,
-  "close_odds": -108.0
+  "close_odds": -122.0
  },
  {
   "id": "401911035-moneyline-away",
@@ -870,8 +927,8 @@
   "diff": 48,
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": "False",
-  "close_line": 159.5,
-  "close_odds": -110.0
+  "close_line": 160.5,
+  "close_odds": -107.0
  },
  {
   "id": "401911035-total-over",
@@ -909,7 +966,7 @@
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 102.0
+  "close_odds": 105.0
  },
  {
   "id": "401924780-total-under",
@@ -1174,8 +1231,8 @@
   "diff": 37,
   "made_at": "2026-12-02T16:22:26.548634-05:00",
   "model_agrees": "False",
-  "close_line": 5.5,
-  "close_odds": -111.0
+  "close_line": 4.5,
+  "close_odds": -105.0
  },
  {
   "id": "401926735-spread-away",
@@ -1194,7 +1251,7 @@
   "made_at": "2026-12-02T16:22:26.548634-05:00",
   "model_agrees": "False",
   "close_line": -3.5,
-  "close_odds": -118.0
+  "close_odds": -109.0
  },
  {
   "id": "401902283-total-under",
@@ -1308,7 +1365,45 @@
   "made_at": "2026-12-02T16:22:26.548634-05:00",
   "model_agrees": "False",
   "close_line": -1.5,
-  "close_odds": -112.0
+  "close_odds": 101.0
+ },
+ {
+  "id": "401924780-moneyline-away",
+  "game_id": "401924780",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Saint Peter's @ Manhattan",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 145,
+  "label": "Saint Peters",
+  "handle": 43,
+  "bets": 6,
+  "diff": 37,
+  "made_at": "2026-12-02T16:59:07.973926-05:00",
+  "model_agrees": false,
+  "close_line": null,
+  "close_odds": 145.0
+ },
+ {
+  "id": "401918997-total-over",
+  "game_id": "401918997",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "West Florida @ South Florida",
+  "market": "total",
+  "side": "over",
+  "line": 155.5,
+  "odds": -109,
+  "label": "Over 155.5",
+  "handle": 90,
+  "bets": 50,
+  "diff": 40,
+  "made_at": "2026-12-02T16:59:07.973926-05:00",
+  "model_agrees": "True",
+  "close_line": 155.5,
+  "close_odds": -109.0
  },
  {
   "id": "401921877-moneyline-away",
@@ -1346,7 +1441,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "False",
   "close_line": 150.5,
-  "close_odds": -112.0
+  "close_odds": -105.0
  },
  {
   "id": "401925842-moneyline-away",

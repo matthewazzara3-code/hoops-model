@@ -1,5 +1,28 @@
 [
  {
+  "market": "spread",
+  "side": "home",
+  "line": -14.5,
+  "odds": -104.0,
+  "p": 0.535,
+  "ev": 0.048,
+  "edge": 3.48,
+  "label": "USC -14.5",
+  "blend_line": -15.5,
+  "sharp": null,
+  "moved": -2.0,
+  "id": "401921879-spread",
+  "game_id": "401921879",
+  "date": "2026-12-02",
+  "made_at": "2026-12-02T16:59:07.973926-05:00",
+  "tip": "2026-12-03T03:30Z",
+  "matchup": "Washington @ USC",
+  "model_version": "1.2",
+  "model_line": -18.0,
+  "close_line": -14.5,
+  "close_odds": -104.0
+ },
+ {
   "market": "total",
   "side": "over",
   "line": 151.5,
@@ -342,7 +365,7 @@
   "model_version": "1.2",
   "model_line": -6.5,
   "close_line": -1.5,
-  "close_odds": 101.0
+  "close_odds": -104.0
  },
  {
   "market": "spread",
@@ -411,7 +434,7 @@
   "model_version": "1.2",
   "model_line": -8.5,
   "close_line": -4.5,
-  "close_odds": -114.0
+  "close_odds": -108.0
  },
  {
   "market": "moneyline",
@@ -595,7 +618,7 @@
   "model_version": "1.2",
   "model_line": 160.49,
   "close_line": 154.5,
-  "close_odds": -105.0
+  "close_odds": -109.0
  },
  {
   "market": "moneyline",
@@ -709,8 +732,8 @@
   "matchup": "UL Monroe @ Lamar",
   "model_version": "1.2",
   "model_line": -24.5,
-  "close_line": -17.5,
-  "close_odds": -108.0
+  "close_line": -16.5,
+  "close_odds": -110.0
  },
  {
   "market": "spread",
@@ -755,8 +778,8 @@
   "matchup": "Toledo @ Ohio",
   "model_version": "1.2",
   "model_line": 152.03,
-  "close_line": 159.5,
-  "close_odds": -110.0
+  "close_line": 160.5,
+  "close_odds": -113.0
  },
  {
   "market": "spread",
@@ -870,8 +893,8 @@
   "matchup": "SIUE @ Indiana St",
   "model_version": "1.2",
   "model_line": -9.0,
-  "close_line": -5.5,
-  "close_odds": -108.0
+  "close_line": -4.5,
+  "close_odds": -115.0
  },
  {
   "market": "moneyline",
@@ -894,7 +917,7 @@
   "model_version": "1.2",
   "model_line": 0.77,
   "close_line": null,
-  "close_odds": -218.0
+  "close_odds": -205.0
  },
  {
   "market": "spread",
@@ -940,7 +963,7 @@
   "model_version": "1.2",
   "model_line": 0.673,
   "close_line": null,
-  "close_odds": -112.0
+  "close_odds": -118.0
  },
  {
   "market": "total",
@@ -986,7 +1009,7 @@
   "model_version": "1.2",
   "model_line": 0.697,
   "close_line": null,
-  "close_odds": -122.0
+  "close_odds": -125.0
  },
  {
   "market": "moneyline",
@@ -1054,8 +1077,8 @@
   "matchup": "Dartmouth @ Davidson",
   "model_version": "1.2",
   "model_line": 145.07,
-  "close_line": 139.5,
-  "close_odds": -110.0
+  "close_line": 138.5,
+  "close_odds": -114.0
  },
  {
   "market": "total",
@@ -1079,6 +1102,29 @@
   "model_line": 154.25,
   "close_line": 159.5,
   "close_odds": -108.0
+ },
+ {
+  "market": "total",
+  "side": "over",
+  "line": 147.5,
+  "odds": -107.0,
+  "p": 0.546,
+  "ev": 0.056,
+  "edge": 6.59,
+  "label": "Over 147.5",
+  "blend_line": 149.5,
+  "sharp": null,
+  "moved": 1.0,
+  "id": "401926735-total",
+  "game_id": "401926735",
+  "date": "2026-12-02",
+  "made_at": "2026-12-02T16:59:07.973926-05:00",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "UT Martin @ E Kentucky",
+  "model_version": "1.2",
+  "model_line": 154.09,
+  "close_line": 147.5,
+  "close_odds": -107.0
  },
  {
   "market": "spread",
@@ -1146,8 +1192,8 @@
   "matchup": "UMass Lowell @ Georgetown",
   "model_version": "1.2",
   "model_line": -9.5,
-  "close_line": 19.5,
-  "close_odds": -112.0
+  "close_line": 18.5,
+  "close_odds": -105.0
  },
  {
   "market": "moneyline",

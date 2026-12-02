@@ -54,7 +54,7 @@
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 210.0
+  "close_odds": 195.0
  },
  {
   "id": "401906795-spread-away",
@@ -74,6 +74,101 @@
   "model_agrees": "False",
   "close_line": 13.5,
   "close_odds": -103.0
+ },
+ {
+  "id": "401906763-total-over",
+  "game_id": "401906763",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T02:15Z",
+  "matchup": "Alabama @ Miami",
+  "market": "total",
+  "side": "over",
+  "line": 168.5,
+  "odds": -111,
+  "label": "Over 168.5",
+  "handle": 76,
+  "bets": 46,
+  "diff": 30,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 168.5,
+  "close_odds": -111.0
+ },
+ {
+  "id": "401920811-spread-away",
+  "game_id": "401920811",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T02:15Z",
+  "matchup": "Stanford @ Texas A&M",
+  "market": "spread",
+  "side": "away",
+  "line": 11.5,
+  "odds": -108,
+  "label": "Stanford +11.5",
+  "handle": 53,
+  "bets": 11,
+  "diff": 42,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 11.5,
+  "close_odds": -108.0
+ },
+ {
+  "id": "401920811-total-over",
+  "game_id": "401920811",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T02:15Z",
+  "matchup": "Stanford @ Texas A&M",
+  "market": "total",
+  "side": "over",
+  "line": 155.5,
+  "odds": -115,
+  "label": "Over 155.5",
+  "handle": 89,
+  "bets": 57,
+  "diff": 32,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 155.5,
+  "close_odds": -115.0
+ },
+ {
+  "id": "401906795-total-under",
+  "game_id": "401906795",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T02:15Z",
+  "matchup": "Georgia Tech @ Mississippi St",
+  "market": "total",
+  "side": "under",
+  "line": 160.5,
+  "odds": -115,
+  "label": "Under 160.5",
+  "handle": 94,
+  "bets": 60,
+  "diff": 34,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": 160.5,
+  "close_odds": -115.0
+ },
+ {
+  "id": "401918058-total-under",
+  "game_id": "401918058",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T02:00Z",
+  "matchup": "California @ Utah",
+  "market": "total",
+  "side": "under",
+  "line": 141.5,
+  "odds": -111,
+  "label": "Under 141.5",
+  "handle": 99,
+  "bets": 67,
+  "diff": 32,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 141.5,
+  "close_odds": -111.0
  },
  {
   "id": "401921878-spread-away",
@@ -111,7 +206,45 @@
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": -135.0
+  "close_odds": -130.0
+ },
+ {
+  "id": "401921878-total-over",
+  "game_id": "401921878",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T01:30Z",
+  "matchup": "Ohio State @ Nebraska",
+  "market": "total",
+  "side": "over",
+  "line": 151.5,
+  "odds": -110,
+  "label": "Over 151.5",
+  "handle": 98,
+  "bets": 50,
+  "diff": 48,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 151.5,
+  "close_odds": -110.0
+ },
+ {
+  "id": "401919008-total-over",
+  "game_id": "401919008",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T01:30Z",
+  "matchup": "Tulane @ Southern Miss",
+  "market": "total",
+  "side": "over",
+  "line": 148.5,
+  "odds": -105,
+  "label": "Over 148.5",
+  "handle": 99,
+  "bets": 25,
+  "diff": 74,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": 148.5,
+  "close_odds": -105.0
  },
  {
   "id": "401911401-moneyline-away",
@@ -190,6 +323,44 @@
   "close_odds": 1200.0
  },
  {
+  "id": "401911401-total-over",
+  "game_id": "401911401",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T01:00Z",
+  "matchup": "Grand Canyon @ Oklahoma St",
+  "market": "total",
+  "side": "over",
+  "line": 163.5,
+  "odds": -110,
+  "label": "Over 163.5",
+  "handle": 83,
+  "bets": 33,
+  "diff": 50,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": 163.5,
+  "close_odds": -110.0
+ },
+ {
+  "id": "401920710-total-under",
+  "game_id": "401920710",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T01:00Z",
+  "matchup": "UNC Asheville @ Lipscomb",
+  "market": "total",
+  "side": "under",
+  "line": 159.5,
+  "odds": -111,
+  "label": "Under 159.5",
+  "handle": 91,
+  "bets": 33,
+  "diff": 58,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": 159.5,
+  "close_odds": -111.0
+ },
+ {
   "id": "401921647-spread-home",
   "game_id": "401921647",
   "date": "2026-12-02",
@@ -205,8 +376,8 @@
   "diff": 37,
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "True",
-  "close_line": 5.5,
-  "close_odds": -108.0
+  "close_line": 4.5,
+  "close_odds": -102.0
  },
  {
   "id": "401920430-moneyline-away",
@@ -263,7 +434,7 @@
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 200.0
+  "close_odds": 185.0
  },
  {
   "id": "401911033-total-under",
@@ -282,7 +453,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "False",
   "close_line": 137.5,
-  "close_odds": -111.0
+  "close_odds": -108.0
  },
  {
   "id": "401919202-moneyline-away",
@@ -339,7 +510,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 575.0
+  "close_odds": 550.0
  },
  {
   "id": "401919203-total-under",
@@ -358,7 +529,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "False",
   "close_line": 155.5,
-  "close_odds": -115.0
+  "close_odds": -111.0
  },
  {
   "id": "401911034-moneyline-away",
@@ -396,7 +567,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 270.0
+  "close_odds": 250.0
  },
  {
   "id": "401922510-spread-away",
@@ -415,7 +586,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "True",
   "close_line": 3.5,
-  "close_odds": -105.0
+  "close_odds": -103.0
  },
  {
   "id": "401920907-moneyline-away",
@@ -453,7 +624,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 2200.0
+  "close_odds": 2000.0
  },
  {
   "id": "401921749-spread-away",
@@ -490,8 +661,8 @@
   "diff": 49,
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "True",
-  "close_line": 163.5,
-  "close_odds": -108.0
+  "close_line": 164.5,
+  "close_odds": -110.0
  },
  {
   "id": "401919810-moneyline-away",
@@ -510,7 +681,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": -102.0
+  "close_odds": 102.0
  },
  {
   "id": "401919810-spread-away",
@@ -529,7 +700,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "True",
   "close_line": 1.5,
-  "close_odds": -120.0
+  "close_odds": -108.0
  },
  {
   "id": "401911035-moneyline-away",
@@ -586,7 +757,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 102.0
+  "close_odds": 105.0
  },
  {
   "id": "401921268-moneyline-away",
@@ -624,7 +795,7 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": -122.0
+  "close_odds": -142.0
  },
  {
   "id": "401920078-moneyline-away",
@@ -738,7 +909,7 @@
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 110.0
+  "close_odds": 102.0
  },
  {
   "id": "401924780-total-under",
@@ -794,8 +965,8 @@
   "diff": 31,
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": "True",
-  "close_line": 3.5,
-  "close_odds": -107.0
+  "close_line": 2.5,
+  "close_odds": -109.0
  },
  {
   "id": "401921268-spread-away",
@@ -814,7 +985,7 @@
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": "True",
   "close_line": 22.5,
-  "close_odds": -103.0
+  "close_odds": -108.0
  },
  {
   "id": "401921268-total-over",
@@ -832,8 +1003,8 @@
   "diff": 38,
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": "True",
-  "close_line": 140.5,
-  "close_odds": -109.0
+  "close_line": 139.5,
+  "close_odds": -113.0
  },
  {
   "id": "401912216-moneyline-away",
@@ -931,6 +1102,215 @@
   "close_odds": -111.0
  },
  {
+  "id": "401911038-spread-home",
+  "game_id": "401911038",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Toledo @ Ohio",
+  "market": "spread",
+  "side": "home",
+  "line": -2.5,
+  "odds": -109,
+  "label": "Ohio -2.5",
+  "handle": 99,
+  "bets": 69,
+  "diff": 30,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": -2.5,
+  "close_odds": -109.0
+ },
+ {
+  "id": "401911033-spread-away",
+  "game_id": "401911033",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Ball State @ Akron",
+  "market": "spread",
+  "side": "away",
+  "line": 12.5,
+  "odds": -112,
+  "label": "Ball State +12.5",
+  "handle": 54,
+  "bets": 15,
+  "diff": 39,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": 12.5,
+  "close_odds": -112.0
+ },
+ {
+  "id": "401919202-spread-home",
+  "game_id": "401919202",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "N Kentucky @ Oakland",
+  "market": "spread",
+  "side": "home",
+  "line": -6.5,
+  "odds": -105,
+  "label": "Oakland -6.5",
+  "handle": 82,
+  "bets": 50,
+  "diff": 32,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": -6.5,
+  "close_odds": -105.0
+ },
+ {
+  "id": "401926146-spread-away",
+  "game_id": "401926146",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "SIUE @ Indiana St",
+  "market": "spread",
+  "side": "away",
+  "line": 5.5,
+  "odds": -111,
+  "label": "SIU Edwardsville +5.5",
+  "handle": 57,
+  "bets": 20,
+  "diff": 37,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 5.5,
+  "close_odds": -111.0
+ },
+ {
+  "id": "401926735-spread-away",
+  "game_id": "401926735",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "UT Martin @ E Kentucky",
+  "market": "spread",
+  "side": "away",
+  "line": -3.5,
+  "odds": -109,
+  "label": "UT Martin -3.5",
+  "handle": 60,
+  "bets": 25,
+  "diff": 35,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": -3.5,
+  "close_odds": -118.0
+ },
+ {
+  "id": "401902283-total-under",
+  "game_id": "401902283",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Presbyterian @ Butler",
+  "market": "total",
+  "side": "under",
+  "line": 152.5,
+  "odds": -108,
+  "label": "Under 152.5",
+  "handle": 95,
+  "bets": 57,
+  "diff": 38,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 152.5,
+  "close_odds": -108.0
+ },
+ {
+  "id": "401924780-spread-home",
+  "game_id": "401924780",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Saint Peter's @ Manhattan",
+  "market": "spread",
+  "side": "home",
+  "line": -3.5,
+  "odds": -107,
+  "label": "Manhattan -3.5",
+  "handle": 99,
+  "bets": 67,
+  "diff": 32,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": -3.5,
+  "close_odds": -107.0
+ },
+ {
+  "id": "401921749-total-under",
+  "game_id": "401921749",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Monmouth @ Cincinnati",
+  "market": "total",
+  "side": "under",
+  "line": 147.5,
+  "odds": -109,
+  "label": "Under 147.5",
+  "handle": 94,
+  "bets": 25,
+  "diff": 69,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": 147.5,
+  "close_odds": -109.0
+ },
+ {
+  "id": "401912216-total-under",
+  "game_id": "401912216",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "American @ Maryland",
+  "market": "total",
+  "side": "under",
+  "line": 144.5,
+  "odds": -108,
+  "label": "Under 144.5",
+  "handle": 97,
+  "bets": 40,
+  "diff": 57,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": 144.5,
+  "close_odds": -108.0
+ },
+ {
+  "id": "401920870-spread-home",
+  "game_id": "401920870",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Navy @ NJIT",
+  "market": "spread",
+  "side": "home",
+  "line": -2.5,
+  "odds": -107,
+  "label": "NJIT -2.5",
+  "handle": 91,
+  "bets": 25,
+  "diff": 66,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": -2.5,
+  "close_odds": -107.0
+ },
+ {
+  "id": "401919810-spread-home",
+  "game_id": "401919810",
+  "date": "2026-12-02",
+  "tip": "2026-12-03T00:00Z",
+  "matchup": "Cornell @ Long Island",
+  "market": "spread",
+  "side": "home",
+  "line": -1.5,
+  "odds": -112,
+  "label": "LIU -1.5",
+  "handle": 88,
+  "bets": 40,
+  "diff": 48,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": -1.5,
+  "close_odds": -112.0
+ },
+ {
   "id": "401921877-moneyline-away",
   "game_id": "401921877",
   "date": "2026-12-02",
@@ -965,8 +1345,8 @@
   "diff": 67,
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "False",
-  "close_line": 148.5,
-  "close_odds": -107.0
+  "close_line": 150.5,
+  "close_odds": -112.0
  },
  {
   "id": "401925842-moneyline-away",
@@ -1003,8 +1383,46 @@
   "diff": 49,
   "made_at": "2026-12-02T12:48:43.148198-05:00",
   "model_agrees": "False",
-  "close_line": 134.5,
+  "close_line": 135.5,
   "close_odds": -113.0
+ },
+ {
+  "id": "401909518-total-over",
+  "game_id": "401909518",
+  "date": "2026-12-02",
+  "tip": "2026-12-02T23:30Z",
+  "matchup": "UMass Lowell @ Georgetown",
+  "market": "total",
+  "side": "over",
+  "line": 148.5,
+  "odds": -111,
+  "label": "Over 148.5",
+  "handle": 86,
+  "bets": 47,
+  "diff": 39,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "True",
+  "close_line": 148.5,
+  "close_odds": -111.0
+ },
+ {
+  "id": "401911037-spread-home",
+  "game_id": "401911037",
+  "date": "2026-12-02",
+  "tip": "2026-12-02T23:30Z",
+  "matchup": "UMass @ E Michigan",
+  "market": "spread",
+  "side": "home",
+  "line": -1.5,
+  "odds": -117,
+  "label": "Eastern Michigan -1.5",
+  "handle": 62,
+  "bets": 26,
+  "diff": 36,
+  "made_at": "2026-12-02T16:22:26.548634-05:00",
+  "model_agrees": "False",
+  "close_line": -1.5,
+  "close_odds": -117.0
  },
  {
   "id": "401918989-moneyline-away",
@@ -1023,7 +1441,11 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 3500.0
+  "close_odds": 3500.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "JKST 57, MEM 83",
+  "clv": 0.0
  },
  {
   "id": "401918989-spread-home",
@@ -1042,7 +1464,11 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "False",
   "close_line": -27.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "JKST 57, MEM 83",
+  "clv": 0.0
  },
  {
   "id": "401912233-total-over",
@@ -1061,7 +1487,11 @@
   "made_at": "2026-12-02T08:02:56.566872-05:00",
   "model_agrees": "False",
   "close_line": 144.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UMBC 72, ARMY 58",
+  "clv": 0.0
  },
  {
   "id": "401921875-moneyline-away",

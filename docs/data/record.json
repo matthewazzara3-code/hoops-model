@@ -1,15 +1,35 @@
 {
  "overall": {
   "w": 103,
-  "l": 101,
+  "l": 103,
   "p": 0,
-  "units": 2.16,
-  "roi": 1.1,
-  "win_pct": 50.5,
+  "units": 0.16,
+  "roi": 0.1,
+  "win_pct": 50.0,
   "avg_clv": 0.1,
-  "clv_n": 204
+  "clv_n": 206
  },
  "by_market": {
+  "spread": {
+   "w": 44,
+   "l": 48,
+   "p": 0,
+   "units": -7.48,
+   "roi": -8.1,
+   "win_pct": 47.8,
+   "avg_clv": 0.3,
+   "clv_n": 92
+  },
+  "moneyline": {
+   "w": 29,
+   "l": 18,
+   "p": 0,
+   "units": 17.19,
+   "roi": 36.6,
+   "win_pct": 61.7,
+   "avg_clv": -0.08,
+   "clv_n": 47
+  },
   "total": {
    "w": 30,
    "l": 37,
@@ -19,26 +39,6 @@
    "win_pct": 44.8,
    "avg_clv": -0.04,
    "clv_n": 67
-  },
-  "spread": {
-   "w": 44,
-   "l": 47,
-   "p": 0,
-   "units": -6.48,
-   "roi": -7.1,
-   "win_pct": 48.4,
-   "avg_clv": 0.31,
-   "clv_n": 91
-  },
-  "moneyline": {
-   "w": 29,
-   "l": 17,
-   "p": 0,
-   "units": 18.19,
-   "roi": 39.5,
-   "win_pct": 63.0,
-   "avg_clv": -0.08,
-   "clv_n": 46
   }
  },
  "curve": [
@@ -101,20 +101,25 @@
    "date": "2026-12-01",
    "units": 2.16,
    "day": -1.8
+  },
+  {
+   "date": "2026-12-02",
+   "units": 0.16,
+   "day": -2.0
   }
  ],
- "pending": 47,
+ "pending": 53,
  "today": {
   "w": 0,
-  "l": 0,
+  "l": 2,
   "p": 0,
-  "units": 0,
-  "roi": 0.0,
+  "units": -2.0,
+  "roi": -100.0,
   "win_pct": 0.0,
-  "avg_clv": null,
-  "clv_n": 0,
+  "avg_clv": 0.0,
+  "clv_n": 2,
   "date": "2026-12-02",
-  "pending": 47
+  "pending": 53
  },
  "model_sharp_agree": {
   "w": 19,
@@ -129,26 +134,26 @@
  "sharp_sides": {
   "overall": {
    "w": 36,
-   "l": 55,
+   "l": 56,
    "p": 0,
-   "units": -22.38,
-   "roi": -24.6,
-   "win_pct": 39.6,
+   "units": -23.38,
+   "roi": -25.4,
+   "win_pct": 39.1,
    "avg_clv": -0.03,
-   "clv_n": 91
+   "clv_n": 92
   },
   "by_market": {
    "spread": {
     "w": 36,
-    "l": 55,
+    "l": 56,
     "p": 0,
-    "units": -22.38,
-    "roi": -24.6,
-    "win_pct": 39.6,
+    "units": -23.38,
+    "roi": -25.4,
+    "win_pct": 39.1,
     "avg_clv": -0.03,
-    "clv_n": 91
+    "clv_n": 92
    }
   },
-  "pending": 13
+  "pending": 22
  }
 }

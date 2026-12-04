@@ -1,5 +1,143 @@
 [
  {
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 235.0,
+  "p": 0.313,
+  "ev": 0.049,
+  "edge": 0.072,
+  "label": "Florida A&M ML",
+  "blend_line": 0.313,
+  "sharp": null,
+  "moved": 0.033,
+  "id": "401925899-moneyline",
+  "game_id": "401925899",
+  "date": "2026-12-04",
+  "made_at": "2026-12-04T08:32:05.070987-05:00",
+  "tip": "2026-12-05T01:30Z",
+  "matchup": "Florida A&M @ Norfolk St",
+  "model_version": "1.2",
+  "model_line": 0.358,
+  "close_line": null,
+  "close_odds": 235.0
+ },
+ {
+  "market": "total",
+  "side": "under",
+  "line": 162.5,
+  "odds": -111.0,
+  "p": 0.548,
+  "ev": 0.042,
+  "edge": 7.0,
+  "label": "Under 162.5",
+  "blend_line": 160.4,
+  "sharp": "agrees",
+  "moved": 2.0,
+  "id": "401913532-total",
+  "game_id": "401913532",
+  "date": "2026-12-04",
+  "made_at": "2026-12-04T08:32:05.070987-05:00",
+  "tip": "2026-12-05T00:00Z",
+  "matchup": "UConn @ Illinois",
+  "model_version": "1.2",
+  "model_line": 155.5,
+  "close_line": 162.5,
+  "close_odds": -111.0
+ },
+ {
+  "market": "spread",
+  "side": "away",
+  "line": 32.5,
+  "odds": -114.0,
+  "p": 0.558,
+  "ev": 0.048,
+  "edge": 5.89,
+  "label": "Harvard +32.5",
+  "blend_line": 30.7,
+  "sharp": null,
+  "moved": -0.0,
+  "id": "401909569-spread",
+  "game_id": "401909569",
+  "date": "2026-12-04",
+  "made_at": "2026-12-04T08:32:05.070987-05:00",
+  "tip": "2026-12-05T00:00Z",
+  "matchup": "Harvard @ Duke",
+  "model_version": "1.2",
+  "model_line": -26.5,
+  "close_line": 32.5,
+  "close_odds": -114.0
+ },
+ {
+  "market": "spread",
+  "side": "away",
+  "line": 27.5,
+  "odds": -113.0,
+  "p": 0.583,
+  "ev": 0.1,
+  "edge": 8.45,
+  "label": "Wagner +27.5",
+  "blend_line": 25.0,
+  "sharp": null,
+  "moved": -0.0,
+  "id": "401920416-spread",
+  "game_id": "401920416",
+  "date": "2026-12-04",
+  "made_at": "2026-12-04T08:32:05.070987-05:00",
+  "tip": "2026-12-05T00:00Z",
+  "matchup": "Wagner @ High Point",
+  "model_version": "1.2",
+  "model_line": -19.0,
+  "close_line": 27.5,
+  "close_odds": -113.0
+ },
+ {
+  "market": "spread",
+  "side": "home",
+  "line": -8.5,
+  "odds": -108.0,
+  "p": 0.578,
+  "ev": 0.113,
+  "edge": 7.91,
+  "label": "Seton Hall -8.5",
+  "blend_line": -10.9,
+  "sharp": null,
+  "moved": 2.0,
+  "id": "401909801-spread",
+  "game_id": "401909801",
+  "date": "2026-12-04",
+  "made_at": "2026-12-04T08:32:05.070987-05:00",
+  "tip": "2026-12-05T00:00Z",
+  "matchup": "Kansas St @ Seton Hall",
+  "model_version": "1.2",
+  "model_line": -16.5,
+  "close_line": -8.5,
+  "close_odds": -108.0
+ },
+ {
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 225.0,
+  "p": 0.332,
+  "ev": 0.079,
+  "edge": 0.113,
+  "label": "Grambling ML",
+  "blend_line": 0.332,
+  "sharp": null,
+  "moved": -0.029,
+  "id": "401911708-moneyline",
+  "game_id": "401911708",
+  "date": "2026-12-04",
+  "made_at": "2026-12-04T08:32:05.070987-05:00",
+  "tip": "2026-12-04T23:00Z",
+  "matchup": "Grambling @ Tennessee St",
+  "model_version": "1.2",
+  "model_line": 0.408,
+  "close_line": null,
+  "close_odds": 225.0
+ },
+ {
   "market": "spread",
   "side": "home",
   "line": -14.5,
@@ -20,7 +158,11 @@
   "model_version": "1.2",
   "model_line": -18.0,
   "close_line": -14.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "WASH 72, USC 77",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -43,7 +185,11 @@
   "model_version": "1.2",
   "model_line": 157.14,
   "close_line": 152.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UNLV 75, SF 58",
+  "clv": 1.0
  },
  {
   "market": "total",
@@ -66,7 +212,11 @@
   "model_version": "1.2",
   "model_line": 166.07,
   "close_line": 161.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "FRES 76, SCU 101",
+  "clv": 1.0
  },
  {
   "market": "spread",
@@ -89,7 +239,11 @@
   "model_version": "1.2",
   "model_line": 7.5,
   "close_line": 1.5,
-  "close_odds": -118.0
+  "close_odds": -118.0,
+  "result": "W",
+  "units": 1.08,
+  "final": "CAL 78, UTAH 74",
+  "clv": -3.0
  },
  {
   "market": "moneyline",
@@ -112,7 +266,11 @@
   "model_version": "1.2",
   "model_line": 0.725,
   "close_line": null,
-  "close_odds": -105.0
+  "close_odds": -105.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "CAL 78, UTAH 74",
+  "clv": -1.2
  },
  {
   "market": "spread",
@@ -135,7 +293,11 @@
   "model_version": "1.2",
   "model_line": -7.5,
   "close_line": -1.5,
-  "close_odds": -118.0
+  "close_odds": -118.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "TULN 94, USM 84",
+  "clv": -1.0
  },
  {
   "market": "moneyline",
@@ -158,7 +320,11 @@
   "model_version": "1.2",
   "model_line": 0.734,
   "close_line": null,
-  "close_odds": -130.0
+  "close_odds": -130.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "TULN 94, USM 84",
+  "clv": -0.9
  },
  {
   "market": "spread",
@@ -181,7 +347,11 @@
   "model_version": "1.2",
   "model_line": -22.5,
   "close_line": 31.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "CARK 38, HOU 77",
+  "clv": 1.0
  },
  {
   "market": "total",
@@ -204,7 +374,11 @@
   "model_version": "1.2",
   "model_line": 150.34,
   "close_line": 142.5,
-  "close_odds": -106.0
+  "close_odds": -106.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "CARK 38, HOU 77",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -227,7 +401,11 @@
   "model_version": "1.2",
   "model_line": -21.0,
   "close_line": 27.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "CHST 53, MUR 89",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -250,7 +428,11 @@
   "model_version": "1.2",
   "model_line": -9.5,
   "close_line": -5.5,
-  "close_odds": -106.0
+  "close_odds": -106.0,
+  "result": "W",
+  "units": 0.943,
+  "final": "GCU 58, OKST 77",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -273,7 +455,11 @@
   "model_version": "1.2",
   "model_line": 13.5,
   "close_line": 17.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "W",
+  "units": 0.926,
+  "final": "ILST 74, EIU 57",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -296,7 +482,11 @@
   "model_version": "1.2",
   "model_line": -40.5,
   "close_line": 43.5,
-  "close_odds": -106.0
+  "close_odds": -106.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UAPB 65, SLU 110",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -319,7 +509,11 @@
   "model_version": "1.2",
   "model_line": 152.09,
   "close_line": 142.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "BELL 58, MORE 51",
+  "clv": -1.0
  },
  {
   "market": "total",
@@ -342,7 +536,11 @@
   "model_version": "1.2",
   "model_line": 158.65,
   "close_line": 154.5,
-  "close_odds": -105.0
+  "close_odds": -105.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UK 76, UVA 73",
+  "clv": 1.0
  },
  {
   "market": "spread",
@@ -365,7 +563,11 @@
   "model_version": "1.2",
   "model_line": -6.5,
   "close_line": -1.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "FAU 97, FIU 83",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -388,7 +590,11 @@
   "model_version": "1.2",
   "model_line": 0.5,
   "close_line": 3.5,
-  "close_odds": -103.0
+  "close_odds": -103.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "VAL 70, UIC 79",
+  "clv": 1.0
  },
  {
   "market": "moneyline",
@@ -411,7 +617,11 @@
   "model_version": "1.2",
   "model_line": 0.514,
   "close_line": null,
-  "close_odds": 160.0
+  "close_odds": 160.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "VAL 70, UIC 79",
+  "clv": 0.6
  },
  {
   "market": "spread",
@@ -434,7 +644,11 @@
   "model_version": "1.2",
   "model_line": -8.5,
   "close_line": -4.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "CCU 62, QUC 86",
+  "clv": 0.0
  },
  {
   "market": "moneyline",
@@ -457,7 +671,11 @@
   "model_version": "1.2",
   "model_line": 0.758,
   "close_line": null,
-  "close_odds": -205.0
+  "close_odds": -205.0,
+  "result": "W",
+  "units": 0.571,
+  "final": "CCU 62, QUC 86",
+  "clv": 3.6
  },
  {
   "market": "spread",
@@ -480,7 +698,11 @@
   "model_version": "1.2",
   "model_line": -20.5,
   "close_line": 25.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "W",
+  "units": 0.943,
+  "final": "MONM 53, CIN 75",
+  "clv": -1.0
  },
  {
   "market": "spread",
@@ -503,7 +725,11 @@
   "model_version": "1.2",
   "model_line": -16.0,
   "close_line": 22.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "L-MD 43, DAY 87",
+  "clv": 1.0
  },
  {
   "market": "total",
@@ -526,7 +752,11 @@
   "model_version": "1.2",
   "model_line": 144.4,
   "close_line": 139.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "L-MD 43, DAY 87",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -549,7 +779,11 @@
   "model_version": "1.2",
   "model_line": -15.0,
   "close_line": -5.5,
-  "close_odds": -114.0
+  "close_odds": -114.0,
+  "result": "W",
+  "units": 0.943,
+  "final": "BUCK 54, DEL 79",
+  "clv": -1.0
  },
  {
   "market": "total",
@@ -572,7 +806,11 @@
   "model_version": "1.2",
   "model_line": 136.09,
   "close_line": 132.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "NAVY 58, NJIT 74",
+  "clv": 2.0
  },
  {
   "market": "spread",
@@ -595,7 +833,11 @@
   "model_version": "1.2",
   "model_line": -4.0,
   "close_line": 2.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UNCW 86, MRSH 75",
+  "clv": 1.0
  },
  {
   "market": "total",
@@ -618,7 +860,11 @@
   "model_version": "1.2",
   "model_line": 160.49,
   "close_line": 154.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "W",
+  "units": 0.917,
+  "final": "CAM 76, LONG 79",
+  "clv": 0.0
  },
  {
   "market": "moneyline",
@@ -641,7 +887,11 @@
   "model_version": "1.2",
   "model_line": 0.611,
   "close_line": null,
-  "close_odds": 102.0
+  "close_odds": 102.0,
+  "result": "W",
+  "units": 0.769,
+  "final": "COR 92, LIU 81",
+  "clv": -7.0
  },
  {
   "market": "spread",
@@ -664,7 +914,11 @@
   "model_version": "1.2",
   "model_line": -20.5,
   "close_line": -11.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "DETM 65, PFW 58",
+  "clv": -1.0
  },
  {
   "market": "moneyline",
@@ -687,7 +941,11 @@
   "model_version": "1.2",
   "model_line": 0.396,
   "close_line": null,
-  "close_odds": 220.0
+  "close_odds": 220.0,
+  "result": "W",
+  "units": 2.2,
+  "final": "NKU 84, OAK 75",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -710,7 +968,11 @@
   "model_version": "1.2",
   "model_line": 162.02,
   "close_line": 155.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UWF 60, USF 94",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -733,7 +995,11 @@
   "model_version": "1.2",
   "model_line": -24.5,
   "close_line": -16.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "W",
+  "units": 0.862,
+  "final": "ULM 78, LAM 95",
+  "clv": 1.0
  },
  {
   "market": "spread",
@@ -756,7 +1022,11 @@
   "model_version": "1.2",
   "model_line": -10.5,
   "close_line": 18.5,
-  "close_odds": -114.0
+  "close_odds": -114.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "AMER 81, MD 89",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -779,7 +1049,11 @@
   "model_version": "1.2",
   "model_line": 152.03,
   "close_line": 160.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "TOL 85, OHIO 82",
+  "clv": -1.0
  },
  {
   "market": "spread",
@@ -802,7 +1076,11 @@
   "model_version": "1.2",
   "model_line": -7.5,
   "close_line": -3.5,
-  "close_odds": -116.0
+  "close_odds": -116.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "BGSU 74, KENT 82",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -825,7 +1103,11 @@
   "model_version": "1.2",
   "model_line": 152.18,
   "close_line": 145.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "W",
+  "units": 0.885,
+  "final": "BGSU 74, KENT 82",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -848,7 +1130,11 @@
   "model_version": "1.2",
   "model_line": -8.0,
   "close_line": 12.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "BALL 53, AKR 71",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -871,7 +1157,11 @@
   "model_version": "1.2",
   "model_line": -29.0,
   "close_line": 36.5,
-  "close_odds": -116.0
+  "close_odds": -116.0,
+  "result": "W",
+  "units": 0.877,
+  "final": "TXSO 68, XAV 96",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -894,7 +1184,11 @@
   "model_version": "1.2",
   "model_line": -9.0,
   "close_line": -4.5,
-  "close_odds": -115.0
+  "close_odds": -115.0,
+  "result": "W",
+  "units": 0.926,
+  "final": "SIUE 55, INST 69",
+  "clv": -1.0
  },
  {
   "market": "moneyline",
@@ -917,7 +1211,11 @@
   "model_version": "1.2",
   "model_line": 0.77,
   "close_line": null,
-  "close_odds": -205.0
+  "close_odds": -205.0,
+  "result": "W",
+  "units": 0.459,
+  "final": "SIUE 55, INST 69",
+  "clv": -1.3
  },
  {
   "market": "spread",
@@ -940,7 +1238,11 @@
   "model_version": "1.2",
   "model_line": -5.5,
   "close_line": -1.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "W",
+  "units": 0.962,
+  "final": "CAM 76, LONG 79",
+  "clv": 0.0
  },
  {
   "market": "moneyline",
@@ -963,7 +1265,11 @@
   "model_version": "1.2",
   "model_line": 0.673,
   "close_line": null,
-  "close_odds": -118.0
+  "close_odds": -118.0,
+  "result": "W",
+  "units": 0.893,
+  "final": "CAM 76, LONG 79",
+  "clv": 1.3
  },
  {
   "market": "total",
@@ -986,7 +1292,11 @@
   "model_version": "1.2",
   "model_line": 139.73,
   "close_line": 144.5,
-  "close_odds": -107.0
+  "close_odds": -107.0,
+  "result": "W",
+  "units": 0.935,
+  "final": "GMU 49, HPU 72",
+  "clv": -0.0
  },
  {
   "market": "moneyline",
@@ -1009,7 +1319,11 @@
   "model_version": "1.2",
   "model_line": 0.697,
   "close_line": null,
-  "close_odds": -125.0
+  "close_odds": -125.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "FAU 97, FIU 83",
+  "clv": 0.6
  },
  {
   "market": "moneyline",
@@ -1032,7 +1346,11 @@
   "model_version": "1.2",
   "model_line": 0.893,
   "close_line": null,
-  "close_odds": -250.0
+  "close_odds": -250.0,
+  "result": "W",
+  "units": 0.4,
+  "final": "BUCK 54, DEL 79",
+  "clv": 0.0
  },
  {
   "market": "moneyline",
@@ -1055,7 +1373,11 @@
   "model_version": "1.2",
   "model_line": 0.622,
   "close_line": null,
-  "close_odds": 124.0
+  "close_odds": 124.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UNCW 86, MRSH 75",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -1078,7 +1400,11 @@
   "model_version": "1.2",
   "model_line": 145.07,
   "close_line": 138.5,
-  "close_odds": -114.0
+  "close_odds": -114.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "DART 59, DAV 74",
+  "clv": -1.0
  },
  {
   "market": "total",
@@ -1101,7 +1427,11 @@
   "model_version": "1.2",
   "model_line": 154.25,
   "close_line": 159.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "COR 92, LIU 81",
+  "clv": -0.0
  },
  {
   "market": "total",
@@ -1124,7 +1454,11 @@
   "model_version": "1.2",
   "model_line": 154.09,
   "close_line": 147.5,
-  "close_odds": -107.0
+  "close_odds": -107.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UTM 72, EKU 67",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -1147,7 +1481,11 @@
   "model_version": "1.2",
   "model_line": -4.0,
   "close_line": 7.5,
-  "close_odds": -103.0
+  "close_odds": -103.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "MINN 67, MSU 81",
+  "clv": 1.0
  },
  {
   "market": "total",
@@ -1170,7 +1508,11 @@
   "model_version": "1.2",
   "model_line": 136.63,
   "close_line": 131.5,
-  "close_odds": -107.0
+  "close_odds": -107.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UMES 47, STBK 62",
+  "clv": 1.0
  },
  {
   "market": "spread",
@@ -1193,7 +1535,11 @@
   "model_version": "1.2",
   "model_line": -9.5,
   "close_line": 18.5,
-  "close_odds": -105.0
+  "close_odds": -105.0,
+  "result": "W",
+  "units": 0.893,
+  "final": "UML 82, GTWN 93",
+  "clv": 1.0
  },
  {
   "market": "moneyline",
@@ -1216,7 +1562,11 @@
   "model_version": "1.2",
   "model_line": 0.662,
   "close_line": null,
-  "close_odds": -135.0
+  "close_odds": -135.0,
+  "result": "W",
+  "units": 0.741,
+  "final": "RMU 67, IUIN 70",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -1239,7 +1589,11 @@
   "model_version": "1.2",
   "model_line": -1.5,
   "close_line": 5.5,
-  "close_odds": -105.0
+  "close_odds": -105.0,
+  "result": "W",
+  "units": 0.98,
+  "final": "HARV 48, UNH 55",
+  "clv": -2.0
  },
  {
   "market": "moneyline",
@@ -1262,7 +1616,11 @@
   "model_version": "1.2",
   "model_line": 0.551,
   "close_line": null,
-  "close_odds": 185.0
+  "close_odds": 185.0,
+  "result": "W",
+  "units": 1.5,
+  "final": "HARV 48, UNH 55",
+  "clv": -4.9
  },
  {
   "market": "spread",

@@ -1,24 +1,34 @@
 {
  "overall": {
   "w": 145,
-  "l": 146,
+  "l": 149,
   "p": 0,
-  "units": -4.42,
-  "roi": -1.5,
-  "win_pct": 49.8,
+  "units": -7.42,
+  "roi": -2.5,
+  "win_pct": 49.3,
   "avg_clv": 0.02,
-  "clv_n": 291
+  "clv_n": 294
  },
  "by_market": {
+  "total": {
+   "w": 40,
+   "l": 56,
+   "p": 0,
+   "units": -19.46,
+   "roi": -20.3,
+   "win_pct": 41.7,
+   "avg_clv": -0.01,
+   "clv_n": 96
+  },
   "spread": {
    "w": 66,
-   "l": 66,
+   "l": 67,
    "p": 0,
-   "units": -5.16,
-   "roi": -3.9,
-   "win_pct": 50.0,
+   "units": -6.16,
+   "roi": -4.6,
+   "win_pct": 49.6,
    "avg_clv": 0.2,
-   "clv_n": 132
+   "clv_n": 133
   },
   "moneyline": {
    "w": 39,
@@ -29,16 +39,6 @@
    "win_pct": 60.0,
    "avg_clv": -0.3,
    "clv_n": 65
-  },
-  "total": {
-   "w": 40,
-   "l": 54,
-   "p": 0,
-   "units": -17.46,
-   "roi": -18.6,
-   "win_pct": 42.6,
-   "avg_clv": -0.01,
-   "clv_n": 94
   }
  },
  "curve": [
@@ -114,22 +114,22 @@
   },
   {
    "date": "2026-12-05",
-   "units": -4.42,
-   "day": -5.16
+   "units": -7.42,
+   "day": -8.16
   }
  ],
- "pending": 3,
+ "pending": 0,
  "today": {
   "w": 9,
-  "l": 13,
+  "l": 16,
   "p": 0,
-  "units": -5.16,
-  "roi": -23.5,
-  "win_pct": 40.9,
+  "units": -8.16,
+  "roi": -32.6,
+  "win_pct": 36.0,
   "avg_clv": 0.0,
-  "clv_n": 22,
+  "clv_n": 25,
   "date": "2026-12-05",
-  "pending": 3
+  "pending": 0
  },
  "model_sharp_agree": {
   "w": 26,
@@ -143,27 +143,27 @@
  },
  "sharp_sides": {
   "overall": {
-   "w": 51,
-   "l": 79,
+   "w": 52,
+   "l": 80,
    "p": 0,
-   "units": -32.72,
-   "roi": -25.2,
-   "win_pct": 39.2,
+   "units": -32.79,
+   "roi": -24.8,
+   "win_pct": 39.4,
    "avg_clv": -0.05,
-   "clv_n": 130
+   "clv_n": 132
   },
   "by_market": {
    "spread": {
-    "w": 51,
-    "l": 79,
+    "w": 52,
+    "l": 80,
     "p": 0,
-    "units": -32.72,
-    "roi": -25.2,
-    "win_pct": 39.2,
+    "units": -32.79,
+    "roi": -24.8,
+    "win_pct": 39.4,
     "avg_clv": -0.05,
-    "clv_n": 130
+    "clv_n": 132
    }
   },
-  "pending": 2
+  "pending": 0
  }
 }

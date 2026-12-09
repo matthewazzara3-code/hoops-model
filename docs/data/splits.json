@@ -1,430 +1,538 @@
 {
- "updated": "2026-12-08T20:15:31.433218-05:00",
+ "updated": "2026-12-09T02:03:58.550186-05:00",
  "error": null,
  "games": [
   {
-   "event_id": "35160340",
-   "away": "Georgia",
-   "home": "Duke",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
+   "event_id": "35167131",
+   "away": "UMass Lowell",
+   "home": "Sacred Heart",
+   "when": "Wed 12/9 \u00b7 11:00 AM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Duke",
-      "odds": -850,
-      "handle": 95,
-      "bets": 98,
-      "model_agrees": true
+      "label": "Sacred Heart",
+      "odds": 110,
+      "handle": 29,
+      "bets": 17
      },
      {
-      "label": "Georgia",
-      "odds": 575,
-      "handle": 5,
-      "bets": 2,
-      "model_agrees": false
+      "label": "UMass Lowell",
+      "odds": -130,
+      "handle": 71,
+      "bets": 83
      }
     ],
     "spread": [
      {
-      "label": "Duke -12.5",
-      "odds": -107,
-      "handle": 39,
-      "bets": 70,
-      "model_agrees": "True"
+      "label": "UMass Lowell -2.5",
+      "odds": -108,
+      "handle": 46,
+      "bets": 67
      },
      {
-      "label": "Georgia +12.5",
-      "odds": -113,
-      "handle": 61,
-      "bets": 30,
-      "model_agrees": "False"
+      "label": "Sacred Heart +2.5",
+      "odds": -111,
+      "handle": 54,
+      "bets": 33
      }
     ],
     "total": [
      {
-      "label": "Over 155.5",
-      "odds": -109,
-      "handle": 37,
-      "bets": 69,
-      "model_agrees": "False"
+      "label": "Over 148.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
      },
      {
-      "label": "Under 155.5",
-      "odds": -111,
-      "handle": 63,
-      "bets": 31,
-      "model_agrees": "True"
+      "label": "Under 148.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
      }
     ]
    },
-   "espn_id": "401906786",
-   "model": {
-    "margin": 12.97,
-    "total": 149.29,
-    "home_spread": -13.0
-   }
+   "espn_id": null,
+   "model": null
   },
   {
-   "event_id": "35160346",
-   "away": "Purdue",
-   "home": "Wisconsin",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
+   "event_id": "35166114",
+   "away": "Washington State",
+   "home": "Weber State",
+   "when": "Wed 12/9 \u00b7 2:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Wisconsin",
-      "odds": -162,
-      "handle": 70,
-      "bets": 76,
-      "model_agrees": false
+      "label": "Weber State",
+      "odds": 260,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
      },
      {
-      "label": "Purdue",
-      "odds": 136,
-      "handle": 30,
-      "bets": 24,
-      "model_agrees": true
+      "label": "Washington State",
+      "odds": -325,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
      }
     ],
     "spread": [
      {
-      "label": "Wisconsin -3.5",
-      "odds": -104,
-      "handle": 68,
-      "bets": 65,
-      "model_agrees": "False"
+      "label": "Washington State -7.5",
+      "odds": -109,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
      },
      {
-      "label": "Purdue +3.5",
+      "label": "Weber State +7.5",
+      "odds": -111,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401925918",
+   "model": {
+    "margin": 29.37,
+    "total": 149.9,
+    "home_spread": -29.5
+   }
+  },
+  {
+   "event_id": "35166136",
+   "away": "Denver",
+   "home": "Sam Houston",
+   "when": "Wed 12/9 \u00b7 4:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Sam Houston",
+      "odds": -325,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     },
+     {
+      "label": "Denver",
+      "odds": 260,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
+     }
+    ],
+    "spread": [
+     {
+      "label": "Sam Houston -7.5",
+      "odds": -105,
+      "handle": 96,
+      "bets": 83,
+      "model_agrees": null
+     },
+     {
+      "label": "Denver +7.5",
+      "odds": -115,
+      "handle": 4,
+      "bets": 17,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401921012",
+   "model": {
+    "margin": 0.53,
+    "total": 147.9,
+    "home_spread": -0.5
+   }
+  },
+  {
+   "event_id": "35166135",
+   "away": "West Virginia",
+   "home": "Pittsburgh",
+   "when": "Wed 12/9 \u00b7 6:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Pittsburgh",
+      "odds": 110,
+      "handle": 28,
+      "bets": 76
+     },
+     {
+      "label": "West Virginia",
+      "odds": -130,
+      "handle": 72,
+      "bets": 24
+     }
+    ],
+    "spread": [
+     {
+      "label": "West Virginia -2.5",
+      "odds": -105,
+      "handle": 60,
+      "bets": 36
+     },
+     {
+      "label": "Pittsburgh +2.5",
       "odds": -116,
-      "handle": 32,
-      "bets": 35,
+      "handle": 40,
+      "bets": 64
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 135.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 135.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166109",
+   "away": "Georgia Southern",
+   "home": "Wofford",
+   "when": "Wed 12/9 \u00b7 6:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Wofford",
+      "odds": -230,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Georgia Southern",
+      "odds": 190,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Wofford -5.5",
+      "odds": -115,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Georgia Southern +5.5",
+      "odds": -105,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 164.5",
+      "odds": -115,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 164.5",
+      "odds": -105,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166126",
+   "away": "Michigan",
+   "home": "Rutgers",
+   "when": "Wed 12/9 \u00b7 6:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Rutgers",
+      "odds": 185,
+      "handle": 0,
+      "bets": 2
+     },
+     {
+      "label": "Michigan",
+      "odds": -225,
+      "handle": 100,
+      "bets": 98
+     }
+    ],
+    "spread": [
+     {
+      "label": "Michigan -5.5",
+      "odds": -109,
+      "handle": 37,
+      "bets": 78
+     },
+     {
+      "label": "Rutgers +5.5",
+      "odds": -111,
+      "handle": 63,
+      "bets": 22
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 162.5",
+      "odds": -107,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 162.5",
+      "odds": -113,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166117",
+   "away": "Eastern Illinois",
+   "home": "UMKC",
+   "when": "Wed 12/9 \u00b7 6:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "UMKC",
+      "odds": -575,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Eastern Illinois",
+      "odds": 425,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 142.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 142.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166110",
+   "away": "Rider",
+   "home": "Georgetown",
+   "when": "Wed 12/9 \u00b7 6:30 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "Georgetown -27.5",
+      "odds": -115,
+      "handle": 1,
+      "bets": 50
+     },
+     {
+      "label": "Rider +27.5",
+      "odds": -105,
+      "handle": 99,
+      "bets": 50
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 147.5",
+      "odds": -114,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 147.5",
+      "odds": -106,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166129",
+   "away": "Coastal Carolina",
+   "home": "East Carolina",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "East Carolina",
+      "odds": -278,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Coastal Carolina",
+      "odds": 225,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "East Carolina -6.5",
+      "odds": -116,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Coastal Carolina +6.5",
+      "odds": -105,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 144.5",
+      "odds": -107,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 144.5",
+      "odds": -113,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166118",
+   "away": "Saint Bonaventure",
+   "home": "Siena",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Siena",
+      "odds": 114,
+      "handle": 97,
+      "bets": 50
+     },
+     {
+      "label": "Saint Bonaventure",
+      "odds": -135,
+      "handle": 3,
+      "bets": 50
+     }
+    ],
+    "spread": [
+     {
+      "label": "Saint Bonaventure -2.5",
+      "odds": -104,
+      "handle": 94,
+      "bets": 17
+     },
+     {
+      "label": "Siena +2.5",
+      "odds": -117,
+      "handle": 6,
+      "bets": 83
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 160.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 160.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166116",
+   "away": "North Dakota",
+   "home": "SIU Edwardsville",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "SIU Edwardsville",
+      "odds": -148,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": true
+     },
+     {
+      "label": "North Dakota",
+      "odds": 124,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": false
+     }
+    ],
+    "spread": [
+     {
+      "label": "SIU Edwardsville -2.5",
+      "odds": -111,
+      "handle": 87,
+      "bets": 40,
       "model_agrees": "True"
+     },
+     {
+      "label": "North Dakota +2.5",
+      "odds": -108,
+      "handle": 13,
+      "bets": 60,
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
       "label": "Over 139.5",
-      "odds": -108,
-      "handle": 4,
-      "bets": 50,
+      "odds": -115,
+      "handle": 0,
+      "bets": 0,
       "model_agrees": "True"
      },
      {
       "label": "Under 139.5",
-      "odds": -112,
-      "handle": 96,
-      "bets": 50,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401921885",
-   "model": {
-    "margin": 2.66,
-    "total": 144.12,
-    "home_spread": -2.5
-   }
-  },
-  {
-   "event_id": "35160347",
-   "away": "Queens NC",
-   "home": "Colorado State",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Colorado State",
-      "odds": -700,
-      "handle": 65,
-      "bets": 99,
-      "model_agrees": false
-     },
-     {
-      "label": "Queens NC",
-      "odds": 500,
-      "handle": 35,
-      "bets": 1,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Colorado State -11.5",
-      "odds": -113,
-      "handle": 47,
-      "bets": 41,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Queens NC +11.5",
-      "odds": -107,
-      "handle": 53,
-      "bets": 59,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 166.5",
-      "odds": -109,
+      "odds": -105,
       "handle": 100,
-      "bets": 73,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 166.5",
-      "odds": -111,
-      "handle": 0,
-      "bets": 27,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401922234",
-   "model": {
-    "margin": 9.96,
-    "total": 165.91,
-    "home_spread": -10.0
-   }
-  },
-  {
-   "event_id": "35160348",
-   "away": "South Dakota",
-   "home": "Montana",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Montana",
-      "odds": -218,
-      "handle": 74,
-      "bets": 77,
-      "model_agrees": true
-     },
-     {
-      "label": "South Dakota",
-      "odds": 180,
-      "handle": 26,
-      "bets": 23,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Montana -5.5",
-      "odds": -103,
-      "handle": 89,
-      "bets": 60,
-      "model_agrees": "True"
-     },
-     {
-      "label": "South Dakota +5.5",
-      "odds": -117,
-      "handle": 11,
-      "bets": 40,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 140.5",
-      "odds": -109,
-      "handle": 42,
-      "bets": 50,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 140.5",
-      "odds": -111,
-      "handle": 58,
-      "bets": 50,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401922034",
-   "model": {
-    "margin": 5.97,
-    "total": 142.16,
-    "home_spread": -6.0
-   }
-  },
-  {
-   "event_id": "35160341",
-   "away": "IU Indianapolis",
-   "home": "Kansas State",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Kansas State",
-      "odds": -1650,
-      "handle": 49,
-      "bets": 98,
-      "model_agrees": false
-     },
-     {
-      "label": "IU Indianapolis",
-      "odds": 950,
-      "handle": 51,
-      "bets": 2,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Kansas State -15.5",
-      "odds": -109,
-      "handle": 44,
-      "bets": 88,
-      "model_agrees": "False"
-     },
-     {
-      "label": "IU Indianapolis +15.5",
-      "odds": -111,
-      "handle": 56,
-      "bets": 13,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 166.5",
-      "odds": -110,
-      "handle": 93,
-      "bets": 83,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 166.5",
-      "odds": -110,
-      "handle": 7,
-      "bets": 17,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401909802",
-   "model": {
-    "margin": 9.76,
-    "total": 163.48,
-    "home_spread": -10.0
-   }
-  },
-  {
-   "event_id": "35160345",
-   "away": "Oakland",
-   "home": "Arkansas",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Arkansas",
-      "odds": -8000,
-      "handle": 40,
-      "bets": 95,
-      "model_agrees": true
-     },
-     {
-      "label": "Oakland",
-      "odds": 2200,
-      "handle": 60,
-      "bets": 5,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Arkansas -24.5",
-      "odds": -106,
-      "handle": 100,
-      "bets": 95,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Oakland +24.5",
-      "odds": -114,
-      "handle": 0,
-      "bets": 5,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 151.5",
-      "odds": -108,
-      "handle": 100,
-      "bets": 75,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 151.5",
-      "odds": -112,
-      "handle": 0,
-      "bets": 25,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401928815",
-   "model": {
-    "margin": 24.66,
-    "total": 161.11,
-    "home_spread": -24.5
-   }
-  },
-  {
-   "event_id": "35160343",
-   "away": "North Dakota State",
-   "home": "Idaho",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Idaho",
-      "odds": -122,
-      "handle": 75,
-      "bets": 53,
-      "model_agrees": true
-     },
-     {
-      "label": "North Dakota State",
-      "odds": 102,
-      "handle": 25,
-      "bets": 47,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Idaho -1.5",
-      "odds": -108,
-      "handle": 87,
-      "bets": 50,
-      "model_agrees": "True"
-     },
-     {
-      "label": "North Dakota State +1.5",
-      "odds": -112,
-      "handle": 13,
-      "bets": 50,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 150.5",
-      "odds": -107,
-      "handle": 50,
-      "bets": 75,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 150.5",
-      "odds": -113,
-      "handle": 50,
-      "bets": 25,
+      "bets": 100,
       "model_agrees": "False"
      }
     ]
@@ -437,360 +545,1182 @@
    }
   },
   {
-   "event_id": "35160344",
-   "away": "Northwestern State",
-   "home": "Grand Canyon",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
+   "event_id": "35166119",
+   "away": "Western Michigan",
+   "home": "UMass",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Grand Canyon",
-      "odds": -9000,
-      "handle": 29,
-      "bets": 89,
-      "model_agrees": false
+      "label": "UMass",
+      "odds": -130,
+      "handle": 97,
+      "bets": 67
      },
      {
-      "label": "Northwestern State",
-      "odds": 2500,
-      "handle": 71,
-      "bets": 11,
-      "model_agrees": true
+      "label": "Western Michigan",
+      "odds": 110,
+      "handle": 3,
+      "bets": 33
      }
     ],
     "spread": [
      {
-      "label": "Grand Canyon -23.5",
-      "odds": -112,
-      "handle": 24,
-      "bets": 67,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Northwestern State +23.5",
-      "odds": -108,
-      "handle": 76,
-      "bets": 33,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 144.5",
+      "label": "UMass -1.5",
       "odds": -116,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 144.5",
-      "odds": -104,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401911351",
-   "model": {
-    "margin": 14.37,
-    "total": 146.86,
-    "home_spread": -14.5
-   }
-  },
-  {
-   "event_id": "35160342",
-   "away": "Maine",
-   "home": "DePaul",
-   "when": "Tue 12/8 \u00b7 9:00 PM ET",
-   "markets": {
-    "spread": [
-     {
-      "label": "DePaul -28.5",
-      "odds": -112,
-      "handle": 75,
-      "bets": 78,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Maine +28.5",
-      "odds": -108,
-      "handle": 25,
-      "bets": 22,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 133.5",
-      "odds": -108,
       "handle": 98,
-      "bets": 57,
-      "model_agrees": "True"
+      "bets": 20
      },
      {
-      "label": "Under 133.5",
-      "odds": -112,
+      "label": "Western Michigan +1.5",
+      "odds": -104,
       "handle": 2,
-      "bets": 43,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401909509",
-   "model": {
-    "margin": 22.56,
-    "total": 135.63,
-    "home_spread": -22.5
-   }
-  },
-  {
-   "event_id": "35160349",
-   "away": "USC",
-   "home": "San Diego",
-   "when": "Tue 12/8 \u00b7 9:30 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "San Diego",
-      "odds": 470,
-      "handle": 26,
-      "bets": 5,
-      "model_agrees": true
-     },
-     {
-      "label": "USC",
-      "odds": -650,
-      "handle": 74,
-      "bets": 95,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "USC -10.5",
-      "odds": -118,
-      "handle": 63,
-      "bets": 72,
-      "model_agrees": "False"
-     },
-     {
-      "label": "San Diego +10.5",
-      "odds": -103,
-      "handle": 37,
-      "bets": 28,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 148.5",
-      "odds": -107,
-      "handle": 100,
-      "bets": 73,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 148.5",
-      "odds": -113,
-      "handle": 0,
-      "bets": 27,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401917563",
-   "model": {
-    "margin": -8.52,
-    "total": 153.89,
-    "home_spread": 8.5
-   }
-  },
-  {
-   "event_id": "35160350",
-   "away": "Long Beach State",
-   "home": "San Jose State",
-   "when": "Tue 12/8 \u00b7 10:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "San Jose State",
-      "odds": -395,
-      "handle": 65,
-      "bets": 94,
-      "model_agrees": false
-     },
-     {
-      "label": "Long Beach State",
-      "odds": 310,
-      "handle": 35,
-      "bets": 6,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "San Jose State -7.5",
-      "odds": -114,
-      "handle": 34,
-      "bets": 69,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Long Beach State +7.5",
-      "odds": -106,
-      "handle": 66,
-      "bets": 31,
-      "model_agrees": "True"
+      "bets": 80
      }
     ],
     "total": [
      {
       "label": "Over 144.5",
-      "odds": -109,
-      "handle": 9,
-      "bets": 67,
-      "model_agrees": "True"
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
      },
      {
       "label": "Under 144.5",
-      "odds": -111,
-      "handle": 91,
-      "bets": 33,
-      "model_agrees": "False"
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
      }
     ]
    },
-   "espn_id": "401911475",
-   "model": {
-    "margin": 5.03,
-    "total": 155.35,
-    "home_spread": -5.0
-   }
+   "espn_id": null,
+   "model": null
   },
   {
-   "event_id": "35160352",
-   "away": "Southern Utah",
-   "home": "Washington",
-   "when": "Tue 12/8 \u00b7 10:00 PM ET",
+   "event_id": "35166138",
+   "away": "NJIT",
+   "home": "New Haven",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Washington",
-      "odds": -2800,
+      "label": "New Haven",
+      "odds": -162,
       "handle": 100,
-      "bets": 100,
-      "model_agrees": false
+      "bets": 100
      },
      {
-      "label": "Southern Utah",
-      "odds": 1300,
+      "label": "NJIT",
+      "odds": 136,
       "handle": 0,
-      "bets": 0,
-      "model_agrees": true
+      "bets": 0
      }
     ],
     "spread": [
      {
-      "label": "Washington -18.5",
-      "odds": -109,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "False"
+      "label": "New Haven -3.5",
+      "odds": -106,
+      "handle": 0,
+      "bets": 0
      },
      {
-      "label": "Southern Utah +18.5",
-      "odds": -111,
+      "label": "NJIT +3.5",
+      "odds": -114,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35167125",
+   "away": "Jacksonville",
+   "home": "South Florida",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "South Florida",
+      "odds": -4500,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Jacksonville",
+      "odds": 1700,
       "handle": 0,
-      "bets": 0,
-      "model_agrees": "True"
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "South Florida -19.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Jacksonville +19.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
      }
     ],
     "total": [
      {
-      "label": "Over 149.5",
-      "odds": -105,
-      "handle": 41,
-      "bets": 63,
-      "model_agrees": "True"
+      "label": "Over 154.5",
+      "odds": -115,
+      "handle": 44,
+      "bets": 50
      },
      {
-      "label": "Under 149.5",
-      "odds": -116,
-      "handle": 59,
-      "bets": 38,
-      "model_agrees": "False"
+      "label": "Under 154.5",
+      "odds": -105,
+      "handle": 56,
+      "bets": 50
      }
     ]
    },
-   "espn_id": "401925924",
-   "model": {
-    "margin": 13.46,
-    "total": 154.73,
-    "home_spread": -13.5
-   }
+   "espn_id": null,
+   "model": null
   },
   {
-   "event_id": "35160351",
-   "away": "Mercer",
-   "home": "Arizona State",
-   "when": "Tue 12/8 \u00b7 10:00 PM ET",
+   "event_id": "35166111",
+   "away": "Kennesaw State",
+   "home": "Georgia State",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Arizona State",
-      "odds": -3600,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": false
-     },
-     {
-      "label": "Mercer",
-      "odds": 1500,
+      "label": "Georgia State",
+      "odds": 100,
       "handle": 0,
       "bets": 0,
-      "model_agrees": true
+      "model_agrees": null
+     },
+     {
+      "label": "Kennesaw State",
+      "odds": -120,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
      }
     ],
     "spread": [
      {
-      "label": "Arizona State -19.5",
-      "odds": -110,
-      "handle": 65,
-      "bets": 86,
-      "model_agrees": "False"
+      "label": "Kennesaw State -1.5",
+      "odds": -112,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": null
      },
      {
-      "label": "Mercer +19.5",
+      "label": "Georgia State +1.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     }
+    ]
+   },
+   "espn_id": "401925918",
+   "model": {
+    "margin": 29.37,
+    "total": 149.9,
+    "home_spread": -29.5
+   }
+  },
+  {
+   "event_id": "35166115",
+   "away": "The Citadel",
+   "home": "Georgia Tech",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Georgia Tech",
+      "odds": -1450,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "The Citadel",
+      "odds": 850,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 154.5",
       "odds": -110,
-      "handle": 35,
-      "bets": 14,
-      "model_agrees": "True"
+      "handle": 20,
+      "bets": 50
+     },
+     {
+      "label": "Under 154.5",
+      "odds": -110,
+      "handle": 80,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166121",
+   "away": "James Madison",
+   "home": "North Carolina A&T",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "North Carolina A&T",
+      "odds": 200,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "James Madison",
+      "odds": -245,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 144.5",
+      "odds": -114,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 144.5",
+      "odds": -106,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166112",
+   "away": "Eastern Michigan",
+   "home": "Toledo",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Toledo",
+      "odds": -155,
+      "handle": 76,
+      "bets": 50
+     },
+     {
+      "label": "Eastern Michigan",
+      "odds": 130,
+      "handle": 24,
+      "bets": 50
+     }
+    ],
+    "spread": [
+     {
+      "label": "Toledo -3.5",
+      "odds": -109,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Eastern Michigan +3.5",
+      "odds": -111,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 142.5",
+      "odds": -111,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 142.5",
+      "odds": -109,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166113",
+   "away": "Purdue Fort Wayne",
+   "home": "Xavier",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Xavier",
+      "odds": -20000,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Purdue Fort Wayne",
+      "odds": 3500,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Xavier -27.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Purdue Fort Wayne +27.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 154.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 154.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166122",
+   "away": "Kent State",
+   "home": "Central Michigan",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Central Michigan",
+      "odds": 154,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Kent State",
+      "odds": -185,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "spread": [
+     {
+      "label": "Kent State -4.5",
+      "odds": -111,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Central Michigan +4.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 100
      }
     ],
     "total": [
      {
       "label": "Over 151.5",
-      "odds": -106,
-      "handle": 10,
-      "bets": 43,
-      "model_agrees": "True"
+      "odds": -111,
+      "handle": 0,
+      "bets": 0
      },
      {
       "label": "Under 151.5",
-      "odds": -114,
-      "handle": 90,
-      "bets": 57,
-      "model_agrees": "False"
+      "odds": -109,
+      "handle": 100,
+      "bets": 100
      }
     ]
    },
-   "espn_id": "401921736",
-   "model": {
-    "margin": 9.63,
-    "total": 155.85,
-    "home_spread": -9.5
-   }
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35167124",
+   "away": "American",
+   "home": "George Washington",
+   "when": "Wed 12/9 \u00b7 7:00 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "George Washington -14.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "American +14.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 143.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 143.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166123",
+   "away": "Campbell",
+   "home": "Davidson",
+   "when": "Wed 12/9 \u00b7 7:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Davidson",
+      "odds": -700,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Campbell",
+      "odds": 500,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Davidson -11.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Campbell +11.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 141.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 50
+     },
+     {
+      "label": "Under 141.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35167127",
+   "away": "UT Arlington",
+   "home": "Stephen F. Austin",
+   "when": "Wed 12/9 \u00b7 7:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Stephen F. Austin",
+      "odds": -355,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "UT Arlington",
+      "odds": 280,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 148.5",
+      "odds": -106,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 148.5",
+      "odds": -115,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166124",
+   "away": "UT Martin",
+   "home": "North Alabama",
+   "when": "Wed 12/9 \u00b7 7:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "North Alabama",
+      "odds": 154,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "UT Martin",
+      "odds": -185,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "UT Martin -4.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "North Alabama +4.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 145.5",
+      "odds": -105,
+      "handle": 100,
+      "bets": 50
+     },
+     {
+      "label": "Under 145.5",
+      "odds": -116,
+      "handle": 0,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166134",
+   "away": "SE Missouri State",
+   "home": "Southern Illinois",
+   "when": "Wed 12/9 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Southern Illinois",
+      "odds": -675,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "SE Missouri State",
+      "odds": 490,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Southern Illinois -10.5",
+      "odds": -116,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "SE Missouri State +10.5",
+      "odds": -104,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 156.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 156.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35167130",
+   "away": "Arkansas-Pine Bluff",
+   "home": "Murray State",
+   "when": "Wed 12/9 \u00b7 8:00 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "Murray State -42.5",
+      "odds": -109,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Arkansas-Pine Bluff +42.5",
+      "odds": -111,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35167129",
+   "away": "Queens NC",
+   "home": "Baylor",
+   "when": "Wed 12/9 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Baylor",
+      "odds": -20000,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Queens NC",
+      "odds": 3500,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Baylor -26.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Queens NC +26.5",
+      "odds": -112,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166125",
+   "away": "Michigan State",
+   "home": "Maryland",
+   "when": "Wed 12/9 \u00b7 8:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Maryland",
+      "odds": 160,
+      "handle": 5,
+      "bets": 5
+     },
+     {
+      "label": "Michigan State",
+      "odds": -192,
+      "handle": 95,
+      "bets": 95
+     }
+    ],
+    "spread": [
+     {
+      "label": "Michigan State -4.5",
+      "odds": -110,
+      "handle": 98,
+      "bets": 67
+     },
+     {
+      "label": "Maryland +4.5",
+      "odds": -110,
+      "handle": 2,
+      "bets": 33
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 146.5",
+      "odds": -106,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 146.5",
+      "odds": -114,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166137",
+   "away": "Duquesne",
+   "home": "Robert Morris",
+   "when": "Wed 12/9 \u00b7 8:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Robert Morris",
+      "odds": 470,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Duquesne",
+      "odds": -650,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 132.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 132.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166132",
+   "away": "California Baptist",
+   "home": "Utah",
+   "when": "Wed 12/9 \u00b7 9:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Utah",
+      "odds": -1200,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "California Baptist",
+      "odds": 750,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Utah -13.5",
+      "odds": -116,
+      "handle": 1,
+      "bets": 67
+     },
+     {
+      "label": "California Baptist +13.5",
+      "odds": -104,
+      "handle": 99,
+      "bets": 33
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 135.5",
+      "odds": -108,
+      "handle": 92,
+      "bets": 50
+     },
+     {
+      "label": "Under 135.5",
+      "odds": -112,
+      "handle": 8,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166131",
+   "away": "CSUN",
+   "home": "Fresno State",
+   "when": "Wed 12/9 \u00b7 9:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Fresno State",
+      "odds": -135,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "CSUN",
+      "odds": 114,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Fresno State -2.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 43
+     },
+     {
+      "label": "CSUN +2.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 57
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 164.5",
+      "odds": -108,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 164.5",
+      "odds": -112,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166133",
+   "away": "Northeastern",
+   "home": "Boston College",
+   "when": "Wed 12/9 \u00b7 9:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Boston College",
+      "odds": -1800,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Northeastern",
+      "odds": 1000,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Boston College -15.5",
+      "odds": -116,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Northeastern +15.5",
+      "odds": -104,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 142.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 142.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35167128",
+   "away": "Incarnate Word",
+   "home": "Gonzaga",
+   "when": "Wed 12/9 \u00b7 9:00 PM ET",
+   "markets": {
+    "spread": [
+     {
+      "label": "Gonzaga -34.5",
+      "odds": -115,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Incarnate Word +34.5",
+      "odds": -105,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35167132",
+   "away": "Prairie View",
+   "home": "Pepperdine",
+   "when": "Wed 12/9 \u00b7 9:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Pepperdine",
+      "odds": -2400,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Prairie View",
+      "odds": 1200,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Pepperdine -16.5",
+      "odds": -117,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Prairie View +16.5",
+      "odds": -103,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166120",
+   "away": "Utah State",
+   "home": "BYU",
+   "when": "Wed 12/9 \u00b7 10:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "BYU",
+      "odds": -258,
+      "handle": 99,
+      "bets": 97
+     },
+     {
+      "label": "Utah State",
+      "odds": 210,
+      "handle": 1,
+      "bets": 3
+     }
+    ],
+    "spread": [
+     {
+      "label": "BYU -5.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 90
+     },
+     {
+      "label": "Utah State +5.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 10
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 164.5",
+      "odds": -110,
+      "handle": 99,
+      "bets": 50
+     },
+     {
+      "label": "Under 164.5",
+      "odds": -110,
+      "handle": 1,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166128",
+   "away": "Loyola Marymount",
+   "home": "Nevada",
+   "when": "Wed 12/9 \u00b7 10:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Nevada",
+      "odds": -950,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Loyola Marymount",
+      "odds": 625,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Nevada -12.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Loyola Marymount +12.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 147.5",
+      "odds": -104,
+      "handle": 93,
+      "bets": 50
+     },
+     {
+      "label": "Under 147.5",
+      "odds": -116,
+      "handle": 7,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35166130",
+   "away": "New Mexico State",
+   "home": "Saint Marys",
+   "when": "Wed 12/9 \u00b7 10:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Saint Marys",
+      "odds": -2400,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "New Mexico State",
+      "odds": 1200,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Saint Marys -17.5",
+      "odds": -105,
+      "handle": 0,
+      "bets": 50
+     },
+     {
+      "label": "New Mexico State +17.5",
+      "odds": -116,
+      "handle": 100,
+      "bets": 50
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 144.5",
+      "odds": -113,
+      "handle": 85,
+      "bets": 50
+     },
+     {
+      "label": "Under 144.5",
+      "odds": -107,
+      "handle": 15,
+      "bets": 50
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
   }
  ]
 }

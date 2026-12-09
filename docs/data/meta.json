@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-08T05:47:18.419323-05:00",
- "slate": "2026-12-07",
+ "updated": "2026-12-08T20:15:31.433218-05:00",
+ "slate": "2026-12-08",
  "model_version": "1.2",
  "sharp_markets": [
   "spread"
  ],
- "games_fit": 1991,
- "data_through": "2026-12-06",
+ "games_fit": 2011,
+ "data_through": "2026-12-07",
  "hca_pts": {
   "conference": 2.9,
-  "non_conference": 4.4
+  "non_conference": 4.5
  },
- "league_total": 149.3,
+ "league_total": 149.4,
  "rules": {
   "spread": {
    "min_edge": 3.0,
@@ -37,7 +37,21 @@
  },
  "market_weight": 0.7,
  "log": [
-  "Fit on 1991 games through 2026-12-06",
-  "Splits: 43 games, 16 sides with handle >= bets + 30"
+  "Fit on 2011 games through 2026-12-07",
+  "Splits: 13 games, 14 sides with handle >= bets + 30",
+  "New pick: Georgia @ Duke Under 154.5 (-105) EV 4.7%",
+  "New pick: Oakland @ Arkansas Over 151.5 (-108) EV 9.2%",
+  "New pick: N Dakota St @ Idaho Idaho -1.5 (-108) EV 5.6%",
+  "New pick: N Dakota St @ Idaho Idaho ML (-122) EV 8.9%",
+  "Pass: N Dakota St @ Idaho Over 150.5: Sharp money on the other side (handle beats bets by 25)",
+  "Pass: Purdue @ Wisconsin Over 139.5: Sharp money on the other side (handle beats bets by 46)",
+  "New pick: N'Western St @ Grand Canyon N'Western St +23.5 (-108) EV 13.8%",
+  "New pick: IU Indy @ Kansas St IU Indy +15.5 (-111) EV 6.0%",
+  "New pick: Maine @ DePaul Maine +28.5 (-108) EV 7.8%",
+  "New pick: USC @ San Diego Over 148.5 (-107) EV 4.0%",
+  "New pick: Southern Utah @ Washington Southern Utah +18.5 (-111) EV 4.8%",
+  "Pass: Southern Utah @ Washington Over 149.5: DK line moved 3.0 pts against it",
+  "New pick: Mercer @ Arizona St Mercer +19.5 (-110) EV 14.2%",
+  "Pass: Long Beach St @ San Jos\u00e9 St Over 144.5: Sharp money on the other side (handle beats bets by 58)"
  ]
 }

@@ -1,31 +1,31 @@
 {
- "date": "2026-12-08",
- "updated": "2026-12-09T02:03:58.550186-05:00",
+ "date": "2026-12-09",
+ "updated": "2026-12-10T00:38:57.975286-05:00",
  "games": [
   {
-   "id": "401921090",
-   "date": "2026-12-08T23:00Z",
+   "id": "401923326",
+   "date": "2026-12-09T16:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2378",
-    "name": "UMBC Retrievers",
-    "short": "UMBC",
-    "abbr": "UMBC",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png",
-    "score": 49,
+    "id": "2529",
+    "name": "Sacred Heart Pioneers",
+    "short": "Sacred Heart",
+    "abbr": "SHU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
+    "score": 62,
     "rank": null
    },
    "away": {
-    "id": "2083",
-    "name": "Bucknell Bison",
-    "short": "Bucknell",
-    "abbr": "BUCK",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
-    "score": 51,
+    "id": "2349",
+    "name": "UMass Lowell River Hawks",
+    "short": "UMass Lowell",
+    "abbr": "UML",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
+    "score": 63,
     "rank": null
    },
    "odds": null,
@@ -33,19 +33,19 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 74.3,
-     "away_pts": 69.0,
-     "margin": 5.32,
-     "total": 143.32,
-     "pace": 71.0,
-     "home_spread": -5.5,
-     "home_win": 0.676,
-     "home_ml": -209,
-     "away_ml": 209
+     "home_pts": 77.9,
+     "away_pts": 80.7,
+     "margin": -2.79,
+     "total": 158.58,
+     "pace": 70.5,
+     "home_spread": 3.0,
+     "home_win": 0.407,
+     "home_ml": 145,
+     "away_ml": -145
     },
     "known": true,
     "games_played": [
-     12,
+     9,
      11
     ],
     "markets": {},
@@ -56,82 +56,29 @@
    "picks": []
   },
   {
-   "id": "401906764",
-   "date": "2026-12-08T23:30Z",
-   "neutral": true,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "248",
-    "name": "Houston Cougars",
-    "short": "Houston",
-    "abbr": "HOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-    "score": 84,
-    "rank": 1
-   },
-   "away": {
-    "id": "333",
-    "name": "Alabama Crimson Tide",
-    "short": "Alabama",
-    "abbr": "ALA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "score": 78,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN",
-   "eval": {
-    "model": {
-     "home_pts": 84.8,
-     "away_pts": 68.4,
-     "margin": 16.44,
-     "total": 153.25,
-     "pace": 71.6,
-     "home_spread": -16.5,
-     "home_win": 0.917,
-     "home_ml": -1099,
-     "away_ml": 1099
-    },
-    "known": true,
-    "games_played": [
-     10,
-     9
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401920684",
-   "date": "2026-12-08T23:30Z",
+   "id": "401925951",
+   "date": "2026-12-09T19:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2599",
-    "name": "St. John's Red Storm",
-    "short": "St John's",
-    "abbr": "SJU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-    "score": 85,
-    "rank": 7
+    "id": "2692",
+    "name": "Weber State Wildcats",
+    "short": "Weber St",
+    "abbr": "WEB",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+    "score": 76,
+    "rank": null
    },
    "away": {
-    "id": "2681",
-    "name": "Wagner Seahawks",
-    "short": "Wagner",
-    "abbr": "WAG",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
-    "score": 55,
+    "id": "265",
+    "name": "Washington State Cougars",
+    "short": "Washington St",
+    "abbr": "WSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+    "score": 75,
     "rank": null
    },
    "odds": null,
@@ -139,15 +86,68 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 85.1,
-     "away_pts": 58.3,
-     "margin": 26.76,
-     "total": 143.41,
-     "pace": 71.3,
-     "home_spread": -27.0,
-     "home_win": 0.988,
-     "home_ml": -8084,
-     "away_ml": 8084
+     "home_pts": 77.5,
+     "away_pts": 83.5,
+     "margin": -6.04,
+     "total": 161.04,
+     "pace": 72.3,
+     "home_spread": 6.0,
+     "home_win": 0.304,
+     "home_ml": 229,
+     "away_ml": -229
+    },
+    "known": true,
+    "games_played": [
+     10,
+     11
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401926230",
+   "date": "2026-12-09T21:00Z",
+   "neutral": true,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2172",
+    "name": "Denver Pioneers",
+    "short": "Denver",
+    "abbr": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
+    "score": 64,
+    "rank": null
+   },
+   "away": {
+    "id": "2534",
+    "name": "Sam Houston Bearkats",
+    "short": "Sam Houston",
+    "abbr": "SHSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+    "score": 77,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "YouTube",
+   "eval": {
+    "model": {
+     "home_pts": 68.7,
+     "away_pts": 74.4,
+     "margin": -5.71,
+     "total": 143.15,
+     "pace": 70.4,
+     "home_spread": 5.5,
+     "home_win": 0.316,
+     "home_ml": 217,
+     "away_ml": -217
     },
     "known": true,
     "games_played": [
@@ -162,49 +162,208 @@
    "picks": []
   },
   {
-   "id": "401926836",
-   "date": "2026-12-08T23:30Z",
+   "id": "401919010",
+   "date": "2026-12-09T22:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2619",
-    "name": "Stony Brook Seawolves",
-    "short": "Stony Brook",
-    "abbr": "STBK",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
-    "score": 95,
+    "id": "2655",
+    "name": "Tulane Green Wave",
+    "short": "Tulane",
+    "abbr": "TULN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+    "score": 78,
     "rank": null
    },
    "away": {
-    "id": "111947",
-    "name": "SUNY Canton Roos",
-    "short": "SUNY Canton",
-    "abbr": "NYCA",
+    "id": "2176",
+    "name": "Dillard Blue Devils",
+    "short": "Dillard",
+    "abbr": "DLRD",
     "logo": "",
-    "score": 45,
+    "score": 46,
     "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "FloSports",
+   "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 82.7,
-     "away_pts": 57.2,
-     "margin": 25.55,
-     "total": 139.87,
-     "pace": 67.4,
-     "home_spread": -25.5,
-     "home_win": 0.956,
-     "home_ml": -2160,
-     "away_ml": 2160
+     "home_pts": 87.5,
+     "away_pts": 63.3,
+     "margin": 24.16,
+     "total": 150.74,
+     "pace": 71.9,
+     "home_spread": -24.0,
+     "home_win": 0.953,
+     "home_ml": -2050,
+     "away_ml": 2050
+    },
+    "known": true,
+    "games_played": [
+     10,
+     1
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401909712",
+   "date": "2026-12-09T23:00Z",
+   "neutral": true,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "221",
+    "name": "Pittsburgh Panthers",
+    "short": "Pitt",
+    "abbr": "PITT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+    "score": 59,
+    "rank": 23
+   },
+   "away": {
+    "id": "277",
+    "name": "West Virginia Mountaineers",
+    "short": "West Virginia",
+    "abbr": "WVU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "score": 93,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN2",
+   "eval": {
+    "model": {
+     "home_pts": 66.8,
+     "away_pts": 68.7,
+     "margin": -1.93,
+     "total": 135.49,
+     "pace": 66.4,
+     "home_spread": 2.0,
+     "home_win": 0.436,
+     "home_ml": 130,
+     "away_ml": -130
+    },
+    "known": true,
+    "games_played": [
+     10,
+     9
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401921034",
+   "date": "2026-12-09T23:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2747",
+    "name": "Wofford Terriers",
+    "short": "Wofford",
+    "abbr": "WOF",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
+    "score": 71,
+    "rank": null
+   },
+   "away": {
+    "id": "290",
+    "name": "Georgia Southern Eagles",
+    "short": "GA Southern",
+    "abbr": "GASO",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+    "score": 76,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 86.3,
+     "away_pts": 79.6,
+     "margin": 6.64,
+     "total": 165.91,
+     "pace": 75.4,
+     "home_spread": -6.5,
+     "home_win": 0.716,
+     "home_ml": -252,
+     "away_ml": 252
+    },
+    "known": true,
+    "games_played": [
+     11,
+     11
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401911316",
+   "date": "2026-12-09T23:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "225",
+    "name": "Brown Bears",
+    "short": "Brown",
+    "abbr": "BRWN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+    "score": 91,
+    "rank": null
+   },
+   "away": {
+    "id": "111242",
+    "name": "Wheaton (MA) WHEATON (MA)",
+    "short": "Wheaton (MA)",
+    "abbr": "WCMA",
+    "logo": "",
+    "score": 59,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 79.4,
+     "away_pts": 61.8,
+     "margin": 17.64,
+     "total": 141.18,
+     "pace": 69.3,
+     "home_spread": -17.5,
+     "home_win": 0.88,
+     "home_ml": -735,
+     "away_ml": 735
     },
     "known": false,
     "games_played": [
-     9,
+     12,
      0
     ],
     "markets": {},
@@ -215,29 +374,29 @@
    "picks": []
   },
   {
-   "id": "401925713",
-   "date": "2026-12-08T23:30Z",
+   "id": "401925859",
+   "date": "2026-12-09T23:30Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2737",
-    "name": "Winthrop Eagles",
-    "short": "Winthrop",
-    "abbr": "WIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
-    "score": 118,
+    "id": "218",
+    "name": "Temple Owls",
+    "short": "Temple",
+    "abbr": "TEM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
+    "score": 142,
     "rank": null
    },
    "away": {
-    "id": "3243",
-    "name": "Bob Jones Bruins",
-    "short": "Bob Jones",
-    "abbr": "BOBJ",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3243.png",
-    "score": 66,
+    "id": "2129",
+    "name": "Cheyney (PA) Wolves",
+    "short": "Cheyney (PA)",
+    "abbr": "CHEY",
+    "logo": "",
+    "score": 54,
     "rank": null
    },
    "odds": null,
@@ -245,20 +404,20 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 105.3,
-     "away_pts": 64.5,
-     "margin": 40.85,
-     "total": 169.77,
-     "pace": 75.6,
-     "home_spread": -41.0,
-     "home_win": 0.999,
-     "home_ml": -85140,
-     "away_ml": 85140
+     "home_pts": 97.8,
+     "away_pts": 62.6,
+     "margin": 35.26,
+     "total": 160.38,
+     "pace": 70.7,
+     "home_spread": -35.5,
+     "home_win": 0.997,
+     "home_ml": -35371,
+     "away_ml": 35371
     },
     "known": true,
     "games_played": [
-     10,
-     3
+     9,
+     5
     ],
     "markets": {},
     "blend": {}
@@ -268,8 +427,61 @@
    "picks": []
   },
   {
-   "id": "401921012",
-   "date": "2026-12-08T23:30Z",
+   "id": "401921887",
+   "date": "2026-12-09T23:30Z",
+   "neutral": false,
+   "conf": true,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "164",
+    "name": "Rutgers Scarlet Knights",
+    "short": "Rutgers",
+    "abbr": "RUTG",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "score": 83,
+    "rank": null
+   },
+   "away": {
+    "id": "130",
+    "name": "Michigan Wolverines",
+    "short": "Michigan",
+    "abbr": "MICH",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "score": 73,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "BTN",
+   "eval": {
+    "model": {
+     "home_pts": 82.9,
+     "away_pts": 83.3,
+     "margin": -0.47,
+     "total": 166.23,
+     "pace": 74.4,
+     "home_spread": 0.5,
+     "home_win": 0.485,
+     "home_ml": 106,
+     "away_ml": -106
+    },
+    "known": true,
+    "games_played": [
+     8,
+     10
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401921013",
+   "date": "2026-12-09T23:30Z",
    "neutral": false,
    "conf": false,
    "state": "post",
@@ -281,16 +493,16 @@
     "short": "Kansas City",
     "abbr": "KC",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
-    "score": 74,
+    "score": 82,
     "rank": null
    },
    "away": {
-    "id": "2172",
-    "name": "Denver Pioneers",
-    "short": "Denver",
-    "abbr": "DEN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
-    "score": 77,
+    "id": "2197",
+    "name": "Eastern Illinois Panthers",
+    "short": "E Illinois",
+    "abbr": "EIU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png",
+    "score": 69,
     "rank": null
    },
    "odds": null,
@@ -298,82 +510,73 @@
    "tv": "Summit League Network",
    "eval": {
     "model": {
-     "home_pts": 74.2,
-     "away_pts": 73.7,
-     "margin": 0.53,
-     "total": 147.9,
-     "pace": 66.9,
-     "home_spread": -0.5,
-     "home_win": 0.518,
-     "home_ml": -107,
-     "away_ml": 107
+     "home_pts": 78.9,
+     "away_pts": 70.1,
+     "margin": 8.86,
+     "total": 148.99,
+     "pace": 67.4,
+     "home_spread": -9.0,
+     "home_win": 0.777,
+     "home_ml": -348,
+     "away_ml": 348
     },
     "known": true,
     "games_played": [
-     11,
-     9
+     12,
+     11
     ],
     "markets": {},
     "blend": {}
    },
-   "sharp": {
-    "moneyline": {
-     "home": 0,
-     "away": 0
-    },
-    "spread": {
-     "home": 13,
-     "away": -13
-    }
-   },
+   "sharp": {},
    "passes": [],
    "picks": []
   },
   {
-   "id": "401921883",
-   "date": "2026-12-09T00:00Z",
+   "id": "401909519",
+   "date": "2026-12-09T23:30Z",
    "neutral": false,
-   "conf": true,
+   "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "135",
-    "name": "Minnesota Golden Gophers",
-    "short": "Minnesota",
-    "abbr": "MINN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-    "score": 77,
+    "id": "46",
+    "name": "Georgetown Hoyas",
+    "short": "Georgetown",
+    "abbr": "GTWN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
+    "score": 119,
     "rank": null
    },
    "away": {
-    "id": "356",
-    "name": "Illinois Fighting Illini",
-    "short": "Illinois",
-    "abbr": "ILL",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-    "score": 91,
-    "rank": 2
+    "id": "2520",
+    "name": "Rider Broncs",
+    "short": "Rider",
+    "abbr": "RID",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+    "score": 87,
+    "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "Peacock",
+   "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 70.6,
-     "away_pts": 85.1,
-     "margin": -14.5,
-     "total": 155.61,
-     "pace": 70.3,
-     "home_spread": 14.5,
-     "home_win": 0.111,
-     "home_ml": 798,
-     "away_ml": -798
+     "home_pts": 89.7,
+     "away_pts": 64.1,
+     "margin": 25.62,
+     "total": 153.79,
+     "pace": 67.5,
+     "home_spread": -25.5,
+     "home_win": 0.984,
+     "home_ml": -6305,
+     "away_ml": 6305
     },
     "known": true,
     "games_played": [
      9,
-     9
+     12
     ],
     "markets": {},
     "blend": {}
@@ -383,538 +586,8 @@
    "picks": []
   },
   {
-   "id": "401920431",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "258",
-    "name": "Virginia Cavaliers",
-    "short": "Virginia",
-    "abbr": "UVA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-    "score": 70,
-    "rank": 11
-   },
-   "away": {
-    "id": "2065",
-    "name": "Bethune-Cookman Wildcats",
-    "short": "Bethune",
-    "abbr": "BCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
-    "score": 42,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ACC Network",
-   "eval": {
-    "model": {
-     "home_pts": 91.3,
-     "away_pts": 68.8,
-     "margin": 22.5,
-     "total": 160.15,
-     "pace": 71.0,
-     "home_spread": -22.5,
-     "home_win": 0.971,
-     "home_ml": -3316,
-     "away_ml": 3316
-    },
-    "known": true,
-    "games_played": [
-     10,
-     9
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401920688",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "41",
-    "name": "UConn Huskies",
-    "short": "UConn",
-    "abbr": "CONN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-    "score": 86,
-    "rank": 20
-   },
-   "away": {
-    "id": "2400",
-    "name": "Mississippi Valley State Delta Devils",
-    "short": "Miss Valley St",
-    "abbr": "MVSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
-    "score": 50,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "truTV",
-   "eval": {
-    "model": {
-     "home_pts": 88.7,
-     "away_pts": 57.0,
-     "margin": 31.76,
-     "total": 145.68,
-     "pace": 67.1,
-     "home_spread": -32.0,
-     "home_win": 0.996,
-     "home_ml": -23645,
-     "away_ml": 23645
-    },
-    "known": true,
-    "games_played": [
-     8,
-     8
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401929050",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2710",
-    "name": "Western Illinois Leathernecks",
-    "short": "W Illinois",
-    "abbr": "WIU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
-    "score": 96,
-    "rank": null
-   },
-   "away": {
-    "id": "2591",
-    "name": "St. Ambrose Fighting Bees",
-    "short": "St Ambrose",
-    "abbr": "STAM",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2591.png",
-    "score": 61,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 77.5,
-     "away_pts": 62.0,
-     "margin": 15.44,
-     "total": 139.47,
-     "pace": 68.3,
-     "home_spread": -15.5,
-     "home_win": 0.848,
-     "home_ml": -560,
-     "away_ml": 560
-    },
-    "known": false,
-    "games_played": [
-     11,
-     0
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401929042",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2815",
-    "name": "Lindenwood Lions",
-    "short": "Lindenwood",
-    "abbr": "LIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
-    "score": 109,
-    "rank": null
-   },
-   "away": {
-    "id": "405",
-    "name": "Mission Patriots",
-    "short": "Mission",
-    "abbr": "MIS",
-    "logo": "",
-    "score": 60,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 85.9,
-     "away_pts": 62.1,
-     "margin": 23.85,
-     "total": 148.03,
-     "pace": 73.6,
-     "home_spread": -24.0,
-     "home_win": 0.951,
-     "home_ml": -1955,
-     "away_ml": 1955
-    },
-    "known": true,
-    "games_played": [
-     9,
-     1
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401928813",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "94",
-    "name": "Northern Kentucky Norse",
-    "short": "N Kentucky",
-    "abbr": "NKU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/94.png",
-    "score": 97,
-    "rank": null
-   },
-   "away": {
-    "id": "190",
-    "name": "Defiance Yellow Jackets",
-    "short": "Defiance",
-    "abbr": "DFC",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/190.png",
-    "score": 54,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 82.4,
-     "away_pts": 64.8,
-     "margin": 17.57,
-     "total": 147.26,
-     "pace": 74.0,
-     "home_spread": -17.5,
-     "home_win": 0.889,
-     "home_ml": -801,
-     "away_ml": 801
-    },
-    "known": true,
-    "games_played": [
-     10,
-     1
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401927371",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2050",
-    "name": "Ball State Cardinals",
-    "short": "Ball State",
-    "abbr": "BALL",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
-    "score": 67,
-    "rank": null
-   },
-   "away": {
-    "id": "339",
-    "name": "Evansville Purple Aces",
-    "short": "Evansville",
-    "abbr": "EVAN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
-    "score": 76,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 73.3,
-     "away_pts": 68.3,
-     "margin": 5.02,
-     "total": 141.59,
-     "pace": 67.7,
-     "home_spread": -5.0,
-     "home_win": 0.663,
-     "home_ml": -197,
-     "away_ml": 197
-    },
-    "known": true,
-    "games_played": [
-     9,
-     9
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401926108",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2193",
-    "name": "East Tennessee State Buccaneers",
-    "short": "ETSU",
-    "abbr": "ETSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
-    "score": 88,
-    "rank": null
-   },
-   "away": {
-    "id": "2506",
-    "name": "Presbyterian Blue Hose",
-    "short": "Presbyterian",
-    "abbr": "PRES",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
-    "score": 82,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 73.5,
-     "away_pts": 68.9,
-     "margin": 4.68,
-     "total": 142.4,
-     "pace": 65.7,
-     "home_spread": -4.5,
-     "home_win": 0.653,
-     "home_ml": -188,
-     "away_ml": 188
-    },
-    "known": true,
-    "games_played": [
-     10,
-     9
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401925815",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2405",
-    "name": "Monmouth Hawks",
-    "short": "Monmouth",
-    "abbr": "MONM",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
-    "score": 68,
-    "rank": null
-   },
-   "away": {
-    "id": "2325",
-    "name": "La Salle Explorers",
-    "short": "La Salle",
-    "abbr": "LAS",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
-    "score": 73,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "FloSports",
-   "eval": {
-    "model": {
-     "home_pts": 75.0,
-     "away_pts": 72.5,
-     "margin": 2.5,
-     "total": 147.53,
-     "pace": 71.9,
-     "home_spread": -2.5,
-     "home_win": 0.583,
-     "home_ml": -140,
-     "away_ml": 140
-    },
-    "known": true,
-    "games_played": [
-     9,
-     10
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401924739",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "163",
-    "name": "Princeton Tigers",
-    "short": "Princeton",
-    "abbr": "PRIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png",
-    "score": 103,
-    "rank": null
-   },
-   "away": {
-    "id": "131603",
-    "name": "Bryant & Stratton-Albany Bobcats",
-    "short": "Bryant Str-Alb",
-    "abbr": "B&SA",
-    "logo": "",
-    "score": 66,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 92.8,
-     "away_pts": 54.8,
-     "margin": 38.01,
-     "total": 147.52,
-     "pace": 69.5,
-     "home_spread": -38.0,
-     "home_win": 0.996,
-     "home_ml": -24196,
-     "away_ml": 24196
-    },
-    "known": true,
-    "games_played": [
-     11,
-     1
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401924707",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "171",
-    "name": "Columbia Lions",
-    "short": "Columbia",
-    "abbr": "COLU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
-    "score": 59,
-    "rank": null
-   },
-   "away": {
-    "id": "2275",
-    "name": "Hofstra Pride",
-    "short": "Hofstra",
-    "abbr": "HOF",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png",
-    "score": 69,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 76.3,
-     "away_pts": 65.2,
-     "margin": 11.06,
-     "total": 141.5,
-     "pace": 65.8,
-     "home_spread": -11.0,
-     "home_win": 0.827,
-     "home_ml": -477,
-     "away_ml": 477
-    },
-    "known": true,
-    "games_played": [
-     10,
-     10
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401923318",
-   "date": "2026-12-09T00:00Z",
+   "id": "401937694",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
@@ -926,69 +599,16 @@
     "short": "Cornell",
     "abbr": "COR",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
-    "score": 89,
+    "score": 99,
     "rank": null
    },
    "away": {
-    "id": "399",
-    "name": "UAlbany Great Danes",
-    "short": "UAlbany",
-    "abbr": "UALB",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png",
-    "score": 70,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 88.8,
-     "away_pts": 69.8,
-     "margin": 18.97,
-     "total": 158.53,
-     "pace": 73.5,
-     "home_spread": -19.0,
-     "home_win": 0.947,
-     "home_ml": -1778,
-     "away_ml": 1778
-    },
-    "known": true,
-    "games_played": [
-     10,
-     11
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401921289",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "107",
-    "name": "Holy Cross Crusaders",
-    "short": "Holy Cross",
-    "abbr": "HC",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
-    "score": 89,
-    "rank": null
-   },
-   "away": {
-    "id": "353",
-    "name": "Johnson & Wales Griffins",
-    "short": "J&W",
-    "abbr": "JWU",
+    "id": "131614",
+    "name": "Bryant & Stratton-Syracuse Bobcats",
+    "short": "Bryant Str-Syr",
+    "abbr": "B&SS",
     "logo": "",
-    "score": 67,
+    "score": 82,
     "rank": null
    },
    "odds": null,
@@ -996,121 +616,81 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 80.6,
-     "away_pts": 64.5,
-     "margin": 16.08,
-     "total": 145.17,
-     "pace": 72.9,
-     "home_spread": -16.0,
-     "home_win": 0.877,
-     "home_ml": -712,
-     "away_ml": 712
+     "home_pts": 91.1,
+     "away_pts": 63.5,
+     "margin": 27.65,
+     "total": 154.57,
+     "pace": 73.1,
+     "home_spread": -27.5,
+     "home_win": 0.967,
+     "home_ml": -2963,
+     "away_ml": 2963
     },
-    "known": true,
+    "known": false,
     "games_played": [
-     10,
-     2
+     11,
+     0
     ],
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "spread": {
+     "home": 45,
+     "away": -45
+    },
+    "total": {
+     "over": 7,
+     "under": -7
+    }
+   },
    "passes": [],
    "picks": []
   },
   {
-   "id": "401921269",
-   "date": "2026-12-09T00:00Z",
+   "id": "401931656",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2363",
-    "name": "Manhattan Jaspers",
-    "short": "Manhattan",
-    "abbr": "MAN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
-    "score": 74,
+    "id": "232",
+    "name": "Charleston Cougars",
+    "short": "Charleston",
+    "abbr": "COFC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png",
+    "score": 126,
     "rank": null
    },
    "away": {
-    "id": "2352",
-    "name": "Loyola Maryland Greyhounds",
-    "short": "Loyola MD",
-    "abbr": "L-MD",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
-    "score": 63,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+, Patriot League TV",
-   "eval": {
-    "model": {
-     "home_pts": 76.5,
-     "away_pts": 68.5,
-     "margin": 8.01,
-     "total": 145.02,
-     "pace": 70.1,
-     "home_spread": -8.0,
-     "home_win": 0.75,
-     "home_ml": -299,
-     "away_ml": 299
-    },
-    "known": true,
-    "games_played": [
-     10,
-     9
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401920980",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "236",
-    "name": "Chattanooga Mocs",
-    "short": "Chattanooga",
-    "abbr": "UTC",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
-    "score": 108,
-    "rank": null
-   },
-   "away": {
-    "id": "2932",
-    "name": "Point Skyhawks",
-    "short": "Point",
-    "abbr": "PONT",
+    "id": "2679",
+    "name": "Voorhees Tigers",
+    "short": "Voorhees",
+    "abbr": "VRHS",
     "logo": "",
-    "score": 53,
+    "score": 65,
     "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "ESPN+",
+   "tv": "FloSports",
    "eval": {
     "model": {
-     "home_pts": 91.4,
-     "away_pts": 59.4,
-     "margin": 32.01,
-     "total": 150.77,
-     "pace": 71.7,
-     "home_spread": -32.0,
-     "home_win": 0.987,
-     "home_ml": -7574,
-     "away_ml": 7574
+     "home_pts": 94.0,
+     "away_pts": 58.7,
+     "margin": 35.32,
+     "total": 152.73,
+     "pace": 74.4,
+     "home_spread": -35.5,
+     "home_win": 0.993,
+     "home_ml": -14113,
+     "away_ml": 14113
     },
     "known": true,
     "games_played": [
@@ -1125,82 +705,29 @@
    "picks": []
   },
   {
-   "id": "401920198",
-   "date": "2026-12-09T00:00Z",
+   "id": "401928832",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2603",
-    "name": "Saint Joseph's Hawks",
-    "short": "Saint Joseph's",
-    "abbr": "JOES",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
-    "score": 74,
+    "id": "2750",
+    "name": "Wright State Raiders",
+    "short": "Wright St",
+    "abbr": "WRST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2750.png",
+    "score": 121,
     "rank": null
    },
    "away": {
-    "id": "104",
-    "name": "Boston University Terriers",
-    "short": "Boston U",
-    "abbr": "BU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
-    "score": 63,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+, Patriot League TV",
-   "eval": {
-    "model": {
-     "home_pts": 81.4,
-     "away_pts": 70.1,
-     "margin": 11.34,
-     "total": 151.47,
-     "pace": 71.3,
-     "home_spread": -11.5,
-     "home_win": 0.83,
-     "home_ml": -487,
-     "away_ml": 487
-    },
-    "known": true,
-    "games_played": [
-     9,
-     10
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401920079",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2244",
-    "name": "George Mason Patriots",
-    "short": "George Mason",
-    "abbr": "GMU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
-    "score": 93,
-    "rank": null
-   },
-   "away": {
-    "id": "2415",
-    "name": "Morgan State Bears",
-    "short": "Morgan St",
-    "abbr": "MORG",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png",
-    "score": 64,
+    "id": "508",
+    "name": "Cornerstone CORNERSTNE",
+    "short": "Cornerstone",
+    "abbr": "CRST",
+    "logo": "",
+    "score": 53,
     "rank": null
    },
    "odds": null,
@@ -1208,19 +735,72 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 81.5,
-     "away_pts": 57.8,
-     "margin": 23.7,
-     "total": 139.35,
-     "pace": 69.2,
-     "home_spread": -23.5,
-     "home_win": 0.977,
-     "home_ml": -4219,
-     "away_ml": 4219
+     "home_pts": 89.9,
+     "away_pts": 59.1,
+     "margin": 30.85,
+     "total": 149.01,
+     "pace": 69.1,
+     "home_spread": -31.0,
+     "home_win": 0.98,
+     "home_ml": -4932,
+     "away_ml": 4932
+    },
+    "known": false,
+    "games_played": [
+     10,
+     0
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401926790",
+   "date": "2026-12-10T00:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2247",
+    "name": "Georgia State Panthers",
+    "short": "Georgia St",
+    "abbr": "GAST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+    "score": 73,
+    "rank": null
+   },
+   "away": {
+    "id": "338",
+    "name": "Kennesaw State Owls",
+    "short": "Kennesaw St",
+    "abbr": "KENN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+    "score": 75,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 76.7,
+     "away_pts": 75.7,
+     "margin": 1.0,
+     "total": 152.43,
+     "pace": 72.9,
+     "home_spread": -1.0,
+     "home_win": 0.534,
+     "home_ml": -115,
+     "away_ml": 115
     },
     "known": true,
     "games_played": [
-     9,
+     10,
      10
     ],
     "markets": {},
@@ -1231,50 +811,50 @@
    "picks": []
   },
   {
-   "id": "401919812",
-   "date": "2026-12-09T00:00Z",
+   "id": "401926148",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "87",
-    "name": "Notre Dame Fighting Irish",
-    "short": "Notre Dame",
-    "abbr": "ND",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-    "score": 80,
+    "id": "2565",
+    "name": "SIU Edwardsville Cougars",
+    "short": "SIUE",
+    "abbr": "SIUE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+    "score": 72,
     "rank": null
    },
    "away": {
-    "id": "112358",
-    "name": "Long Island University Sharks",
-    "short": "Long Island",
-    "abbr": "LIU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
-    "score": 46,
+    "id": "155",
+    "name": "North Dakota Fighting Hawks",
+    "short": "North Dakota",
+    "abbr": "UND",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
+    "score": 62,
     "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "ACCNX",
+   "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 88.3,
-     "away_pts": 67.1,
-     "margin": 21.13,
-     "total": 155.42,
-     "pace": 70.8,
-     "home_spread": -21.0,
-     "home_win": 0.964,
-     "home_ml": -2669,
-     "away_ml": 2669
+     "home_pts": 74.7,
+     "away_pts": 70.8,
+     "margin": 3.91,
+     "total": 145.51,
+     "pace": 70.7,
+     "home_spread": -4.0,
+     "home_win": 0.631,
+     "home_ml": -171,
+     "away_ml": 171
     },
     "known": true,
     "games_played": [
      11,
-     10
+     11
     ],
     "markets": {},
     "blend": {}
@@ -1284,50 +864,50 @@
    "picks": []
   },
   {
-   "id": "401919024",
-   "date": "2026-12-09T00:00Z",
+   "id": "401925900",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "5",
-    "name": "UAB Blazers",
-    "short": "UAB",
-    "abbr": "UAB",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-    "score": 62,
+    "id": "2450",
+    "name": "Norfolk State Spartans",
+    "short": "Norfolk St",
+    "abbr": "NORF",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
+    "score": 92,
     "rank": null
    },
    "away": {
-    "id": "2057",
-    "name": "Belmont Bruins",
-    "short": "Belmont",
-    "abbr": "BEL",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
-    "score": 68,
+    "id": "3111",
+    "name": "Apprentice School Builders",
+    "short": "Apprentice",
+    "abbr": "APPR",
+    "logo": "",
+    "score": 47,
     "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "ESPNU",
+   "tv": "MEAC Network",
    "eval": {
     "model": {
-     "home_pts": 76.1,
-     "away_pts": 74.0,
-     "margin": 2.04,
-     "total": 150.06,
+     "home_pts": 74.7,
+     "away_pts": 62.9,
+     "margin": 11.86,
+     "total": 137.59,
      "pace": 69.0,
-     "home_spread": -2.0,
-     "home_win": 0.569,
-     "home_ml": -132,
-     "away_ml": 132
+     "home_spread": -12.0,
+     "home_win": 0.795,
+     "home_ml": -388,
+     "away_ml": 388
     },
     "known": true,
     "games_played": [
-     10,
-     10
+     12,
+     1
     ],
     "markets": {},
     "blend": {}
@@ -1337,188 +917,29 @@
    "picks": []
   },
   {
-   "id": "401909733",
-   "date": "2026-12-09T00:00Z",
+   "id": "401924746",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "154",
-    "name": "Wake Forest Demon Deacons",
-    "short": "Wake Forest",
-    "abbr": "WAKE",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-    "score": 106,
+    "id": "43",
+    "name": "Yale Bulldogs",
+    "short": "Yale",
+    "abbr": "YALE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
+    "score": 98,
     "rank": null
    },
    "away": {
-    "id": "2261",
-    "name": "Hampton Pirates",
-    "short": "Hampton",
-    "abbr": "HAMP",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png",
-    "score": 64,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ACCNX",
-   "eval": {
-    "model": {
-     "home_pts": 82.3,
-     "away_pts": 59.5,
-     "margin": 22.79,
-     "total": 141.75,
-     "pace": 67.8,
-     "home_spread": -23.0,
-     "home_win": 0.972,
-     "home_ml": -3514,
-     "away_ml": 3514
-    },
-    "known": true,
-    "games_played": [
-     10,
-     9
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401909721",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "183",
-    "name": "Syracuse Orange",
-    "short": "Syracuse",
-    "abbr": "SYR",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "score": 81,
-    "rank": null
-   },
-   "away": {
-    "id": "2142",
-    "name": "Colgate Raiders",
-    "short": "Colgate",
-    "abbr": "COLG",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
-    "score": 57,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ACCNX",
-   "eval": {
-    "model": {
-     "home_pts": 77.1,
-     "away_pts": 68.9,
-     "margin": 8.13,
-     "total": 146.02,
-     "pace": 67.8,
-     "home_spread": -8.0,
-     "home_win": 0.75,
-     "home_ml": -300,
-     "away_ml": 300
-    },
-    "known": true,
-    "games_played": [
-     8,
-     10
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401909539",
-   "date": "2026-12-09T00:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2507",
-    "name": "Providence Friars",
-    "short": "Providence",
-    "abbr": "PROV",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
-    "score": 93,
-    "rank": null
-   },
-   "away": {
-    "id": "2217",
-    "name": "Fairfield Stags",
-    "short": "Fairfield",
-    "abbr": "FAIR",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
-    "score": 56,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 77.2,
-     "away_pts": 62.5,
-     "margin": 14.65,
-     "total": 139.73,
-     "pace": 70.0,
-     "home_spread": -14.5,
-     "home_win": 0.894,
-     "home_ml": -840,
-     "away_ml": 840
-    },
-    "known": true,
-    "games_played": [
-     10,
-     10
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401921135",
-   "date": "2026-12-09T00:30Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2641",
-    "name": "Texas Tech Red Raiders",
-    "short": "Texas Tech",
-    "abbr": "TTU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "score": 79,
-    "rank": 8
-   },
-   "away": {
-    "id": "2437",
-    "name": "Omaha Mavericks",
-    "short": "Omaha",
-    "abbr": "OMA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
-    "score": 38,
+    "id": "226",
+    "name": "Rhode Island College Anchormen",
+    "short": "RI College",
+    "abbr": "RIC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/226.png",
+    "score": 47,
     "rank": null
    },
    "odds": null,
@@ -1527,230 +948,18 @@
    "eval": {
     "model": {
      "home_pts": 82.1,
-     "away_pts": 57.3,
-     "margin": 24.84,
-     "total": 139.4,
-     "pace": 67.8,
-     "home_spread": -25.0,
-     "home_win": 0.98,
-     "home_ml": -4981,
-     "away_ml": 4981
+     "away_pts": 59.2,
+     "margin": 22.95,
+     "total": 141.26,
+     "pace": 67.5,
+     "home_spread": -23.0,
+     "home_win": 0.945,
+     "home_ml": -1707,
+     "away_ml": 1707
     },
     "known": true,
     "games_played": [
-     8,
-     11
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401921806",
-   "date": "2026-12-09T00:30Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "96",
-    "name": "Kentucky Wildcats",
-    "short": "Kentucky",
-    "abbr": "UK",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-    "score": 75,
-    "rank": null
-   },
-   "away": {
-    "id": "2803",
-    "name": "Bryant Bulldogs",
-    "short": "Bryant",
-    "abbr": "BRY",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
-    "score": 42,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN2",
-   "eval": {
-    "model": {
-     "home_pts": 82.7,
-     "away_pts": 63.2,
-     "margin": 19.52,
-     "total": 145.87,
-     "pace": 67.2,
-     "home_spread": -19.5,
-     "home_win": 0.95,
-     "home_ml": -1886,
-     "away_ml": 1886
-    },
-    "known": true,
-    "games_played": [
-     9,
-     11
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401911283",
-   "date": "2026-12-09T00:30Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2169",
-    "name": "Delaware State Hornets",
-    "short": "Delaware St",
-    "abbr": "DSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
-    "score": 74,
-    "rank": null
-   },
-   "away": {
-    "id": "2066",
-    "name": "Binghamton Bearcats",
-    "short": "Binghamton",
-    "abbr": "BING",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
-    "score": 57,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "MEAC Network",
-   "eval": {
-    "model": {
-     "home_pts": 70.6,
-     "away_pts": 70.9,
-     "margin": -0.34,
-     "total": 141.5,
-     "pace": 68.0,
-     "home_spread": 0.5,
-     "home_win": 0.488,
-     "home_ml": 105,
-     "away_ml": -105
-    },
-    "known": true,
-    "games_played": [
-     10,
-     11
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401906871",
-   "date": "2026-12-09T01:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "251",
-    "name": "Texas Longhorns",
-    "short": "Texas",
-    "abbr": "TEX",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "score": 83,
-    "rank": 3
-   },
-   "away": {
-    "id": "2296",
-    "name": "Jackson State Tigers",
-    "short": "Jackson St",
-    "abbr": "JKST",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-    "score": 41,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "SECN+",
-   "eval": {
-    "model": {
-     "home_pts": 92.0,
-     "away_pts": 59.6,
-     "margin": 32.39,
-     "total": 151.55,
-     "pace": 75.0,
-     "home_spread": -32.5,
-     "home_win": 0.996,
-     "home_ml": -27638,
-     "away_ml": 27638
-    },
-    "known": true,
-    "games_played": [
-     9,
-     8
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401929369",
-   "date": "2026-12-09T01:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2627",
-    "name": "Tarleton State Texans",
-    "short": "Tarleton St",
-    "abbr": "TAR",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
-    "score": 81,
-    "rank": null
-   },
-   "away": {
-    "id": "126794",
-    "name": "UNT Dallas Trailblazers",
-    "short": "UNT Dallas",
-    "abbr": "UNTD",
-    "logo": "https://a.espncdn.com/guid/86d8d68f-ce55-3657-ab1e-609168a7e097/logos/default.png",
-    "score": 64,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "ESPN+",
-   "eval": {
-    "model": {
-     "home_pts": 83.4,
-     "away_pts": 59.3,
-     "margin": 24.13,
-     "total": 142.71,
-     "pace": 73.9,
-     "home_spread": -24.0,
-     "home_win": 0.953,
-     "home_ml": -2041,
-     "away_ml": 2041
-    },
-    "known": true,
-    "games_played": [
-     10,
+     11,
      1
     ],
     "markets": {},
@@ -1761,29 +970,29 @@
    "picks": []
   },
   {
-   "id": "401929000",
-   "date": "2026-12-09T01:00Z",
+   "id": "401923265",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2674",
-    "name": "Valparaiso Beacons",
-    "short": "Valparaiso",
-    "abbr": "VAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
-    "score": 96,
+    "id": "2226",
+    "name": "Florida Atlantic Owls",
+    "short": "FAU",
+    "abbr": "FAU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+    "score": 88,
     "rank": null
    },
    "away": {
-    "id": "2615",
-    "name": "Saint Xavier Cougars",
-    "short": "Saint Xavier",
-    "abbr": "STX",
+    "id": "2053",
+    "name": "Barry Buccaneers",
+    "short": "Barry",
+    "abbr": "BARR",
     "logo": "",
-    "score": 53,
+    "score": 61,
     "rank": null
    },
    "odds": null,
@@ -1791,15 +1000,15 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 88.1,
-     "away_pts": 60.7,
-     "margin": 27.44,
-     "total": 148.84,
-     "pace": 71.1,
-     "home_spread": -27.5,
-     "home_win": 0.966,
-     "home_ml": -2869,
-     "away_ml": 2869
+     "home_pts": 90.4,
+     "away_pts": 63.7,
+     "margin": 26.7,
+     "total": 154.04,
+     "pace": 71.9,
+     "home_spread": -26.5,
+     "home_win": 0.962,
+     "home_ml": -2563,
+     "away_ml": 2563
     },
     "known": false,
     "games_played": [
@@ -1814,50 +1023,50 @@
    "picks": []
   },
   {
-   "id": "401927359",
-   "date": "2026-12-09T01:00Z",
+   "id": "401921161",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "71",
-    "name": "Bradley Braves",
-    "short": "Bradley",
-    "abbr": "BRAD",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
-    "score": 60,
+    "id": "2448",
+    "name": "North Carolina A&T Aggies",
+    "short": "NC A&T",
+    "abbr": "NCAT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+    "score": 65,
     "rank": null
    },
    "away": {
-    "id": "2739",
-    "name": "Green Bay Phoenix",
-    "short": "Green Bay",
-    "abbr": "GB",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
-    "score": 70,
+    "id": "256",
+    "name": "James Madison Dukes",
+    "short": "James Madison",
+    "abbr": "JMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+    "score": 78,
     "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "ESPN+",
+   "tv": "FloSports",
    "eval": {
     "model": {
-     "home_pts": 67.8,
-     "away_pts": 65.7,
-     "margin": 2.09,
-     "total": 133.5,
-     "pace": 66.1,
-     "home_spread": -2.0,
-     "home_win": 0.571,
-     "home_ml": -133,
-     "away_ml": 133
+     "home_pts": 71.9,
+     "away_pts": 74.0,
+     "margin": -2.09,
+     "total": 145.91,
+     "pace": 69.0,
+     "home_spread": 2.0,
+     "home_win": 0.43,
+     "home_ml": 132,
+     "away_ml": -132
     },
     "known": true,
     "games_played": [
-     10,
-     11
+     9,
+     10
     ],
     "markets": {},
     "blend": {}
@@ -1867,45 +1076,98 @@
    "picks": []
   },
   {
-   "id": "401926870",
-   "date": "2026-12-09T01:00Z",
+   "id": "401920872",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2571",
-    "name": "South Dakota State Jackrabbits",
-    "short": "S Dakota St",
-    "abbr": "SDST",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
-    "score": 84,
+    "id": "2441",
+    "name": "New Haven Chargers",
+    "short": "New Haven",
+    "abbr": "NHVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
+    "score": 60,
     "rank": null
    },
    "away": {
-    "id": "270",
-    "name": "Milwaukee Panthers",
-    "short": "Milwaukee",
-    "abbr": "MILW",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
-    "score": 76,
+    "id": "2885",
+    "name": "NJIT Highlanders",
+    "short": "NJIT",
+    "abbr": "NJIT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+    "score": 63,
     "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "Summit League Network",
+   "tv": "NEC Front Row",
    "eval": {
     "model": {
-     "home_pts": 79.0,
-     "away_pts": 71.1,
-     "margin": 7.9,
-     "total": 150.08,
-     "pace": 68.3,
-     "home_spread": -8.0,
-     "home_win": 0.749,
-     "home_ml": -299,
-     "away_ml": 299
+     "home_pts": 71.1,
+     "away_pts": 59.5,
+     "margin": 11.59,
+     "total": 130.55,
+     "pace": 68.0,
+     "home_spread": -11.5,
+     "home_win": 0.84,
+     "home_ml": -526,
+     "away_ml": 526
+    },
+    "known": true,
+    "games_played": [
+     11,
+     12
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401920312",
+   "date": "2026-12-10T00:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "59",
+    "name": "Georgia Tech Yellow Jackets",
+    "short": "Georgia Tech",
+    "abbr": "GT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "score": 71,
+    "rank": null
+   },
+   "away": {
+    "id": "2643",
+    "name": "The Citadel Bulldogs",
+    "short": "The Citadel",
+    "abbr": "CIT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2643.png",
+    "score": 62,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ACC Network",
+   "eval": {
+    "model": {
+     "home_pts": 80.0,
+     "away_pts": 74.1,
+     "margin": 5.93,
+     "total": 154.07,
+     "pace": 71.7,
+     "home_spread": -6.0,
+     "home_win": 0.693,
+     "home_ml": -226,
+     "away_ml": 226
     },
     "known": true,
     "games_played": [
@@ -1920,82 +1182,29 @@
    "picks": []
   },
   {
-   "id": "401925110",
-   "date": "2026-12-09T01:00Z",
+   "id": "401918998",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
-   "detail": "Final",
+   "detail": "Final/OT",
    "completed": true,
    "home": {
-    "id": "326",
-    "name": "Texas State Bobcats",
-    "short": "Texas St",
-    "abbr": "TXST",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-    "score": 57,
+    "id": "58",
+    "name": "South Florida Bulls",
+    "short": "South Florida",
+    "abbr": "USF",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
+    "score": 85,
     "rank": null
    },
    "away": {
-    "id": "292",
-    "name": "UT Rio Grande Valley Vaqueros",
-    "short": "UT Rio Grande",
-    "abbr": "RGV",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
-    "score": 51,
-    "rank": null
-   },
-   "odds": null,
-   "open": null,
-   "tv": "YouTube",
-   "eval": {
-    "model": {
-     "home_pts": 80.7,
-     "away_pts": 66.8,
-     "margin": 13.88,
-     "total": 147.55,
-     "pace": 67.4,
-     "home_spread": -14.0,
-     "home_win": 0.878,
-     "home_ml": -722,
-     "away_ml": 722
-    },
-    "known": true,
-    "games_played": [
-     12,
-     9
-    ],
-    "markets": {},
-    "blend": {}
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401919052",
-   "date": "2026-12-09T01:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2628",
-    "name": "TCU Horned Frogs",
-    "short": "TCU",
-    "abbr": "TCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
-    "score": 88,
-    "rank": null
-   },
-   "away": {
-    "id": "2011",
-    "name": "Alabama State Hornets",
-    "short": "Alabama St",
-    "abbr": "ALST",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
-    "score": 51,
+    "id": "294",
+    "name": "Jacksonville Dolphins",
+    "short": "Jacksonville",
+    "abbr": "JAX",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
+    "score": 82,
     "rank": null
    },
    "odds": null,
@@ -2003,20 +1212,20 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 96.0,
-     "away_pts": 61.1,
-     "margin": 34.95,
-     "total": 157.13,
-     "pace": 70.8,
-     "home_spread": -35.0,
-     "home_win": 0.998,
-     "home_ml": -60544,
-     "away_ml": 60544
+     "home_pts": 90.8,
+     "away_pts": 67.6,
+     "margin": 23.28,
+     "total": 158.39,
+     "pace": 71.4,
+     "home_spread": -23.5,
+     "home_win": 0.975,
+     "home_ml": -3879,
+     "away_ml": 3879
     },
     "known": true,
     "games_played": [
      9,
-     9
+     10
     ],
     "markets": {},
     "blend": {}
@@ -2026,45 +1235,98 @@
    "picks": []
   },
   {
-   "id": "401918974",
-   "date": "2026-12-09T01:00Z",
+   "id": "401918982",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2567",
-    "name": "SMU Mustangs",
-    "short": "SMU",
-    "abbr": "SMU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
-    "score": 103,
+    "id": "151",
+    "name": "East Carolina Pirates",
+    "short": "East Carolina",
+    "abbr": "ECU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+    "score": 53,
     "rank": null
    },
    "away": {
-    "id": "2636",
-    "name": "UTSA Roadrunners",
-    "short": "UTSA",
-    "abbr": "UTSA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-    "score": 46,
+    "id": "324",
+    "name": "Coastal Carolina Chanticleers",
+    "short": "Coastal",
+    "abbr": "CCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "score": 59,
     "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "ACCNX",
+   "tv": "ESPNU",
    "eval": {
     "model": {
-     "home_pts": 90.3,
-     "away_pts": 68.9,
-     "margin": 21.36,
-     "total": 159.21,
-     "pace": 73.9,
-     "home_spread": -21.5,
-     "home_win": 0.964,
-     "home_ml": -2661,
-     "away_ml": 2661
+     "home_pts": 77.1,
+     "away_pts": 66.6,
+     "margin": 10.51,
+     "total": 143.76,
+     "pace": 71.7,
+     "home_spread": -10.5,
+     "home_win": 0.814,
+     "home_ml": -439,
+     "away_ml": 439
+    },
+    "known": true,
+    "games_played": [
+     10,
+     10
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401911266",
+   "date": "2026-12-10T00:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2561",
+    "name": "Siena Saints",
+    "short": "Siena",
+    "abbr": "SIE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+    "score": 92,
+    "rank": null
+   },
+   "away": {
+    "id": "179",
+    "name": "St. Bonaventure Bonnies",
+    "short": "St Bonaventure",
+    "abbr": "SBU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
+    "score": 90,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 81.7,
+     "away_pts": 81.6,
+     "margin": 0.11,
+     "total": 163.27,
+     "pace": 73.7,
+     "home_spread": 0.0,
+     "home_win": 0.504,
+     "home_ml": -101,
+     "away_ml": 101
     },
     "known": true,
     "games_played": [
@@ -2079,45 +1341,98 @@
    "picks": []
   },
   {
-   "id": "401921884",
-   "date": "2026-12-09T01:09Z",
+   "id": "401911214",
+   "date": "2026-12-10T00:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "45",
+    "name": "George Washington Revolutionaries",
+    "short": "G Washington",
+    "abbr": "GW",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
+    "score": 88,
+    "rank": null
+   },
+   "away": {
+    "id": "44",
+    "name": "American University Eagles",
+    "short": "American",
+    "abbr": "AMER",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+    "score": 67,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 81.1,
+     "away_pts": 64.9,
+     "margin": 16.25,
+     "total": 146.04,
+     "pace": 68.9,
+     "home_spread": -16.0,
+     "home_win": 0.917,
+     "home_ml": -1098,
+     "away_ml": 1098
+    },
+    "known": true,
+    "games_played": [
+     10,
+     11
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401911047",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": true,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "213",
-    "name": "Penn State Nittany Lions",
-    "short": "Penn State",
-    "abbr": "PSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-    "score": 69,
+    "id": "2117",
+    "name": "Central Michigan Chippewas",
+    "short": "C Michigan",
+    "abbr": "CMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+    "score": 71,
     "rank": null
    },
    "away": {
-    "id": "158",
-    "name": "Nebraska Cornhuskers",
-    "short": "Nebraska",
-    "abbr": "NEB",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-    "score": 98,
-    "rank": 24
+    "id": "2309",
+    "name": "Kent State Golden Flashes",
+    "short": "Kent State",
+    "abbr": "KENT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+    "score": 86,
+    "rank": null
    },
    "odds": null,
    "open": null,
-   "tv": "BTN",
+   "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 72.7,
-     "away_pts": 78.2,
-     "margin": -5.48,
-     "total": 150.89,
-     "pace": 68.8,
-     "home_spread": 5.5,
-     "home_win": 0.323,
-     "home_ml": 210,
-     "away_ml": -210
+     "home_pts": 75.0,
+     "away_pts": 77.0,
+     "margin": -2.05,
+     "total": 152.05,
+     "pace": 71.7,
+     "home_spread": 2.0,
+     "home_win": 0.432,
+     "home_ml": 132,
+     "away_ml": -132
     },
     "known": true,
     "games_played": [
@@ -2132,397 +1447,709 @@
    "picks": []
   },
   {
-   "id": "401906786",
-   "date": "2026-12-09T02:00Z",
-   "neutral": true,
-   "conf": false,
+   "id": "401911045",
+   "date": "2026-12-10T00:00Z",
+   "neutral": false,
+   "conf": true,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "150",
-    "name": "Duke Blue Devils",
-    "short": "Duke",
-    "abbr": "DUKE",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-    "score": 74,
-    "rank": 6
-   },
-   "away": {
-    "id": "61",
-    "name": "Georgia Bulldogs",
-    "short": "Georgia",
-    "abbr": "UGA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-    "score": 63,
+    "id": "2649",
+    "name": "Toledo Rockets",
+    "short": "Toledo",
+    "abbr": "TOL",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+    "score": 80,
     "rank": null
    },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -12.5,
-    "home_spread_odds": -107.0,
-    "away_spread_odds": -113.0,
-    "total": 154.5,
-    "over_odds": -115.0,
-    "under_odds": -105.0,
-    "home_ml": -850.0,
-    "away_ml": 575.0
+   "away": {
+    "id": "2199",
+    "name": "Eastern Michigan Eagles",
+    "short": "E Michigan",
+    "abbr": "EMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png",
+    "score": 67,
+    "rank": null
    },
-   "open": {
-    "home_spread": -12.5,
-    "total": 154.5,
-    "home_ml": -850.0,
-    "away_ml": 575.0
-   },
-   "tv": "ESPN",
-   "odds_closed": true,
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 81.1,
-     "away_pts": 68.2,
-     "margin": 12.97,
-     "total": 149.29,
-     "pace": 73.5,
-     "home_spread": -13.0,
-     "home_win": 0.862,
-     "home_ml": -626,
-     "away_ml": 626
+     "home_pts": 72.8,
+     "away_pts": 70.8,
+     "margin": 1.99,
+     "total": 143.54,
+     "pace": 70.1,
+     "home_spread": -2.0,
+     "home_win": 0.567,
+     "home_ml": -131,
+     "away_ml": 131
     },
     "known": true,
     "games_played": [
      9,
      9
     ],
-    "markets": {
-     "spread": {
-      "edge": 0.47,
-      "home": {
-       "line": -12.5,
-       "odds": -107.0,
-       "p": 0.505,
-       "ev": -0.024
-      },
-      "away": {
-       "line": 12.5,
-       "odds": -113.0,
-       "p": 0.495,
-       "ev": -0.066
-      }
-     },
-     "total": {
-      "edge": -5.21,
-      "over": {
-       "line": 154.5,
-       "odds": -115.0,
-       "p": 0.464,
-       "ev": -0.133
-      },
-      "under": {
-       "line": 154.5,
-       "odds": -105.0,
-       "p": 0.536,
-       "ev": 0.047
-      }
-     },
-     "moneyline": {
-      "edge": 0.004,
-      "home": {
-       "odds": -850.0,
-       "p": 0.856,
-       "ev": -0.043
-      },
-      "away": {
-       "odds": 575.0,
-       "p": 0.144,
-       "ev": -0.029
-      }
-     }
-    },
-    "blend": {
-     "margin": 12.64,
-     "total": 152.94,
-     "home_spread": -12.5,
-     "home_win": 0.856,
-     "weight": 0.7
-    }
+    "markets": {},
+    "blend": {}
    },
    "sharp": {},
    "passes": [],
-   "picks": [
-    "401906786-total"
-   ]
+   "picks": []
   },
   {
-   "id": "401928815",
-   "date": "2026-12-09T02:00Z",
+   "id": "401911044",
+   "date": "2026-12-10T00:00Z",
+   "neutral": false,
+   "conf": true,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "113",
+    "name": "Massachusetts Minutemen",
+    "short": "UMass",
+    "abbr": "MASS",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
+    "score": 77,
+    "rank": null
+   },
+   "away": {
+    "id": "2711",
+    "name": "Western Michigan Broncos",
+    "short": "W Michigan",
+    "abbr": "WMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+    "score": 74,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 69.3,
+     "away_pts": 70.8,
+     "margin": -1.41,
+     "total": 140.09,
+     "pace": 71.2,
+     "home_spread": 1.5,
+     "home_win": 0.453,
+     "home_ml": 121,
+     "away_ml": -121
+    },
+    "known": true,
+    "games_played": [
+     8,
+     9
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401909548",
+   "date": "2026-12-10T00:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "8",
-    "name": "Arkansas Razorbacks",
-    "short": "Arkansas",
-    "abbr": "ARK",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-    "score": 91,
+    "id": "2752",
+    "name": "Xavier Musketeers",
+    "short": "Xavier",
+    "abbr": "XAV",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
+    "score": 95,
     "rank": null
    },
    "away": {
-    "id": "2473",
-    "name": "Oakland Golden Grizzlies",
-    "short": "Oakland",
-    "abbr": "OAK",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png",
-    "score": 64,
+    "id": "2870",
+    "name": "Purdue Fort Wayne Mastodons",
+    "short": "Purdue FW",
+    "abbr": "PFW",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png",
+    "score": 55,
     "rank": null
    },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -24.5,
-    "home_spread_odds": -106.0,
-    "away_spread_odds": -114.0,
-    "total": 151.5,
-    "over_odds": -108.0,
-    "under_odds": -112.0,
-    "home_ml": -8000.0,
-    "away_ml": 2200.0
-   },
-   "open": {
-    "home_spread": -24.5,
-    "total": 151.5,
-    "home_ml": -8000.0,
-    "away_ml": 2200.0
-   },
-   "tv": "SEC Network",
-   "odds_closed": true,
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 92.9,
-     "away_pts": 68.2,
-     "margin": 24.66,
-     "total": 161.11,
-     "pace": 69.6,
-     "home_spread": -24.5,
-     "home_win": 0.981,
-     "home_ml": -5145,
-     "away_ml": 5145
+     "home_pts": 88.6,
+     "away_pts": 68.7,
+     "margin": 19.92,
+     "total": 157.35,
+     "pace": 72.6,
+     "home_spread": -20.0,
+     "home_win": 0.955,
+     "home_ml": -2118,
+     "away_ml": 2118
+    },
+    "known": true,
+    "games_played": [
+     10,
+     10
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401928470",
+   "date": "2026-12-10T00:30Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2348",
+    "name": "Louisiana Tech Bulldogs",
+    "short": "Louisiana Tech",
+    "abbr": "LT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+    "score": 81,
+    "rank": null
+   },
+   "away": {
+    "id": "2027",
+    "name": "Arkansas Baptist Buffaloes",
+    "short": "Ark Baptist",
+    "abbr": "ARBA",
+    "logo": "",
+    "score": 63,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 80.4,
+     "away_pts": 49.7,
+     "margin": 30.64,
+     "total": 130.1,
+     "pace": 68.2,
+     "home_spread": -30.5,
+     "home_win": 0.983,
+     "home_ml": -5925,
+     "away_ml": 5925
+    },
+    "known": true,
+    "games_played": [
+     10,
+     1
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401926736",
+   "date": "2026-12-10T00:30Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2453",
+    "name": "North Alabama Lions",
+    "short": "North Alabama",
+    "abbr": "UNA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+    "score": 67,
+    "rank": null
+   },
+   "away": {
+    "id": "2630",
+    "name": "UT Martin Skyhawks",
+    "short": "UT Martin",
+    "abbr": "UTM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
+    "score": 83,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 72.5,
+     "away_pts": 78.1,
+     "margin": -5.64,
+     "total": 150.66,
+     "pace": 70.2,
+     "home_spread": 5.5,
+     "home_win": 0.318,
+     "home_ml": 215,
+     "away_ml": -215
     },
     "known": true,
     "games_played": [
      9,
      11
     ],
-    "markets": {
-     "spread": {
-      "edge": 0.16,
-      "home": {
-       "line": -24.5,
-       "odds": -106.0,
-       "p": 0.502,
-       "ev": -0.025
-      },
-      "away": {
-       "line": 24.5,
-       "odds": -114.0,
-       "p": 0.498,
-       "ev": -0.064
-      }
-     },
-     "total": {
-      "edge": 9.61,
-      "over": {
-       "line": 151.5,
-       "odds": -108.0,
-       "p": 0.567,
-       "ev": 0.092
-      },
-      "under": {
-       "line": 151.5,
-       "odds": -112.0,
-       "p": 0.433,
-       "ev": -0.18
-      }
-     },
-     "moneyline": {
-      "edge": 0.023,
-      "home": {
-       "odds": -8000.0,
-       "p": 0.981,
-       "ev": -0.007
-      },
-      "away": {
-       "odds": 2200.0,
-       "p": 0.019,
-       "ev": -0.552
-      }
-     }
-    },
-    "blend": {
-     "margin": 24.55,
-     "total": 154.38,
-     "home_spread": -24.5,
-     "home_win": 0.981,
-     "weight": 0.7
-    }
+    "markets": {},
+    "blend": {}
    },
    "sharp": {},
    "passes": [],
-   "picks": [
-    "401928815-total"
-   ]
+   "picks": []
   },
   {
-   "id": "401922265",
-   "date": "2026-12-09T02:00Z",
+   "id": "401925090",
+   "date": "2026-12-10T00:30Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "70",
-    "name": "Idaho Vandals",
-    "short": "Idaho",
-    "abbr": "IDHO",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "score": 93,
+    "id": "2617",
+    "name": "Stephen F. Austin Lumberjacks",
+    "short": "SF Austin",
+    "abbr": "SFA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
+    "score": 90,
     "rank": null
    },
    "away": {
-    "id": "2449",
-    "name": "North Dakota State Bison",
-    "short": "N Dakota St",
-    "abbr": "NDSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-    "score": 68,
+    "id": "250",
+    "name": "UT Arlington Mavericks",
+    "short": "UT Arlington",
+    "abbr": "UTA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
+    "score": 79,
     "rank": null
    },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -1.5,
-    "home_spread_odds": -108.0,
-    "away_spread_odds": -112.0,
-    "total": 150.5,
-    "over_odds": -107.0,
-    "under_odds": -113.0,
-    "home_ml": -122.0,
-    "away_ml": 102.0
-   },
-   "open": {
-    "home_spread": -1.5,
-    "total": 150.5,
-    "home_ml": -122.0,
-    "away_ml": 102.0
-   },
+   "odds": null,
+   "open": null,
    "tv": "ESPN+",
-   "odds_closed": true,
    "eval": {
     "model": {
-     "home_pts": 82.2,
-     "away_pts": 75.9,
-     "margin": 6.28,
-     "total": 158.16,
-     "pace": 69.0,
-     "home_spread": -6.5,
-     "home_win": 0.704,
-     "home_ml": -237,
-     "away_ml": 237
+     "home_pts": 83.3,
+     "away_pts": 71.5,
+     "margin": 11.8,
+     "total": 154.74,
+     "pace": 72.0,
+     "home_spread": -12.0,
+     "home_win": 0.84,
+     "home_ml": -523,
+     "away_ml": 523
+    },
+    "known": true,
+    "games_played": [
+     9,
+     9
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401920745",
+   "date": "2026-12-10T00:30Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2166",
+    "name": "Davidson Wildcats",
+    "short": "Davidson",
+    "abbr": "DAV",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
+    "score": 80,
+    "rank": null
+   },
+   "away": {
+    "id": "2097",
+    "name": "Campbell Fighting Camels",
+    "short": "Campbell",
+    "abbr": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+    "score": 70,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 79.3,
+     "away_pts": 64.4,
+     "margin": 14.85,
+     "total": 143.68,
+     "pace": 65.0,
+     "home_spread": -15.0,
+     "home_win": 0.894,
+     "home_ml": -845,
+     "away_ml": 845
     },
     "known": true,
     "games_played": [
      10,
-     13
+     9
     ],
-    "markets": {
-     "spread": {
-      "edge": 4.78,
-      "home": {
-       "line": -1.5,
-       "odds": -108.0,
-       "p": 0.549,
-       "ev": 0.056
-      },
-      "away": {
-       "line": 1.5,
-       "odds": -112.0,
-       "p": 0.451,
-       "ev": -0.145
-      }
-     },
-     "total": {
-      "edge": 7.66,
-      "over": {
-       "line": 150.5,
-       "odds": -107.0,
-       "p": 0.553,
-       "ev": 0.071
-      },
-      "under": {
-       "line": 150.5,
-       "odds": -113.0,
-       "p": 0.447,
-       "ev": -0.158
-      }
-     },
-     "moneyline": {
-      "edge": 0.177,
-      "home": {
-       "odds": -122.0,
-       "p": 0.599,
-       "ev": 0.089
-      },
-      "away": {
-       "odds": 102.0,
-       "p": 0.401,
-       "ev": -0.189
-      }
-     }
-    },
-    "blend": {
-     "margin": 2.93,
-     "total": 152.8,
-     "home_spread": -3.0,
-     "home_win": 0.599,
-     "weight": 0.7
-    }
+    "markets": {},
+    "blend": {}
    },
-   "sharp": {
-    "moneyline": {
-     "home": 0,
-     "away": 0
-    },
-    "spread": {
-     "home": 47,
-     "away": -47
-    },
-    "total": {
-     "over": 0,
-     "under": 0
-    }
-   },
+   "sharp": {},
    "passes": [],
-   "picks": [
-    "401922265-spread",
-    "401922265-moneyline"
-   ]
+   "picks": []
   },
   {
-   "id": "401922234",
-   "date": "2026-12-09T02:00Z",
+   "id": "401909530",
+   "date": "2026-12-10T00:30Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "36",
-    "name": "Colorado State Rams",
-    "short": "Colorado St",
-    "abbr": "CSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
-    "score": 88,
+    "id": "269",
+    "name": "Marquette Golden Eagles",
+    "short": "Marquette",
+    "abbr": "MARQ",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
+    "score": 96,
+    "rank": null
+   },
+   "away": {
+    "id": "160",
+    "name": "New Hampshire Wildcats",
+    "short": "New Hampshire",
+    "abbr": "UNH",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
+    "score": 45,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 76.7,
+     "away_pts": 54.7,
+     "margin": 21.97,
+     "total": 131.36,
+     "pace": 68.5,
+     "home_spread": -22.0,
+     "home_win": 0.969,
+     "home_ml": -3146,
+     "away_ml": 3146
+    },
+    "known": true,
+    "games_played": [
+     10,
+     11
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401932955",
+   "date": "2026-12-10T01:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2755",
+    "name": "Grambling Tigers",
+    "short": "Grambling",
+    "abbr": "GRAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+    "score": 78,
+    "rank": null
+   },
+   "away": {
+    "id": "2299",
+    "name": "Jarvis Christian Bulldogs",
+    "short": "Jarvis Chrstn",
+    "abbr": "JVCU",
+    "logo": "",
+    "score": 51,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "",
+   "eval": {
+    "model": {
+     "home_pts": 87.6,
+     "away_pts": 53.8,
+     "margin": 33.83,
+     "total": 141.42,
+     "pace": 71.7,
+     "home_spread": -34.0,
+     "home_win": 0.991,
+     "home_ml": -10609,
+     "away_ml": 10609
+    },
+    "known": true,
+    "games_played": [
+     9,
+     1
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401927384",
+   "date": "2026-12-10T01:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "93",
+    "name": "Murray State Racers",
+    "short": "Murray St",
+    "abbr": "MUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+    "score": 103,
+    "rank": null
+   },
+   "away": {
+    "id": "2029",
+    "name": "Arkansas-Pine Bluff Golden Lions",
+    "short": "AR-Pine Bluff",
+    "abbr": "UAPB",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
+    "score": 67,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 99.0,
+     "away_pts": 57.4,
+     "margin": 41.58,
+     "total": 156.38,
+     "pace": 77.5,
+     "home_spread": -41.5,
+     "home_win": 1.0,
+     "home_ml": -99900,
+     "away_ml": 99900
+    },
+    "known": true,
+    "games_played": [
+     10,
+     10
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401920956",
+   "date": "2026-12-10T01:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "79",
+    "name": "Southern Illinois Salukis",
+    "short": "S Illinois",
+    "abbr": "SIU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
+    "score": 77,
+    "rank": null
+   },
+   "away": {
+    "id": "2546",
+    "name": "Southeast Missouri State Redhawks",
+    "short": "SE Missouri",
+    "abbr": "SEMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png",
+    "score": 55,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 85.7,
+     "away_pts": 73.0,
+     "margin": 12.75,
+     "total": 158.67,
+     "pace": 72.5,
+     "home_spread": -13.0,
+     "home_win": 0.858,
+     "home_ml": -605,
+     "away_ml": 605
+    },
+    "known": true,
+    "games_played": [
+     9,
+     11
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401920767",
+   "date": "2026-12-10T01:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2634",
+    "name": "Tennessee State Tigers",
+    "short": "Tennessee St",
+    "abbr": "TNST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+    "score": 114,
+    "rank": null
+   },
+   "away": {
+    "id": "3083",
+    "name": "Oakwood Ambassadors",
+    "short": "Oakwood",
+    "abbr": "OAKW",
+    "logo": "",
+    "score": 60,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 92.7,
+     "away_pts": 59.6,
+     "margin": 33.13,
+     "total": 152.28,
+     "pace": 77.4,
+     "home_spread": -33.0,
+     "home_win": 0.989,
+     "home_ml": -9295,
+     "away_ml": 9295
+    },
+    "known": true,
+    "games_played": [
+     8,
+     1
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401917971",
+   "date": "2026-12-10T01:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2000",
+    "name": "Abilene Christian Wildcats",
+    "short": "Abilene Chrstn",
+    "abbr": "ACU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+    "score": 85,
+    "rank": null
+   },
+   "away": {
+    "id": "2810",
+    "name": "Hardin Simmons Cowboys",
+    "short": "Hardin Simmons",
+    "abbr": "HSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2810.png",
+    "score": 61,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 84.4,
+     "away_pts": 62.5,
+     "margin": 21.87,
+     "total": 146.96,
+     "pace": 69.5,
+     "home_spread": -22.0,
+     "home_win": 0.928,
+     "home_ml": -1282,
+     "away_ml": 1282
+    },
+    "known": false,
+    "games_played": [
+     10,
+     0
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401909755",
+   "date": "2026-12-10T01:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "239",
+    "name": "Baylor Bears",
+    "short": "Baylor",
+    "abbr": "BAY",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+    "score": 85,
     "rank": null
    },
    "away": {
@@ -2531,385 +2158,134 @@
     "short": "Queens",
     "abbr": "QUC",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png",
-    "score": 85,
+    "score": 60,
     "rank": null
    },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -11.5,
-    "home_spread_odds": -113.0,
-    "away_spread_odds": -107.0,
-    "total": 166.5,
-    "over_odds": -109.0,
-    "under_odds": -111.0,
-    "home_ml": -700.0,
-    "away_ml": 500.0
-   },
-   "open": {
-    "home_spread": -11.5,
-    "total": 166.5,
-    "home_ml": -700.0,
-    "away_ml": 500.0
-   },
-   "tv": "YouTube",
-   "odds_closed": true,
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 87.9,
-     "away_pts": 78.0,
-     "margin": 9.96,
-     "total": 165.91,
-     "pace": 71.3,
-     "home_spread": -10.0,
-     "home_win": 0.802,
-     "home_ml": -404,
-     "away_ml": 404
+     "home_pts": 92.3,
+     "away_pts": 73.4,
+     "margin": 18.9,
+     "total": 165.61,
+     "pace": 72.7,
+     "home_spread": -19.0,
+     "home_win": 0.944,
+     "home_ml": -1686,
+     "away_ml": 1686
     },
     "known": true,
     "games_played": [
-     10,
-     10
+     9,
+     11
     ],
-    "markets": {
-     "spread": {
-      "edge": -1.54,
-      "home": {
-       "line": -11.5,
-       "odds": -113.0,
-       "p": 0.484,
-       "ev": -0.087
-      },
-      "away": {
-       "line": 11.5,
-       "odds": -107.0,
-       "p": 0.516,
-       "ev": -0.002
-      }
-     },
-     "total": {
-      "edge": -0.59,
-      "over": {
-       "line": 166.5,
-       "odds": -109.0,
-       "p": 0.496,
-       "ev": -0.049
-      },
-      "under": {
-       "line": 166.5,
-       "odds": -111.0,
-       "p": 0.504,
-       "ev": -0.042
-      }
-     },
-     "moneyline": {
-      "edge": -0.038,
-      "home": {
-       "odds": -700.0,
-       "p": 0.826,
-       "ev": -0.056
-      },
-      "away": {
-       "odds": 500.0,
-       "p": 0.174,
-       "ev": 0.044
-      }
-     }
-    },
-    "blend": {
-     "margin": 11.04,
-     "total": 166.32,
-     "home_spread": -11.0,
-     "home_win": 0.826,
-     "weight": 0.7
-    }
+    "markets": {},
+    "blend": {}
    },
    "sharp": {},
    "passes": [],
    "picks": []
   },
   {
-   "id": "401922034",
-   "date": "2026-12-09T02:00Z",
-   "neutral": false,
+   "id": "401921688",
+   "date": "2026-12-10T01:30Z",
+   "neutral": true,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "149",
-    "name": "Montana Grizzlies",
-    "short": "Montana",
-    "abbr": "MONT",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
-    "score": 58,
+    "id": "2184",
+    "name": "Duquesne Dukes",
+    "short": "Duquesne",
+    "abbr": "DUQ",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
+    "score": 66,
     "rank": null
    },
    "away": {
-    "id": "233",
-    "name": "South Dakota Coyotes",
-    "short": "South Dakota",
-    "abbr": "SDAK",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
-    "score": 65,
+    "id": "2523",
+    "name": "Robert Morris Colonials",
+    "short": "Robert Morris",
+    "abbr": "RMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+    "score": 43,
     "rank": null
    },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -5.5,
-    "home_spread_odds": -103.0,
-    "away_spread_odds": -117.0,
-    "total": 140.5,
-    "over_odds": -109.0,
-    "under_odds": -111.0,
-    "home_ml": -218.0,
-    "away_ml": 180.0
-   },
-   "open": {
-    "home_spread": -5.5,
-    "total": 140.5,
-    "home_ml": -218.0,
-    "away_ml": 180.0
-   },
-   "tv": "ESPN+",
-   "odds_closed": true,
+   "odds": null,
+   "open": null,
+   "tv": "SportsNet PIT",
    "eval": {
     "model": {
-     "home_pts": 74.1,
-     "away_pts": 68.1,
-     "margin": 5.97,
-     "total": 142.16,
-     "pace": 68.8,
-     "home_spread": -6.0,
-     "home_win": 0.692,
-     "home_ml": -225,
-     "away_ml": 225
+     "home_pts": 71.0,
+     "away_pts": 65.4,
+     "margin": 5.54,
+     "total": 136.37,
+     "pace": 66.1,
+     "home_spread": -5.5,
+     "home_win": 0.679,
+     "home_ml": -212,
+     "away_ml": 212
     },
     "known": true,
     "games_played": [
      9,
-     13
+     10
     ],
-    "markets": {
-     "spread": {
-      "edge": 0.47,
-      "home": {
-       "line": -5.5,
-       "odds": -103.0,
-       "p": 0.505,
-       "ev": -0.005
-      },
-      "away": {
-       "line": 5.5,
-       "odds": -117.0,
-       "p": 0.495,
-       "ev": -0.081
-      }
-     },
-     "total": {
-      "edge": 1.66,
-      "over": {
-       "line": 140.5,
-       "odds": -109.0,
-       "p": 0.512,
-       "ev": -0.019
-      },
-      "under": {
-       "line": 140.5,
-       "odds": -111.0,
-       "p": 0.488,
-       "ev": -0.072
-      }
-     },
-     "moneyline": {
-      "edge": 0.035,
-      "home": {
-       "odds": -218.0,
-       "p": 0.682,
-       "ev": -0.005
-      },
-      "away": {
-       "odds": 180.0,
-       "p": 0.318,
-       "ev": -0.111
-      }
-     }
-    },
-    "blend": {
-     "margin": 5.64,
-     "total": 141.0,
-     "home_spread": -5.5,
-     "home_win": 0.682,
-     "weight": 0.7
-    }
+    "markets": {},
+    "blend": {}
    },
    "sharp": {},
    "passes": [],
    "picks": []
   },
   {
-   "id": "401921885",
-   "date": "2026-12-09T02:00Z",
+   "id": "401921886",
+   "date": "2026-12-10T01:42Z",
    "neutral": false,
    "conf": true,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "275",
-    "name": "Wisconsin Badgers",
-    "short": "Wisconsin",
-    "abbr": "WIS",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
-    "score": 62,
+    "id": "120",
+    "name": "Maryland Terrapins",
+    "short": "Maryland",
+    "abbr": "MD",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+    "score": 66,
     "rank": null
    },
    "away": {
-    "id": "2509",
-    "name": "Purdue Boilermakers",
-    "short": "Purdue",
-    "abbr": "PUR",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-    "score": 65,
-    "rank": null
-   },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -3.5,
-    "home_spread_odds": -104.0,
-    "away_spread_odds": -116.0,
-    "total": 139.5,
-    "over_odds": -108.0,
-    "under_odds": -112.0,
-    "home_ml": -162.0,
-    "away_ml": 136.0
-   },
-   "open": {
-    "home_spread": -3.5,
-    "total": 139.5,
-    "home_ml": -162.0,
-    "away_ml": 136.0
-   },
-   "tv": "Peacock",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 73.4,
-     "away_pts": 70.7,
-     "margin": 2.66,
-     "total": 144.12,
-     "pace": 65.8,
-     "home_spread": -2.5,
-     "home_win": 0.589,
-     "home_ml": -143,
-     "away_ml": 143
-    },
-    "known": true,
-    "games_played": [
-     9,
-     10
-    ],
-    "markets": {
-     "spread": {
-      "edge": -0.84,
-      "home": {
-       "line": -3.5,
-       "odds": -104.0,
-       "p": 0.492,
-       "ev": -0.036
-      },
-      "away": {
-       "line": 3.5,
-       "odds": -116.0,
-       "p": 0.508,
-       "ev": -0.053
-      }
-     },
-     "total": {
-      "edge": 4.62,
-      "over": {
-       "line": 139.5,
-       "odds": -108.0,
-       "p": 0.532,
-       "ev": 0.025
-      },
-      "under": {
-       "line": 139.5,
-       "odds": -112.0,
-       "p": 0.468,
-       "ev": -0.115
-      }
-     },
-     "moneyline": {
-      "edge": -0.005,
-      "home": {
-       "odds": -162.0,
-       "p": 0.608,
-       "ev": -0.017
-      },
-      "away": {
-       "odds": 136.0,
-       "p": 0.392,
-       "ev": -0.074
-      }
-     }
-    },
-    "blend": {
-     "margin": 3.25,
-     "total": 140.89,
-     "home_spread": -3.0,
-     "home_win": 0.608,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401920723",
-   "date": "2026-12-09T02:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "331",
-    "name": "Eastern Washington Eagles",
-    "short": "E Washington",
-    "abbr": "EWU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
-    "score": 111,
-    "rank": null
-   },
-   "away": {
-    "id": "2465",
-    "name": "Northwest University Eagles",
-    "short": "Northwest U",
-    "abbr": "NWWA",
-    "logo": "",
-    "score": 84,
-    "rank": null
+    "id": "127",
+    "name": "Michigan State Spartans",
+    "short": "Michigan St",
+    "abbr": "MSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "score": 76,
+    "rank": 4
    },
    "odds": null,
    "open": null,
-   "tv": "ESPN+",
+   "tv": "BTN",
    "eval": {
     "model": {
-     "home_pts": 89.0,
-     "away_pts": 67.4,
-     "margin": 21.57,
-     "total": 156.37,
-     "pace": 75.9,
-     "home_spread": -21.5,
-     "home_win": 0.933,
-     "home_ml": -1395,
-     "away_ml": 1395
+     "home_pts": 72.6,
+     "away_pts": 76.6,
+     "margin": -4.0,
+     "total": 149.22,
+     "pace": 68.5,
+     "home_spread": 4.0,
+     "home_win": 0.368,
+     "home_ml": 171,
+     "away_ml": -171
     },
     "known": true,
     "games_played": [
      10,
-     1
+     9
     ],
     "markets": {},
     "blend": {}
@@ -2919,521 +2295,50 @@
    "picks": []
   },
   {
-   "id": "401911351",
-   "date": "2026-12-09T02:00Z",
+   "id": "401937682",
+   "date": "2026-12-10T02:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2253",
-    "name": "Grand Canyon Lopes",
-    "short": "Grand Canyon",
-    "abbr": "GCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
-    "score": 70,
+    "id": "2483",
+    "name": "Oregon Ducks",
+    "short": "Oregon",
+    "abbr": "ORE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "score": 92,
     "rank": null
    },
    "away": {
-    "id": "2466",
-    "name": "Northwestern State Demons",
-    "short": "N'Western St",
-    "abbr": "NWST",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
-    "score": 54,
-    "rank": null
-   },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -23.5,
-    "home_spread_odds": -112.0,
-    "away_spread_odds": -108.0,
-    "total": 144.5,
-    "over_odds": -116.0,
-    "under_odds": -104.0,
-    "home_ml": -9000.0,
-    "away_ml": 2500.0
-   },
-   "open": {
-    "home_spread": -23.5,
-    "total": 144.5,
-    "home_ml": -9000.0,
-    "away_ml": 2500.0
-   },
-   "tv": "MW+",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 80.6,
-     "away_pts": 66.2,
-     "margin": 14.37,
-     "total": 146.86,
-     "pace": 70.7,
-     "home_spread": -14.5,
-     "home_win": 0.887,
-     "home_ml": -782,
-     "away_ml": 782
-    },
-    "known": true,
-    "games_played": [
-     9,
-     9
-    ],
-    "markets": {
-     "spread": {
-      "edge": -9.13,
-      "home": {
-       "line": -23.5,
-       "odds": -112.0,
-       "p": 0.409,
-       "ev": -0.226
-      },
-      "away": {
-       "line": 23.5,
-       "odds": -108.0,
-       "p": 0.591,
-       "ev": 0.138
-      }
-     },
-     "total": {
-      "edge": 2.36,
-      "over": {
-       "line": 144.5,
-       "odds": -116.0,
-       "p": 0.516,
-       "ev": -0.038
-      },
-      "under": {
-       "line": 144.5,
-       "odds": -104.0,
-       "p": 0.484,
-       "ev": -0.052
-      }
-     },
-     "moneyline": {
-      "edge": -0.076,
-      "home": {
-       "odds": -9000.0,
-       "p": 0.96,
-       "ev": -0.03
-      },
-      "away": {
-       "odds": 2500.0,
-       "p": 0.04,
-       "ev": 0.05
-      }
-     }
-    },
-    "blend": {
-     "margin": 20.76,
-     "total": 145.21,
-     "home_spread": -21.0,
-     "home_win": 0.96,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": [
-    "401911351-spread"
-   ]
-  },
-  {
-   "id": "401909802",
-   "date": "2026-12-09T02:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2306",
-    "name": "Kansas State Wildcats",
-    "short": "Kansas St",
-    "abbr": "KSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "score": 81,
-    "rank": null
-   },
-   "away": {
-    "id": "85",
-    "name": "IU Indianapolis Jaguars",
-    "short": "IU Indy",
-    "abbr": "IUIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/85.png",
-    "score": 66,
-    "rank": null
-   },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -15.5,
-    "home_spread_odds": -109.0,
-    "away_spread_odds": -111.0,
-    "total": 166.5,
-    "over_odds": -110.0,
-    "under_odds": -110.0,
-    "home_ml": -1650.0,
-    "away_ml": 950.0
-   },
-   "open": {
-    "home_spread": -15.5,
-    "total": 166.5,
-    "home_ml": -1650.0,
-    "away_ml": 950.0
-   },
-   "tv": "ESPN+",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 86.6,
-     "away_pts": 76.9,
-     "margin": 9.76,
-     "total": 163.48,
-     "pace": 75.8,
-     "home_spread": -10.0,
-     "home_win": 0.794,
-     "home_ml": -386,
-     "away_ml": 386
-    },
-    "known": true,
-    "games_played": [
-     9,
-     10
-    ],
-    "markets": {
-     "spread": {
-      "edge": -5.74,
-      "home": {
-       "line": -15.5,
-       "odds": -109.0,
-       "p": 0.442,
-       "ev": -0.152
-      },
-      "away": {
-       "line": 15.5,
-       "odds": -111.0,
-       "p": 0.558,
-       "ev": 0.06
-      }
-     },
-     "total": {
-      "edge": -3.02,
-      "over": {
-       "line": 166.5,
-       "odds": -110.0,
-       "p": 0.479,
-       "ev": -0.086
-      },
-      "under": {
-       "line": 166.5,
-       "odds": -110.0,
-       "p": 0.521,
-       "ev": -0.005
-      }
-     },
-     "moneyline": {
-      "edge": -0.114,
-      "home": {
-       "odds": -1650.0,
-       "p": 0.877,
-       "ev": -0.07
-      },
-      "away": {
-       "odds": 950.0,
-       "p": 0.123,
-       "ev": 0.294
-      }
-     }
-    },
-    "blend": {
-     "margin": 13.78,
-     "total": 165.59,
-     "home_spread": -14.0,
-     "home_win": 0.877,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": [
-    "401909802-spread"
-   ]
-  },
-  {
-   "id": "401909509",
-   "date": "2026-12-09T02:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "305",
-    "name": "DePaul Blue Demons",
-    "short": "DePaul",
-    "abbr": "DEP",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
-    "score": 74,
-    "rank": null
-   },
-   "away": {
-    "id": "311",
-    "name": "Maine Black Bears",
-    "short": "Maine",
-    "abbr": "ME",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
-    "score": 52,
-    "rank": null
-   },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -28.5,
-    "home_spread_odds": -112.0,
-    "away_spread_odds": -108.0,
-    "total": 133.5,
-    "over_odds": -108.0,
-    "under_odds": -112.0,
-    "home_ml": null,
-    "away_ml": null
-   },
-   "open": {
-    "home_spread": -28.5,
-    "total": 133.5,
-    "home_ml": null,
-    "away_ml": null
-   },
-   "tv": "truTV",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 79.1,
-     "away_pts": 56.5,
-     "margin": 22.56,
-     "total": 135.63,
-     "pace": 67.9,
-     "home_spread": -22.5,
-     "home_win": 0.971,
-     "home_ml": -3358,
-     "away_ml": 3358
-    },
-    "known": true,
-    "games_played": [
-     9,
-     12
-    ],
-    "markets": {
-     "spread": {
-      "edge": -5.94,
-      "home": {
-       "line": -28.5,
-       "odds": -112.0,
-       "p": 0.44,
-       "ev": -0.166
-      },
-      "away": {
-       "line": 28.5,
-       "odds": -108.0,
-       "p": 0.56,
-       "ev": 0.078
-      }
-     },
-     "total": {
-      "edge": 2.13,
-      "over": {
-       "line": 133.5,
-       "odds": -108.0,
-       "p": 0.515,
-       "ev": -0.008
-      },
-      "under": {
-       "line": 133.5,
-       "odds": -112.0,
-       "p": 0.485,
-       "ev": -0.082
-      }
-     }
-    },
-    "blend": {
-     "margin": 26.72,
-     "total": 134.14,
-     "home_spread": -26.5,
-     "home_win": 0.988,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": [
-    "401909509-spread"
-   ]
-  },
-  {
-   "id": "401917563",
-   "date": "2026-12-09T02:30Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "301",
-    "name": "San Diego Toreros",
-    "short": "San Diego",
-    "abbr": "USD",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
+    "id": "2848",
+    "name": "Western Oregon Wolves",
+    "short": "West Oregon",
+    "abbr": "WORU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2848.png",
     "score": 59,
     "rank": null
    },
-   "away": {
-    "id": "30",
-    "name": "USC Trojans",
-    "short": "USC",
-    "abbr": "USC",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-    "score": 66,
-    "rank": 22
-   },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": 10.5,
-    "home_spread_odds": -103.0,
-    "away_spread_odds": -118.0,
-    "total": 148.5,
-    "over_odds": -107.0,
-    "under_odds": -113.0,
-    "home_ml": 470.0,
-    "away_ml": -650.0
-   },
-   "open": {
-    "home_spread": 10.5,
-    "total": 148.5,
-    "home_ml": 470.0,
-    "away_ml": -650.0
-   },
-   "tv": "ESPN2",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 72.7,
-     "away_pts": 81.2,
-     "margin": -8.52,
-     "total": 153.89,
-     "pace": 71.5,
-     "home_spread": 8.5,
-     "home_win": 0.234,
-     "home_ml": 327,
-     "away_ml": -327
-    },
-    "known": true,
-    "games_played": [
-     10,
-     10
-    ],
-    "markets": {
-     "spread": {
-      "edge": 1.98,
-      "home": {
-       "line": 10.5,
-       "odds": -103.0,
-       "p": 0.52,
-       "ev": 0.025
-      },
-      "away": {
-       "line": -10.5,
-       "odds": -118.0,
-       "p": 0.48,
-       "ev": -0.113
-      }
-     },
-     "total": {
-      "edge": 5.39,
-      "over": {
-       "line": 148.5,
-       "odds": -107.0,
-       "p": 0.538,
-       "ev": 0.04
-      },
-      "under": {
-       "line": 148.5,
-       "odds": -113.0,
-       "p": 0.462,
-       "ev": -0.128
-      }
-     },
-     "moneyline": {
-      "edge": 0.066,
-      "home": {
-       "odds": 470.0,
-       "p": 0.2,
-       "ev": 0.139
-      },
-      "away": {
-       "odds": -650.0,
-       "p": 0.8,
-       "ev": -0.077
-      }
-     }
-    },
-    "blend": {
-     "margin": -9.91,
-     "total": 150.12,
-     "home_spread": 10.0,
-     "home_win": 0.2,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": [
-    "401917563-total"
-   ]
-  },
-  {
-   "id": "401929457",
-   "date": "2026-12-09T03:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "2539",
-    "name": "San Francisco Dons",
-    "short": "San Francisco",
-    "abbr": "SF",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png",
-    "score": 111,
-    "rank": null
-   },
-   "away": {
-    "id": "134743",
-    "name": "Grace (CA) Talons",
-    "short": "Grace (CA)",
-    "abbr": "GRCU",
-    "logo": "",
-    "score": 50,
-    "rank": null
-   },
    "odds": null,
    "open": null,
-   "tv": "ESPN+",
+   "tv": "B1G+",
    "eval": {
     "model": {
-     "home_pts": 88.3,
-     "away_pts": 56.2,
-     "margin": 32.18,
-     "total": 144.5,
-     "pace": 69.6,
-     "home_spread": -32.0,
-     "home_win": 0.992,
-     "home_ml": -11997,
-     "away_ml": 11997
+     "home_pts": 93.8,
+     "away_pts": 60.8,
+     "margin": 33.04,
+     "total": 154.58,
+     "pace": 69.0,
+     "home_spread": -33.0,
+     "home_win": 0.986,
+     "home_ml": -7146,
+     "away_ml": 7146
     },
-    "known": true,
+    "known": false,
     "games_played": [
-     10,
-     3
+     9,
+     0
     ],
     "markets": {},
     "blend": {}
@@ -3443,150 +2348,82 @@
    "picks": []
   },
   {
-   "id": "401925924",
-   "date": "2026-12-09T03:00Z",
+   "id": "401929188",
+   "date": "2026-12-10T02:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "264",
-    "name": "Washington Huskies",
-    "short": "Washington",
-    "abbr": "WASH",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-    "score": 87,
+    "id": "2250",
+    "name": "Gonzaga Bulldogs",
+    "short": "Gonzaga",
+    "abbr": "GONZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png",
+    "score": 88,
     "rank": null
    },
    "away": {
-    "id": "253",
-    "name": "Southern Utah Thunderbirds",
-    "short": "Southern Utah",
-    "abbr": "SUU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/253.png",
-    "score": 63,
+    "id": "2916",
+    "name": "Incarnate Word Cardinals",
+    "short": "Incarnate Word",
+    "abbr": "UIW",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
+    "score": 55,
     "rank": null
    },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -18.5,
-    "home_spread_odds": -109.0,
-    "away_spread_odds": -111.0,
-    "total": 149.5,
-    "over_odds": -105.0,
-    "under_odds": -116.0,
-    "home_ml": -2800.0,
-    "away_ml": 1300.0
-   },
-   "open": {
-    "home_spread": -18.5,
-    "total": 149.5,
-    "home_ml": -2800.0,
-    "away_ml": 1300.0
-   },
-   "tv": "BTN",
-   "odds_closed": true,
+   "odds": null,
+   "open": null,
+   "tv": "CW",
    "eval": {
     "model": {
-     "home_pts": 84.1,
-     "away_pts": 70.6,
-     "margin": 13.46,
-     "total": 154.73,
-     "pace": 69.7,
-     "home_spread": -13.5,
-     "home_win": 0.874,
-     "home_ml": -693,
-     "away_ml": 693
+     "home_pts": 92.6,
+     "away_pts": 65.2,
+     "margin": 27.35,
+     "total": 157.77,
+     "pace": 73.5,
+     "home_spread": -27.5,
+     "home_win": 0.989,
+     "home_ml": -9214,
+     "away_ml": 9214
     },
     "known": true,
     "games_played": [
-     10,
-     11
+     9,
+     10
     ],
-    "markets": {
-     "spread": {
-      "edge": -5.04,
-      "home": {
-       "line": -18.5,
-       "odds": -109.0,
-       "p": 0.449,
-       "ev": -0.139
-      },
-      "away": {
-       "line": 18.5,
-       "odds": -111.0,
-       "p": 0.551,
-       "ev": 0.048
-      }
-     },
-     "total": {
-      "edge": 5.23,
-      "over": {
-       "line": 149.5,
-       "odds": -105.0,
-       "p": 0.537,
-       "ev": 0.048
-      },
-      "under": {
-       "line": 149.5,
-       "odds": -116.0,
-       "p": 0.463,
-       "ev": -0.137
-      }
-     },
-     "moneyline": {
-      "edge": -0.057,
-      "home": {
-       "odds": -2800.0,
-       "p": 0.926,
-       "ev": -0.041
-      },
-      "away": {
-       "odds": 1300.0,
-       "p": 0.074,
-       "ev": 0.04
-      }
-     }
-    },
-    "blend": {
-     "margin": 16.99,
-     "total": 151.07,
-     "home_spread": -17.0,
-     "home_win": 0.926,
-     "weight": 0.7
-    }
+    "markets": {},
+    "blend": {}
    },
    "sharp": {},
    "passes": [],
-   "picks": [
-    "401925924-spread"
-   ]
+   "picks": []
   },
   {
-   "id": "401925918",
-   "date": "2026-12-09T03:00Z",
+   "id": "401920346",
+   "date": "2026-12-10T02:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "2502",
-    "name": "Portland State Vikings",
-    "short": "Portland St",
-    "abbr": "PRST",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
-    "score": 102,
+    "id": "254",
+    "name": "Utah Utes",
+    "short": "Utah",
+    "abbr": "UTAH",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+    "score": 77,
     "rank": null
    },
    "away": {
-    "id": "2866",
-    "name": "Evergreen State Geoducks",
-    "short": "Evergreen",
-    "abbr": "ESC",
-    "logo": "",
-    "score": 48,
+    "id": "2856",
+    "name": "California Baptist Lancers",
+    "short": "CA Baptist",
+    "abbr": "CBU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
+    "score": 80,
     "rank": null
    },
    "odds": null,
@@ -3594,270 +2431,460 @@
    "tv": "ESPN+",
    "eval": {
     "model": {
-     "home_pts": 89.6,
-     "away_pts": 60.3,
-     "margin": 29.37,
-     "total": 149.9,
-     "pace": 71.6,
-     "home_spread": -29.5,
-     "home_win": 0.975,
-     "home_ml": -3879,
-     "away_ml": 3879
+     "home_pts": 74.2,
+     "away_pts": 65.5,
+     "margin": 8.67,
+     "total": 139.68,
+     "pace": 65.2,
+     "home_spread": -8.5,
+     "home_win": 0.764,
+     "home_ml": -324,
+     "away_ml": 324
     },
-    "known": false,
+    "known": true,
     "games_played": [
-     11,
-     0
+     8,
+     9
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401920300",
+   "date": "2026-12-10T02:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "278",
+    "name": "Fresno State Bulldogs",
+    "short": "Fresno St",
+    "abbr": "FRES",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+    "score": 89,
+    "rank": null
+   },
+   "away": {
+    "id": "2463",
+    "name": "Cal State Northridge Matadors",
+    "short": "CSU Northridge",
+    "abbr": "CSUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png",
+    "score": 75,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "YouTube",
+   "eval": {
+    "model": {
+     "home_pts": 87.0,
+     "away_pts": 83.5,
+     "margin": 3.47,
+     "total": 170.44,
+     "pace": 76.8,
+     "home_spread": -3.5,
+     "home_win": 0.613,
+     "home_ml": -159,
+     "away_ml": 159
+    },
+    "known": true,
+    "games_played": [
+     10,
+     8
     ],
     "markets": {},
     "blend": {}
    },
    "sharp": {
     "moneyline": {
-     "home": 0
+     "home": -16,
+     "away": 16
     },
     "spread": {
+     "away": 0,
      "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
     }
    },
    "passes": [],
    "picks": []
   },
   {
-   "id": "401921736",
-   "date": "2026-12-09T03:00Z",
+   "id": "401909558",
+   "date": "2026-12-10T02:00Z",
    "neutral": false,
    "conf": false,
    "state": "post",
    "detail": "Final",
    "completed": true,
    "home": {
-    "id": "9",
-    "name": "Arizona State Sun Devils",
-    "short": "Arizona St",
-    "abbr": "ASU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "score": 88,
-    "rank": null
-   },
-   "away": {
-    "id": "2382",
-    "name": "Mercer Bears",
-    "short": "Mercer",
-    "abbr": "MER",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
-    "score": 63,
-    "rank": null
-   },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -19.5,
-    "home_spread_odds": -110.0,
-    "away_spread_odds": -110.0,
-    "total": 151.5,
-    "over_odds": -106.0,
-    "under_odds": -114.0,
-    "home_ml": -3600.0,
-    "away_ml": 1500.0
-   },
-   "open": {
-    "home_spread": -19.5,
-    "total": 151.5,
-    "home_ml": -3600.0,
-    "away_ml": 1500.0
-   },
-   "tv": "ESPN+",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 82.7,
-     "away_pts": 73.1,
-     "margin": 9.63,
-     "total": 155.85,
-     "pace": 71.3,
-     "home_spread": -9.5,
-     "home_win": 0.791,
-     "home_ml": -378,
-     "away_ml": 378
-    },
-    "known": true,
-    "games_played": [
-     9,
-     11
-    ],
-    "markets": {
-     "spread": {
-      "edge": -9.87,
-      "home": {
-       "line": -19.5,
-       "odds": -110.0,
-       "p": 0.402,
-       "ev": -0.233
-      },
-      "away": {
-       "line": 19.5,
-       "odds": -110.0,
-       "p": 0.598,
-       "ev": 0.142
-      }
-     },
-     "total": {
-      "edge": 4.35,
-      "over": {
-       "line": 151.5,
-       "odds": -106.0,
-       "p": 0.53,
-       "ev": 0.031
-      },
-      "under": {
-       "line": 151.5,
-       "odds": -114.0,
-       "p": 0.47,
-       "ev": -0.118
-      }
-     },
-     "moneyline": {
-      "edge": -0.149,
-      "home": {
-       "odds": -3600.0,
-       "p": 0.918,
-       "ev": -0.057
-      },
-      "away": {
-       "odds": 1500.0,
-       "p": 0.082,
-       "ev": 0.314
-      }
-     }
-    },
-    "blend": {
-     "margin": 16.54,
-     "total": 152.8,
-     "home_spread": -16.5,
-     "home_win": 0.918,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": [
-    "401921736-spread"
-   ]
-  },
-  {
-   "id": "401911475",
-   "date": "2026-12-09T03:00Z",
-   "neutral": false,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "23",
-    "name": "San Jos\u00e9 State Spartans",
-    "short": "San Jos\u00e9 St",
-    "abbr": "SJSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
+    "id": "103",
+    "name": "Boston College Eagles",
+    "short": "Boston College",
+    "abbr": "BC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
     "score": 80,
     "rank": null
    },
    "away": {
-    "id": "299",
-    "name": "Long Beach State Beach",
-    "short": "Long Beach St",
-    "abbr": "LBSU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
-    "score": 71,
+    "id": "111",
+    "name": "Northeastern Huskies",
+    "short": "Northeastern",
+    "abbr": "NE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
+    "score": 58,
     "rank": null
    },
-   "odds": {
-    "provider": "Draft Kings",
-    "home_spread": -7.5,
-    "home_spread_odds": -114.0,
-    "away_spread_odds": -106.0,
-    "total": 144.5,
-    "over_odds": -109.0,
-    "under_odds": -111.0,
-    "home_ml": -395.0,
-    "away_ml": 310.0
-   },
-   "open": {
-    "home_spread": -7.5,
-    "total": 144.5,
-    "home_ml": -395.0,
-    "away_ml": 310.0
-   },
-   "tv": "MW+",
-   "odds_closed": true,
+   "odds": null,
+   "open": null,
+   "tv": "ACC Network",
    "eval": {
     "model": {
-     "home_pts": 80.2,
-     "away_pts": 75.2,
-     "margin": 5.03,
-     "total": 155.35,
+     "home_pts": 81.5,
+     "away_pts": 68.4,
+     "margin": 13.16,
+     "total": 149.87,
      "pace": 67.4,
-     "home_spread": -5.0,
-     "home_win": 0.664,
-     "home_ml": -197,
-     "away_ml": 197
+     "home_spread": -13.0,
+     "home_win": 0.869,
+     "home_ml": -661,
+     "away_ml": 661
+    },
+    "known": true,
+    "games_played": [
+     10,
+     10
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401926120",
+   "date": "2026-12-10T02:30Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2492",
+    "name": "Pepperdine Waves",
+    "short": "Pepperdine",
+    "abbr": "PEPP",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
+    "score": 75,
+    "rank": null
+   },
+   "away": {
+    "id": "2504",
+    "name": "Prairie View A&M Panthers",
+    "short": "Prairie View",
+    "abbr": "PV",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+    "score": 68,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 81.5,
+     "away_pts": 69.0,
+     "margin": 12.53,
+     "total": 150.53,
+     "pace": 71.1,
+     "home_spread": -12.5,
+     "home_win": 0.854,
+     "home_ml": -585,
+     "away_ml": 585
+    },
+    "known": true,
+    "games_played": [
+     11,
+     9
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401921743",
+   "date": "2026-12-10T03:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "252",
+    "name": "BYU Cougars",
+    "short": "BYU",
+    "abbr": "BYU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "score": 82,
+    "rank": 19
+   },
+   "away": {
+    "id": "328",
+    "name": "Utah State Aggies",
+    "short": "Utah State",
+    "abbr": "USU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+    "score": 95,
+    "rank": 25
+   },
+   "odds": null,
+   "open": null,
+   "tv": "FS1",
+   "eval": {
+    "model": {
+     "home_pts": 82.6,
+     "away_pts": 82.5,
+     "margin": 0.04,
+     "total": 165.09,
+     "pace": 73.1,
+     "home_spread": 0.0,
+     "home_win": 0.501,
+     "home_ml": -101,
+     "away_ml": 101
     },
     "known": true,
     "games_played": [
      9,
      9
     ],
-    "markets": {
-     "spread": {
-      "edge": -2.47,
-      "home": {
-       "line": -7.5,
-       "odds": -114.0,
-       "p": 0.475,
-       "ev": -0.108
-      },
-      "away": {
-       "line": 7.5,
-       "odds": -106.0,
-       "p": 0.525,
-       "ev": 0.02
-      }
-     },
-     "total": {
-      "edge": 10.85,
-      "over": {
-       "line": 144.5,
-       "odds": -109.0,
-       "p": 0.575,
-       "ev": 0.103
-      },
-      "under": {
-       "line": 144.5,
-       "odds": -111.0,
-       "p": 0.425,
-       "ev": -0.193
-      }
-     },
-     "moneyline": {
-      "edge": -0.102,
-      "home": {
-       "odds": -395.0,
-       "p": 0.715,
-       "ev": -0.104
-      },
-      "away": {
-       "odds": 310.0,
-       "p": 0.285,
-       "ev": 0.168
-      }
-     }
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401920351",
+   "date": "2026-12-10T03:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "16",
+    "name": "Sacramento State Hornets",
+    "short": "Sacramento St",
+    "abbr": "SAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+    "score": 116,
+    "rank": null
+   },
+   "away": {
+    "id": "3246",
+    "name": "Bethesda Flames",
+    "short": "Bethesda",
+    "abbr": "BTHS",
+    "logo": "",
+    "score": 55,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 101.9,
+     "away_pts": 56.3,
+     "margin": 45.58,
+     "total": 158.16,
+     "pace": 79.9,
+     "home_spread": -45.5,
+     "home_win": 1.0,
+     "home_ml": -99900,
+     "away_ml": 99900
     },
-    "blend": {
-     "margin": 6.76,
-     "total": 147.76,
-     "home_spread": -7.0,
-     "home_win": 0.715,
-     "weight": 0.7
-    }
+    "known": true,
+    "games_played": [
+     7,
+     7
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401917564",
+   "date": "2026-12-10T03:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2608",
+    "name": "Saint Mary's Gaels",
+    "short": "Saint Mary's",
+    "abbr": "SMC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2608.png",
+    "score": 77,
+    "rank": null
+   },
+   "away": {
+    "id": "166",
+    "name": "New Mexico State Aggies",
+    "short": "New Mexico St",
+    "abbr": "NMSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
+    "score": 73,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "ESPN+",
+   "eval": {
+    "model": {
+     "home_pts": 87.4,
+     "away_pts": 67.1,
+     "margin": 20.34,
+     "total": 154.55,
+     "pace": 69.6,
+     "home_spread": -20.5,
+     "home_win": 0.956,
+     "home_ml": -2194,
+     "away_ml": 2194
+    },
+    "known": true,
+    "games_played": [
+     11,
+     9
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401911461",
+   "date": "2026-12-10T03:00Z",
+   "neutral": false,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2440",
+    "name": "Nevada Wolf Pack",
+    "short": "Nevada",
+    "abbr": "NEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+    "score": 78,
+    "rank": null
+   },
+   "away": {
+    "id": "2351",
+    "name": "Loyola Marymount Lions",
+    "short": "LMU",
+    "abbr": "LMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+    "score": 68,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "MW+",
+   "eval": {
+    "model": {
+     "home_pts": 81.1,
+     "away_pts": 67.7,
+     "margin": 13.47,
+     "total": 148.82,
+     "pace": 71.2,
+     "home_spread": -13.5,
+     "home_win": 0.871,
+     "home_ml": -677,
+     "away_ml": 677
+    },
+    "known": true,
+    "games_played": [
+     9,
+     11
+    ],
+    "markets": {},
+    "blend": {}
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401929006",
+   "date": "2026-12-10T04:59Z",
+   "neutral": false,
+   "conf": false,
+   "state": "in",
+   "detail": "5:21 - 1st",
+   "completed": false,
+   "home": {
+    "id": "62",
+    "name": "Hawai'i Rainbow Warriors",
+    "short": "Hawai'i",
+    "abbr": "HAW",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
+    "score": 35,
+    "rank": null
+   },
+   "away": {
+    "id": "2267",
+    "name": "Hawai\u02bbi Hilo Vulcans",
+    "short": "Hawai\u02bbi Hilo",
+    "abbr": "HAWH",
+    "logo": "",
+    "score": 23,
+    "rank": null
+   },
+   "odds": null,
+   "open": null,
+   "tv": "MW+",
+   "eval": {
+    "model": {
+     "home_pts": 82.1,
+     "away_pts": 59.0,
+     "margin": 23.1,
+     "total": 141.13,
+     "pace": 70.6,
+     "home_spread": -23.0,
+     "home_win": 0.938,
+     "home_ml": -1519,
+     "away_ml": 1519
+    },
+    "known": false,
+    "games_played": [
+     8,
+     0
+    ],
+    "markets": {},
+    "blend": {}
    },
    "sharp": {},
    "passes": [],

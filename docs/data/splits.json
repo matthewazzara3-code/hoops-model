@@ -1,58 +1,68 @@
 {
- "updated": "2026-12-10T05:44:10.636744-05:00",
+ "updated": "2026-12-10T09:16:35.745352-05:00",
  "error": null,
  "games": [
   {
    "event_id": "35171253",
    "away": "Lamar",
    "home": "Portland",
-   "when": "Thu 12/10 \u00b7 2:00 PM ET",
+   "when": "Thu 12/10 \u00b7 4:00 PM ET",
    "markets": {
     "moneyline": [
      {
       "label": "Portland",
-      "odds": -110,
-      "handle": 99,
-      "bets": 58
+      "odds": -102,
+      "handle": 13,
+      "bets": 43,
+      "model_agrees": false
      },
      {
       "label": "Lamar",
-      "odds": -109,
-      "handle": 1,
-      "bets": 42
+      "odds": -119,
+      "handle": 87,
+      "bets": 57,
+      "model_agrees": true
      }
     ],
     "spread": [
      {
       "label": "Lamar -1.5",
-      "odds": -109,
-      "handle": 69,
-      "bets": 30
+      "odds": -102,
+      "handle": 59,
+      "bets": 36,
+      "model_agrees": "True"
      },
      {
       "label": "Portland +1.5",
-      "odds": -111,
-      "handle": 31,
-      "bets": 70
+      "odds": -118,
+      "handle": 41,
+      "bets": 64,
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
-      "label": "Over 162.5",
-      "odds": -105,
-      "handle": 99,
-      "bets": 33
+      "label": "Over 161.5",
+      "odds": -112,
+      "handle": 35,
+      "bets": 25,
+      "model_agrees": "True"
      },
      {
-      "label": "Under 162.5",
-      "odds": -115,
-      "handle": 1,
-      "bets": 67
+      "label": "Under 161.5",
+      "odds": -108,
+      "handle": 65,
+      "bets": 75,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401917565",
+   "model": {
+    "margin": -3.16,
+    "total": 167.11,
+    "home_spread": 3.0
+   }
   },
   {
    "event_id": "35171255",
@@ -64,47 +74,57 @@
      {
       "label": "Iowa",
       "odds": 102,
-      "handle": 86,
-      "bets": 33
+      "handle": 77,
+      "bets": 39,
+      "model_agrees": true
      },
      {
       "label": "Iowa State",
       "odds": -123,
-      "handle": 14,
-      "bets": 67
+      "handle": 23,
+      "bets": 61,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
       "label": "Iowa State -1.5",
       "odds": -111,
-      "handle": 80,
-      "bets": 73
+      "handle": 62,
+      "bets": 57,
+      "model_agrees": "False"
      },
      {
       "label": "Iowa +1.5",
       "odds": -109,
-      "handle": 20,
-      "bets": 27
+      "handle": 38,
+      "bets": 43,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 133.5",
       "odds": -106,
-      "handle": 2,
-      "bets": 50
+      "handle": 50,
+      "bets": 63,
+      "model_agrees": "True"
      },
      {
       "label": "Under 133.5",
       "odds": -114,
-      "handle": 98,
-      "bets": 50
+      "handle": 50,
+      "bets": 38,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401909778",
+   "model": {
+    "margin": 3.5,
+    "total": 136.73,
+    "home_spread": -3.5
+   }
   },
   {
    "event_id": "35171260",
@@ -115,48 +135,58 @@
     "moneyline": [
      {
       "label": "Delaware",
-      "odds": 112,
-      "handle": 81,
-      "bets": 64
+      "odds": 122,
+      "handle": 42,
+      "bets": 52,
+      "model_agrees": true
      },
      {
       "label": "William & Mary",
-      "odds": -135,
-      "handle": 19,
-      "bets": 36
+      "odds": -148,
+      "handle": 58,
+      "bets": 48,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
       "label": "William & Mary -2.5",
-      "odds": 100,
-      "handle": 12,
-      "bets": 20
+      "odds": -118,
+      "handle": 37,
+      "bets": 25,
+      "model_agrees": "False"
      },
      {
       "label": "Delaware +2.5",
-      "odds": -121,
-      "handle": 88,
-      "bets": 80
+      "odds": -102,
+      "handle": 63,
+      "bets": 75,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 155.5",
-      "odds": -105,
-      "handle": 0,
-      "bets": 0
+      "label": "Over 154.5",
+      "odds": -113,
+      "handle": 97,
+      "bets": 14,
+      "model_agrees": "False"
      },
      {
-      "label": "Under 155.5",
-      "odds": -115,
-      "handle": 100,
-      "bets": 100
+      "label": "Under 154.5",
+      "odds": -107,
+      "handle": 3,
+      "bets": 86,
+      "model_agrees": "True"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401918459",
+   "model": {
+    "margin": 6.73,
+    "total": 151.44,
+    "home_spread": -6.5
+   }
   },
   {
    "event_id": "35171259",
@@ -168,47 +198,57 @@
      {
       "label": "Merrimack",
       "odds": -189,
-      "handle": 33,
-      "bets": 83
+      "handle": 4,
+      "bets": 77,
+      "model_agrees": true
      },
      {
       "label": "Vermont",
       "odds": 156,
-      "handle": 67,
-      "bets": 17
+      "handle": 96,
+      "bets": 23,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
       "label": "Merrimack -4.5",
-      "odds": -106,
-      "handle": 100,
-      "bets": 83
+      "odds": -114,
+      "handle": 96,
+      "bets": 70,
+      "model_agrees": "True"
      },
      {
       "label": "Vermont +4.5",
-      "odds": -114,
-      "handle": 0,
-      "bets": 17
+      "odds": -106,
+      "handle": 4,
+      "bets": 30,
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
-      "label": "Over 126.5",
-      "odds": -108,
-      "handle": 26,
-      "bets": 50
+      "label": "Over 125.5",
+      "odds": -113,
+      "handle": 99,
+      "bets": 67,
+      "model_agrees": "True"
      },
      {
-      "label": "Under 126.5",
-      "odds": -111,
-      "handle": 74,
-      "bets": 50
+      "label": "Under 125.5",
+      "odds": -107,
+      "handle": 1,
+      "bets": 33,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401920697",
+   "model": {
+    "margin": 7.45,
+    "total": 137.06,
+    "home_spread": -7.5
+   }
   },
   {
    "event_id": "35171254",
@@ -222,54 +262,116 @@
       "odds": -960,
       "handle": 100,
       "bets": 100,
-      "model_agrees": null
+      "model_agrees": true
      },
      {
       "label": "Bryant",
       "odds": 680,
       "handle": 0,
       "bets": 0,
-      "model_agrees": null
+      "model_agrees": false
      }
     ],
     "spread": [
      {
-      "label": "Fordham -12.5",
-      "odds": -112,
-      "handle": 58,
-      "bets": 33,
-      "model_agrees": null
+      "label": "Fordham -13.5",
+      "odds": -102,
+      "handle": 88,
+      "bets": 40,
+      "model_agrees": "True"
      },
      {
-      "label": "Bryant +12.5",
-      "odds": -107,
-      "handle": 42,
-      "bets": 67,
-      "model_agrees": null
+      "label": "Bryant +13.5",
+      "odds": -119,
+      "handle": 12,
+      "bets": 60,
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
-      "label": "Over 138.5",
-      "odds": -111,
+      "label": "Over 137.5",
+      "odds": -113,
       "handle": 9,
       "bets": 50,
-      "model_agrees": null
+      "model_agrees": "False"
      },
      {
-      "label": "Under 138.5",
-      "odds": -108,
+      "label": "Under 137.5",
+      "odds": -107,
       "handle": 91,
       "bets": 50,
-      "model_agrees": null
+      "model_agrees": "True"
      }
     ]
    },
-   "espn_id": "401937694",
+   "espn_id": "401911206",
    "model": {
-    "margin": 27.65,
-    "total": 154.57,
-    "home_spread": -27.5
+    "margin": 14.06,
+    "total": 137.47,
+    "home_spread": -14.0
+   }
+  },
+  {
+   "event_id": "35171256",
+   "away": "Long Beach State",
+   "home": "Illinois State",
+   "when": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Illinois State",
+      "odds": -1180,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": false
+     },
+     {
+      "label": "Long Beach State",
+      "odds": 800,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": true
+     }
+    ],
+    "spread": [
+     {
+      "label": "Illinois State -13.5",
+      "odds": -117,
+      "handle": 60,
+      "bets": 60,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Long Beach State +13.5",
+      "odds": -103,
+      "handle": 40,
+      "bets": 40,
+      "model_agrees": "False"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 140.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 67,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Under 140.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 33,
+      "model_agrees": "False"
+     }
+    ]
+   },
+   "espn_id": "401924269",
+   "model": {
+    "margin": 14.17,
+    "total": 151.38,
+    "home_spread": -14.0
    }
   },
   {
@@ -281,100 +383,58 @@
     "moneyline": [
      {
       "label": "Coppin State",
-      "odds": -102,
-      "handle": 0,
-      "bets": 0
+      "odds": -107,
+      "handle": 81,
+      "bets": 36,
+      "model_agrees": true
      },
      {
       "label": "Mount Saint Marys",
-      "odds": -118,
-      "handle": 100,
-      "bets": 100
+      "odds": -113,
+      "handle": 19,
+      "bets": 64,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
       "label": "Mount Saint Marys -1.5",
-      "odds": -104,
-      "handle": 98,
-      "bets": 33
+      "odds": 102,
+      "handle": 20,
+      "bets": 40,
+      "model_agrees": "False"
      },
      {
       "label": "Coppin State +1.5",
-      "odds": -116,
-      "handle": 2,
-      "bets": 67
+      "odds": -123,
+      "handle": 80,
+      "bets": 60,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 134.5",
-      "odds": -110,
+      "label": "Over 135.5",
+      "odds": -109,
       "handle": 4,
-      "bets": 25
+      "bets": 25,
+      "model_agrees": "False"
      },
      {
-      "label": "Under 134.5",
-      "odds": -110,
-      "handle": 96,
-      "bets": 75
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35171256",
-   "away": "Long Beach State",
-   "home": "Illinois State",
-   "when": "Thu 12/10 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Illinois State",
-      "odds": -1280,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Long Beach State",
-      "odds": 850,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Illinois State -14.5",
+      "label": "Under 135.5",
       "odds": -111,
-      "handle": 78,
-      "bets": 67
-     },
-     {
-      "label": "Long Beach State +14.5",
-      "odds": -108,
-      "handle": 22,
-      "bets": 33
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 141.5",
-      "odds": -106,
-      "handle": 41,
-      "bets": 60
-     },
-     {
-      "label": "Under 141.5",
-      "odds": -114,
-      "handle": 59,
-      "bets": 40
+      "handle": 96,
+      "bets": 75,
+      "model_agrees": "True"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401920926",
+   "model": {
+    "margin": 8.61,
+    "total": 134.73,
+    "home_spread": -8.5
+   }
   },
   {
    "event_id": "35171257",
@@ -384,35 +444,43 @@
    "markets": {
     "spread": [
      {
-      "label": "Virginia Tech -36.5",
-      "odds": -108,
+      "label": "Virginia Tech -35.5",
+      "odds": -110,
       "handle": 7,
-      "bets": 50
+      "bets": 50,
+      "model_agrees": "False"
      },
      {
-      "label": "MD Eastern Shore +36.5",
-      "odds": -111,
+      "label": "MD Eastern Shore +35.5",
+      "odds": -110,
       "handle": 93,
-      "bets": 50
+      "bets": 50,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 132.5",
-      "odds": -108,
+      "odds": -116,
       "handle": 6,
-      "bets": 33
+      "bets": 33,
+      "model_agrees": "True"
      },
      {
       "label": "Under 132.5",
-      "odds": -112,
+      "odds": -104,
       "handle": 94,
-      "bets": 67
+      "bets": 67,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401920385",
+   "model": {
+    "margin": 27.65,
+    "total": 142.15,
+    "home_spread": -27.5
+   }
   },
   {
    "event_id": "35171261",
@@ -423,15 +491,17 @@
     "spread": [
      {
       "label": "McNeese -11.5",
-      "odds": -110,
-      "handle": 6,
-      "bets": 50
+      "odds": -111,
+      "handle": 100,
+      "bets": 67,
+      "model_agrees": "False"
      },
      {
       "label": "Southern Miss +11.5",
-      "odds": -110,
-      "handle": 94,
-      "bets": 50
+      "odds": -108,
+      "handle": 0,
+      "bets": 33,
+      "model_agrees": "True"
      }
     ],
     "total": [
@@ -439,18 +509,24 @@
       "label": "Over 152.5",
       "odds": -109,
       "handle": 3,
-      "bets": 60
+      "bets": 60,
+      "model_agrees": "True"
      },
      {
       "label": "Under 152.5",
       "odds": -111,
       "handle": 97,
-      "bets": 40
+      "bets": 40,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401925034",
+   "model": {
+    "margin": 10.23,
+    "total": 161.88,
+    "home_spread": -10.0
+   }
   },
   {
    "event_id": "35171262",
@@ -461,15 +537,17 @@
     "moneyline": [
      {
       "label": "Austin Peay",
-      "odds": -308,
-      "handle": 67,
-      "bets": 85
+      "odds": -309,
+      "handle": 64,
+      "bets": 84,
+      "model_agrees": true
      },
      {
       "label": "Air Force",
-      "odds": 248,
-      "handle": 33,
-      "bets": 15
+      "odds": 249,
+      "handle": 36,
+      "bets": 16,
+      "model_agrees": false
      }
     ],
     "spread": [
@@ -477,32 +555,102 @@
       "label": "Austin Peay -7.5",
       "odds": -109,
       "handle": 99,
-      "bets": 90
+      "bets": 90,
+      "model_agrees": "True"
      },
      {
       "label": "Air Force +7.5",
       "odds": -111,
       "handle": 1,
-      "bets": 10
+      "bets": 10,
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
       "label": "Over 166.5",
-      "odds": -109,
+      "odds": -113,
       "handle": 0,
-      "bets": 0
+      "bets": 0,
+      "model_agrees": "False"
      },
      {
       "label": "Under 166.5",
-      "odds": -111,
+      "odds": -107,
       "handle": 100,
-      "bets": 100
+      "bets": 100,
+      "model_agrees": "True"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401911341",
+   "model": {
+    "margin": 10.19,
+    "total": 163.73,
+    "home_spread": -10.0
+   }
+  },
+  {
+   "event_id": "35171263",
+   "away": "Loyola Chicago",
+   "home": "Howard",
+   "when": "Thu 12/10 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Howard",
+      "odds": 105,
+      "handle": 77,
+      "bets": 33,
+      "model_agrees": true
+     },
+     {
+      "label": "Loyola Chicago",
+      "odds": -126,
+      "handle": 23,
+      "bets": 67,
+      "model_agrees": false
+     }
+    ],
+    "spread": [
+     {
+      "label": "Loyola Chicago -1.5",
+      "odds": -111,
+      "handle": 98,
+      "bets": 25,
+      "model_agrees": "False"
+     },
+     {
+      "label": "Howard +1.5",
+      "odds": -109,
+      "handle": 2,
+      "bets": 75,
+      "model_agrees": "True"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 145.5",
+      "odds": -112,
+      "handle": 4,
+      "bets": 33,
+      "model_agrees": "False"
+     },
+     {
+      "label": "Under 145.5",
+      "odds": -108,
+      "handle": 96,
+      "bets": 67,
+      "model_agrees": "True"
+     }
+    ]
+   },
+   "espn_id": "401927394",
+   "model": {
+    "margin": -0.21,
+    "total": 142.9,
+    "home_spread": 0.0
+   }
   },
   {
    "event_id": "35171264",
@@ -515,13 +663,15 @@
       "label": "Rice -11.5",
       "odds": -108,
       "handle": 98,
-      "bets": 89
+      "bets": 89,
+      "model_agrees": "True"
      },
      {
       "label": "Nicholls State +11.5",
       "odds": -112,
       "handle": 2,
-      "bets": 11
+      "bets": 11,
+      "model_agrees": "False"
      }
     ],
     "total": [
@@ -529,70 +679,24 @@
       "label": "Over 147.5",
       "odds": -112,
       "handle": 5,
-      "bets": 33
+      "bets": 33,
+      "model_agrees": "True"
      },
      {
       "label": "Under 147.5",
       "odds": -108,
       "handle": 95,
-      "bets": 67
+      "bets": 67,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35171263",
-   "away": "Loyola Chicago",
-   "home": "Howard",
-   "when": "Thu 12/10 \u00b7 8:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Howard",
-      "odds": 109,
-      "handle": 47,
-      "bets": 17
-     },
-     {
-      "label": "Loyola Chicago",
-      "odds": -131,
-      "handle": 53,
-      "bets": 83
-     }
-    ],
-    "spread": [
-     {
-      "label": "Loyola Chicago -1.5",
-      "odds": -111,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Howard +1.5",
-      "odds": -108,
-      "handle": 100,
-      "bets": 100
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 145.5",
-      "odds": -112,
-      "handle": 4,
-      "bets": 33
-     },
-     {
-      "label": "Under 145.5",
-      "odds": -108,
-      "handle": 96,
-      "bets": 67
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401921100",
+   "model": {
+    "margin": 13.8,
+    "total": 151.04,
+    "home_spread": -14.0
+   }
   },
   {
    "event_id": "35171265",
@@ -600,37 +704,61 @@
    "home": "Saint Thomas MN",
    "when": "Thu 12/10 \u00b7 8:00 PM ET",
    "markets": {
+    "moneyline": [
+     {
+      "label": "Saint Thomas MN",
+      "odds": -670,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": false
+     },
+     {
+      "label": "UNC Asheville",
+      "odds": 500,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": true
+     }
+    ],
     "spread": [
      {
       "label": "Saint Thomas MN -11.5",
-      "odds": -115,
+      "odds": -111,
       "handle": 0,
-      "bets": 0
+      "bets": 0,
+      "model_agrees": "False"
      },
      {
       "label": "UNC Asheville +11.5",
-      "odds": -105,
+      "odds": -109,
       "handle": 100,
-      "bets": 100
+      "bets": 100,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 151.5",
-      "odds": -108,
+      "odds": -111,
       "handle": 10,
-      "bets": 25
+      "bets": 25,
+      "model_agrees": "True"
      },
      {
       "label": "Under 151.5",
-      "odds": -112,
+      "odds": -108,
       "handle": 90,
-      "bets": 75
+      "bets": 75,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401920852",
+   "model": {
+    "margin": 10.72,
+    "total": 155.98,
+    "home_spread": -10.5
+   }
   },
   {
    "event_id": "35171266",
@@ -642,16 +770,16 @@
      {
       "label": "Idaho State",
       "odds": 105,
-      "handle": 1,
-      "bets": 14,
-      "model_agrees": null
+      "handle": 2,
+      "bets": 18,
+      "model_agrees": true
      },
      {
       "label": "Cal State Fullerton",
       "odds": -127,
-      "handle": 99,
-      "bets": 86,
-      "model_agrees": null
+      "handle": 98,
+      "bets": 82,
+      "model_agrees": false
      }
     ],
     "spread": [
@@ -660,37 +788,37 @@
       "odds": -114,
       "handle": 0,
       "bets": 0,
-      "model_agrees": null
+      "model_agrees": "False"
      },
      {
       "label": "Idaho State +1.5",
       "odds": -106,
       "handle": 100,
       "bets": 100,
-      "model_agrees": null
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 166.5",
-      "odds": -107,
-      "handle": 5,
-      "bets": 33,
-      "model_agrees": null
+      "odds": -112,
+      "handle": 2,
+      "bets": 25,
+      "model_agrees": "True"
      },
      {
       "label": "Under 166.5",
-      "odds": -113,
-      "handle": 95,
-      "bets": 67,
-      "model_agrees": null
+      "odds": -108,
+      "handle": 98,
+      "bets": 75,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": "401920300",
+   "espn_id": "401920161",
    "model": {
-    "margin": 3.47,
-    "total": 170.44,
+    "margin": 3.34,
+    "total": 167.87,
     "home_spread": -3.5
    }
   },
@@ -703,29 +831,33 @@
     "moneyline": [
      {
       "label": "California",
-      "odds": -3200,
+      "odds": -4300,
       "handle": 100,
-      "bets": 100
+      "bets": 100,
+      "model_agrees": false
      },
      {
       "label": "SE Louisiana",
-      "odds": 1660,
+      "odds": 2000,
       "handle": 0,
-      "bets": 0
+      "bets": 0,
+      "model_agrees": true
      }
     ],
     "spread": [
      {
       "label": "California -20.5",
-      "odds": -114,
+      "odds": -112,
       "handle": 87,
-      "bets": 80
+      "bets": 80,
+      "model_agrees": "False"
      },
      {
       "label": "SE Louisiana +20.5",
-      "odds": -106,
+      "odds": -108,
       "handle": 13,
-      "bets": 20
+      "bets": 20,
+      "model_agrees": "True"
      }
     ],
     "total": [
@@ -733,18 +865,24 @@
       "label": "Over 143.5",
       "odds": -110,
       "handle": 61,
-      "bets": 67
+      "bets": 67,
+      "model_agrees": "True"
      },
      {
       "label": "Under 143.5",
       "odds": -110,
       "handle": 39,
-      "bets": 33
+      "bets": 33,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401918060",
+   "model": {
+    "margin": 17.6,
+    "total": 150.83,
+    "home_spread": -17.5
+   }
   }
  ]
 }

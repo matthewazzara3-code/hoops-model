@@ -94,6 +94,29 @@
  {
   "market": "total",
   "side": "over",
+  "line": 136.5,
+  "odds": -105.0,
+  "p": 0.532,
+  "ev": 0.039,
+  "edge": 4.6,
+  "label": "Over 136.5",
+  "blend_line": 137.9,
+  "sharp": null,
+  "moved": -0.0,
+  "id": "401920283-total",
+  "game_id": "401920283",
+  "date": "2026-12-12",
+  "made_at": "2026-12-12T10:02:45.767839-05:00",
+  "tip": "2026-12-13T00:30Z",
+  "matchup": "Canisius @ Duquesne",
+  "model_version": "1.2",
+  "model_line": 141.1,
+  "close_line": 136.5,
+  "close_odds": -105.0
+ },
+ {
+  "market": "total",
+  "side": "over",
   "line": 151.5,
   "odds": -109.0,
   "p": 0.548,
@@ -111,8 +134,8 @@
   "matchup": "Samford @ Presbyterian",
   "model_version": "1.2",
   "model_line": 158.43,
-  "close_line": 151.5,
-  "close_odds": -109.0
+  "close_line": 150.5,
+  "close_odds": -107.0
  },
  {
   "market": "total",
@@ -135,7 +158,7 @@
   "model_version": "1.2",
   "model_line": 165.69,
   "close_line": 171.5,
-  "close_odds": -110.0
+  "close_odds": -112.0
  },
  {
   "market": "total",
@@ -230,6 +253,29 @@
   "close_odds": -109.0
  },
  {
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 201.0,
+  "p": 0.344,
+  "ev": 0.036,
+  "edge": 0.075,
+  "label": "Saint Mary's ML",
+  "blend_line": 0.344,
+  "sharp": null,
+  "moved": 0.056,
+  "id": "401917568-moneyline",
+  "game_id": "401917568",
+  "date": "2026-12-12",
+  "made_at": "2026-12-12T10:02:45.767839-05:00",
+  "tip": "2026-12-12T23:30Z",
+  "matchup": "Saint Mary's @ New Mexico",
+  "model_version": "1.2",
+  "model_line": 0.393,
+  "close_line": null,
+  "close_odds": 201.0
+ },
+ {
   "market": "spread",
   "side": "away",
   "line": 23.5,
@@ -250,7 +296,7 @@
   "model_version": "1.2",
   "model_line": -17.5,
   "close_line": 23.5,
-  "close_odds": -116.0
+  "close_odds": -110.0
  },
  {
   "market": "total",
@@ -387,8 +433,31 @@
   "matchup": "Mercyhurst @ Syracuse",
   "model_version": "1.2",
   "model_line": 145.19,
-  "close_line": 134.5,
-  "close_odds": -110.0
+  "close_line": 133.5,
+  "close_odds": -116.0
+ },
+ {
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "odds": 234.0,
+  "p": 0.313,
+  "ev": 0.047,
+  "edge": 0.089,
+  "label": "GA Southern ML",
+  "blend_line": 0.313,
+  "sharp": null,
+  "moved": -0.049,
+  "id": "401921035-moneyline",
+  "game_id": "401921035",
+  "date": "2026-12-12",
+  "made_at": "2026-12-12T10:02:45.767839-05:00",
+  "tip": "2026-12-12T22:00Z",
+  "matchup": "UNC Wilmington @ GA Southern",
+  "model_version": "1.2",
+  "model_line": 0.376,
+  "close_line": null,
+  "close_odds": 234.0
  },
  {
   "market": "spread",
@@ -457,7 +526,7 @@
   "model_version": "1.2",
   "model_line": 156.61,
   "close_line": 148.5,
-  "close_odds": -116.0
+  "close_odds": -107.0
  },
  {
   "market": "moneyline",
@@ -594,8 +663,8 @@
   "matchup": "Texas Southern @ Georgia St",
   "model_version": "1.2",
   "model_line": 155.02,
-  "close_line": 150.5,
-  "close_odds": -108.0
+  "close_line": 147.5,
+  "close_odds": -113.0
  },
  {
   "market": "spread",
@@ -664,7 +733,7 @@
   "model_version": "1.2",
   "model_line": -19.0,
   "close_line": -13.5,
-  "close_odds": -112.0
+  "close_odds": -104.0
  },
  {
   "market": "spread",
@@ -732,8 +801,8 @@
   "matchup": "Chicago St @ Valparaiso",
   "model_version": "1.2",
   "model_line": 144.67,
-  "close_line": 139.5,
-  "close_odds": -104.0
+  "close_line": 137.5,
+  "close_odds": -111.0
  },
  {
   "market": "spread",
@@ -962,8 +1031,8 @@
   "matchup": "N Illinois @ Lindenwood",
   "model_version": "1.2",
   "model_line": 151.52,
-  "close_line": 145.5,
-  "close_odds": -107.0
+  "close_line": 144.5,
+  "close_odds": -111.0
  },
  {
   "market": "spread",
@@ -1009,7 +1078,7 @@
   "model_version": "1.2",
   "model_line": -15.0,
   "close_line": -9.5,
-  "close_odds": -112.0
+  "close_odds": -105.0
  },
  {
   "market": "total",
@@ -1107,6 +1176,29 @@
   "market": "moneyline",
   "side": "away",
   "line": null,
+  "odds": -144.0,
+  "p": 0.612,
+  "ev": 0.037,
+  "edge": 0.111,
+  "label": "St Bonaventure ML",
+  "blend_line": 0.612,
+  "sharp": null,
+  "moved": 0.004,
+  "id": "401925860-moneyline",
+  "game_id": "401925860",
+  "date": "2026-12-12",
+  "made_at": "2026-12-12T10:02:45.767839-05:00",
+  "tip": "2026-12-12T19:00Z",
+  "matchup": "St Bonaventure @ Temple",
+  "model_version": "1.2",
+  "model_line": 0.675,
+  "close_line": null,
+  "close_odds": -144.0
+ },
+ {
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
   "odds": 246.0,
   "p": 0.304,
   "ev": 0.051,
@@ -1124,7 +1216,7 @@
   "model_version": "1.2",
   "model_line": 0.326,
   "close_line": null,
-  "close_odds": 246.0
+  "close_odds": 231.0
  },
  {
   "market": "total",
@@ -1192,8 +1284,8 @@
   "matchup": "Campbell @ Gardner-Webb",
   "model_version": "1.2",
   "model_line": 154.59,
-  "close_line": 146.5,
-  "close_odds": -112.0
+  "close_line": 145.5,
+  "close_odds": -113.0
  },
  {
   "market": "spread",

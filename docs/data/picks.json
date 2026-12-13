@@ -88,8 +88,8 @@
   "matchup": "UT Arlington @ Arkansas",
   "model_version": "1.2",
   "model_line": -17.0,
-  "close_line": 23.5,
-  "close_odds": -106.0
+  "close_line": 24.5,
+  "close_odds": -116.0
  },
  {
   "market": "spread",
@@ -134,8 +134,8 @@
   "matchup": "N Dakota St @ Illinois St",
   "model_version": "1.2",
   "model_line": 156.2,
-  "close_line": 148.5,
-  "close_odds": -107.0
+  "close_line": 147.5,
+  "close_odds": -113.0
  },
  {
   "market": "total",
@@ -158,7 +158,7 @@
   "model_version": "1.2",
   "model_line": 134.48,
   "close_line": 129.5,
-  "close_odds": -108.0
+  "close_odds": -115.0
  },
  {
   "market": "total",
@@ -180,8 +180,8 @@
   "matchup": "Alabama St @ Auburn",
   "model_version": "1.2",
   "model_line": 150.38,
-  "close_line": 144.5,
-  "close_odds": -110.0
+  "close_line": 143.5,
+  "close_odds": -106.0
  },
  {
   "market": "moneyline",
@@ -227,7 +227,7 @@
   "model_version": "1.2",
   "model_line": -9.0,
   "close_line": -3.5,
-  "close_odds": -112.0
+  "close_odds": -108.0
  },
  {
   "market": "moneyline",
@@ -250,7 +250,7 @@
   "model_version": "1.2",
   "model_line": 0.784,
   "close_line": null,
-  "close_odds": -181.0
+  "close_odds": -162.0
  },
  {
   "market": "spread",
@@ -273,7 +273,7 @@
   "model_version": "1.2",
   "model_line": -12.0,
   "close_line": -4.5,
-  "close_odds": -107.0
+  "close_odds": -115.0
  },
  {
   "market": "total",
@@ -319,7 +319,7 @@
   "model_version": "1.2",
   "model_line": 0.845,
   "close_line": null,
-  "close_odds": -213.0
+  "close_odds": -200.0
  },
  {
   "market": "spread",
@@ -387,8 +387,31 @@
   "matchup": "American @ MD Eastern",
   "model_version": "1.2",
   "model_line": 8.0,
-  "close_line": 13.5,
-  "close_odds": -113.0
+  "close_line": 12.5,
+  "close_odds": -103.0
+ },
+ {
+  "market": "spread",
+  "side": "away",
+  "line": 29.5,
+  "odds": -105.0,
+  "p": 0.618,
+  "ev": 0.206,
+  "edge": 11.85,
+  "label": "Alabama A&M +29.5",
+  "blend_line": 25.9,
+  "sharp": null,
+  "moved": 3.0,
+  "id": "401906787-spread",
+  "game_id": "401906787",
+  "date": "2026-12-13",
+  "made_at": "2026-12-13T08:48:44.375277-05:00",
+  "tip": "2026-12-13T19:00Z",
+  "matchup": "Alabama A&M @ Georgia",
+  "model_version": "1.2",
+  "model_line": -17.5,
+  "close_line": 29.5,
+  "close_odds": -105.0
  },
  {
   "market": "spread",
@@ -411,7 +434,7 @@
   "model_version": "1.2",
   "model_line": -10.5,
   "close_line": -4.5,
-  "close_odds": -115.0
+  "close_odds": -111.0
  },
  {
   "market": "moneyline",
@@ -434,7 +457,7 @@
   "model_version": "1.2",
   "model_line": 0.82,
   "close_line": null,
-  "close_odds": -215.0
+  "close_odds": -203.0
  },
  {
   "market": "spread",
@@ -504,6 +527,29 @@
   "model_line": 0.827,
   "close_line": null,
   "close_odds": -230.0
+ },
+ {
+  "market": "total",
+  "side": "over",
+  "line": 133.5,
+  "odds": -110.0,
+  "p": 0.536,
+  "ev": 0.023,
+  "edge": 5.1,
+  "label": "Over 133.5",
+  "blend_line": 135.0,
+  "sharp": "agrees",
+  "moved": -0.0,
+  "id": "401921246-total",
+  "game_id": "401921246",
+  "date": "2026-12-13",
+  "made_at": "2026-12-13T08:48:44.375277-05:00",
+  "tip": "2026-12-13T18:00Z",
+  "matchup": "Navy @ West Florida",
+  "model_version": "1.2",
+  "model_line": 138.6,
+  "close_line": 133.5,
+  "close_odds": -110.0
  },
  {
   "market": "spread",

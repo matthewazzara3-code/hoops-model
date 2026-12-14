@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "2026-12-14T08:51:00.292876-05:00",
+ "updated": "2026-12-14T09:50:17.482523-05:00",
  "games": [
   {
    "id": "401922235",
@@ -30,14 +30,14 @@
    },
    "odds": {
     "provider": "Draft Kings",
-    "home_spread": 5.5,
-    "home_spread_odds": -106.0,
-    "away_spread_odds": -115.0,
-    "total": 166.5,
-    "over_odds": -110.0,
-    "under_odds": -110.0,
-    "home_ml": 201.0,
-    "away_ml": -247.0
+    "home_spread": 6.5,
+    "home_spread_odds": -110.0,
+    "away_spread_odds": -109.0,
+    "total": 165.5,
+    "over_odds": -108.0,
+    "under_odds": -112.0,
+    "home_ml": 214.0,
+    "away_ml": -264.0
    },
    "open": {
     "home_spread": 4.5,
@@ -65,65 +65,65 @@
     ],
     "markets": {
      "spread": {
-      "edge": 4.56,
+      "edge": 5.56,
       "home": {
-       "line": 5.5,
-       "odds": -106.0,
-       "p": 0.546,
+       "line": 6.5,
+       "odds": -110.0,
+       "p": 0.556,
        "ev": 0.062
       },
       "away": {
-       "line": -5.5,
-       "odds": -115.0,
-       "p": 0.454,
-       "ev": -0.152
+       "line": -6.5,
+       "odds": -109.0,
+       "p": 0.444,
+       "ev": -0.149
       }
      },
      "total": {
-      "edge": 5.82,
+      "edge": 6.82,
       "over": {
-       "line": 166.5,
-       "odds": -110.0,
-       "p": 0.541,
-       "ev": 0.032
+       "line": 165.5,
+       "odds": -108.0,
+       "p": 0.548,
+       "ev": 0.055
       },
       "under": {
-       "line": 166.5,
-       "odds": -110.0,
-       "p": 0.459,
-       "ev": -0.123
+       "line": 165.5,
+       "odds": -112.0,
+       "p": 0.452,
+       "ev": -0.144
       }
      },
      "moneyline": {
-      "edge": 0.15,
+      "edge": 0.163,
       "home": {
-       "odds": 201.0,
-       "p": 0.363,
-       "ev": 0.092
+       "odds": 214.0,
+       "p": 0.341,
+       "ev": 0.069
       },
       "away": {
-       "odds": -247.0,
-       "p": 0.637,
-       "ev": -0.105
+       "odds": -264.0,
+       "p": 0.659,
+       "ev": -0.091
       }
      }
     },
     "blend": {
-     "margin": -4.13,
-     "total": 168.25,
-     "home_spread": 4.0,
-     "home_win": 0.363,
+     "margin": -4.83,
+     "total": 167.55,
+     "home_spread": 5.0,
+     "home_win": 0.341,
      "weight": 0.7
     }
    },
    "sharp": {
     "moneyline": {
-     "home": -13,
-     "away": 13
+     "home": -17,
+     "away": 17
     },
     "spread": {
-     "away": 30,
-     "home": -30
+     "away": 16,
+     "home": -16
     },
     "total": {
      "over": 22,
@@ -134,16 +134,16 @@
     {
      "market": "spread",
      "side": "home",
-     "line": 5.5,
-     "odds": -106.0,
-     "p": 0.546,
+     "line": 6.5,
+     "odds": -110.0,
+     "p": 0.556,
      "ev": 0.062,
-     "edge": 4.56,
-     "label": "Sacred Heart +5.5",
-     "blend_line": 4.1,
+     "edge": 5.56,
+     "label": "Sacred Heart +6.5",
+     "blend_line": 4.8,
      "sharp": "opposed",
-     "moved": 1.0,
-     "reason": "Sharp money on the other side (handle beats bets by 30)"
+     "moved": 2.0,
+     "reason": "Sharp money on the other side (handle beats bets by 16)"
     }
    ],
    "picks": [
@@ -287,12 +287,12 @@
     "provider": "Draft Kings",
     "home_spread": 1.5,
     "home_spread_odds": -117.0,
-    "away_spread_odds": -103.0,
-    "total": 137.5,
-    "over_odds": -106.0,
-    "under_odds": -114.0,
-    "home_ml": -105.0,
-    "away_ml": -114.0
+    "away_spread_odds": -104.0,
+    "total": 136.5,
+    "over_odds": -114.0,
+    "under_odds": -106.0,
+    "home_ml": -101.0,
+    "away_ml": -119.0
    },
    "open": {
     "home_spread": 1.5,
@@ -329,43 +329,43 @@
       },
       "away": {
        "line": -1.5,
-       "odds": -103.0,
+       "odds": -104.0,
        "p": 0.478,
-       "ev": -0.059
+       "ev": -0.063
       }
      },
      "total": {
-      "edge": 1.68,
+      "edge": 2.68,
       "over": {
-       "line": 137.5,
-       "odds": -106.0,
-       "p": 0.512,
-       "ev": -0.005
+       "line": 136.5,
+       "odds": -114.0,
+       "p": 0.519,
+       "ev": -0.026
       },
       "under": {
-       "line": 137.5,
-       "odds": -114.0,
-       "p": 0.488,
-       "ev": -0.083
+       "line": 136.5,
+       "odds": -106.0,
+       "p": 0.481,
+       "ev": -0.065
       }
      },
      "moneyline": {
-      "edge": 0.034,
+      "edge": 0.043,
       "home": {
-       "odds": -105.0,
+       "odds": -101.0,
        "p": 0.472,
-       "ev": -0.079
+       "ev": -0.062
       },
       "away": {
-       "odds": -114.0,
+       "odds": -119.0,
        "p": 0.528,
-       "ev": -0.008
+       "ev": -0.027
       }
      }
     },
     "blend": {
      "margin": -0.84,
-     "total": 138.0,
+     "total": 137.3,
      "home_spread": 1.0,
      "home_win": 0.472,
      "weight": 0.7
@@ -373,12 +373,12 @@
    },
    "sharp": {
     "moneyline": {
-     "home": -12,
-     "away": 12
+     "home": -10,
+     "away": 10
     },
     "spread": {
-     "away": 26,
-     "home": -26
+     "away": 25,
+     "home": -25
     },
     "total": {
      "over": -54,
@@ -508,8 +508,8 @@
      "away": -6
     },
     "spread": {
-     "home": 23,
-     "away": -23
+     "home": 24,
+     "away": -24
     },
     "total": {
      "over": -61,
@@ -562,9 +562,9 @@
    },
    "odds": {
     "provider": "Draft Kings",
-    "home_spread": -30.5,
-    "home_spread_odds": -116.0,
-    "away_spread_odds": -104.0,
+    "home_spread": -31.5,
+    "home_spread_odds": -104.0,
+    "away_spread_odds": -116.0,
     "total": 147.5,
     "over_odds": -107.0,
     "under_odds": -113.0,
@@ -597,18 +597,18 @@
     ],
     "markets": {
      "spread": {
-      "edge": -9.12,
+      "edge": -10.12,
       "home": {
-       "line": -30.5,
-       "odds": -116.0,
-       "p": 0.408,
-       "ev": -0.24
+       "line": -31.5,
+       "odds": -104.0,
+       "p": 0.398,
+       "ev": -0.219
       },
       "away": {
-       "line": 30.5,
-       "odds": -104.0,
-       "p": 0.592,
-       "ev": 0.161
+       "line": 31.5,
+       "odds": -116.0,
+       "p": 0.602,
+       "ev": 0.121
       }
      },
      "total": {
@@ -628,10 +628,10 @@
      }
     },
     "blend": {
-     "margin": 27.76,
+     "margin": 28.46,
      "total": 148.16,
-     "home_spread": -28.0,
-     "home_win": 0.991,
+     "home_spread": -28.5,
+     "home_win": 0.992,
      "weight": 0.7
     }
    },
@@ -640,31 +640,18 @@
      "away": 0
     },
     "spread": {
-     "home": 21,
-     "away": -21
+     "home": 0,
+     "away": 0
     },
     "total": {
      "over": 25,
      "under": -25
     }
    },
-   "passes": [
-    {
-     "market": "spread",
-     "side": "away",
-     "line": 30.5,
-     "odds": -104.0,
-     "p": 0.592,
-     "ev": 0.161,
-     "edge": 9.12,
-     "label": "Stetson +30.5",
-     "blend_line": 27.8,
-     "sharp": "opposed",
-     "moved": -0.0,
-     "reason": "Sharp money on the other side (handle beats bets by 21)"
-    }
-   ],
-   "picks": []
+   "passes": [],
+   "picks": [
+    "401921750-spread"
+   ]
   },
   {
    "id": "401920764",
@@ -695,13 +682,13 @@
    "odds": {
     "provider": "Draft Kings",
     "home_spread": 1.5,
-    "home_spread_odds": -123.0,
-    "away_spread_odds": 102.0,
-    "total": 154.5,
-    "over_odds": -110.0,
-    "under_odds": -110.0,
-    "home_ml": -105.0,
-    "away_ml": -115.0
+    "home_spread_odds": -129.0,
+    "away_spread_odds": 106.0,
+    "total": 153.5,
+    "over_odds": -107.0,
+    "under_odds": -113.0,
+    "home_ml": -110.0,
+    "away_ml": -110.0
    },
    "open": {
     "home_spread": -1.5,
@@ -732,49 +719,49 @@
       "edge": 6.84,
       "home": {
        "line": 1.5,
-       "odds": -123.0,
+       "odds": -129.0,
        "p": 0.57,
-       "ev": 0.033
+       "ev": 0.012
       },
       "away": {
        "line": -1.5,
-       "odds": 102.0,
+       "odds": 106.0,
        "p": 0.43,
-       "ev": -0.131
+       "ev": -0.114
       }
      },
      "total": {
-      "edge": -1.36,
+      "edge": -0.36,
       "over": {
-       "line": 154.5,
-       "odds": -110.0,
-       "p": 0.49,
-       "ev": -0.064
+       "line": 153.5,
+       "odds": -107.0,
+       "p": 0.497,
+       "ev": -0.038
       },
       "under": {
-       "line": 154.5,
-       "odds": -110.0,
-       "p": 0.51,
-       "ev": -0.027
+       "line": 153.5,
+       "odds": -113.0,
+       "p": 0.503,
+       "ev": -0.053
       }
      },
      "moneyline": {
-      "edge": 0.188,
+      "edge": 0.177,
       "home": {
-       "odds": -105.0,
+       "odds": -110.0,
        "p": 0.519,
-       "ev": 0.013
+       "ev": -0.009
       },
       "away": {
-       "odds": -115.0,
+       "odds": -110.0,
        "p": 0.481,
-       "ev": -0.101
+       "ev": -0.082
       }
      }
     },
     "blend": {
      "margin": 0.55,
-     "total": 154.09,
+     "total": 153.39,
      "home_spread": -0.5,
      "home_win": 0.519,
      "weight": 0.7
@@ -782,12 +769,12 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 28,
-     "away": -28
+     "home": 29,
+     "away": -29
     },
     "spread": {
-     "away": -58,
-     "home": 58
+     "away": -46,
+     "home": 46
     },
     "total": {
      "over": 16,
@@ -989,9 +976,9 @@
     "home_spread": -22.5,
     "home_spread_odds": -108.0,
     "away_spread_odds": -112.0,
-    "total": 160.5,
-    "over_odds": -112.0,
-    "under_odds": -108.0,
+    "total": 161.5,
+    "over_odds": -115.0,
+    "under_odds": -106.0,
     "home_ml": -3800.0,
     "away_ml": 1860.0
    },
@@ -1036,18 +1023,18 @@
       }
      },
      "total": {
-      "edge": 4.76,
+      "edge": 3.76,
       "over": {
-       "line": 160.5,
-       "odds": -112.0,
-       "p": 0.533,
-       "ev": 0.009
+       "line": 161.5,
+       "odds": -115.0,
+       "p": 0.526,
+       "ev": -0.016
       },
       "under": {
-       "line": 160.5,
-       "odds": -108.0,
-       "p": 0.467,
-       "ev": -0.101
+       "line": 161.5,
+       "odds": -106.0,
+       "p": 0.474,
+       "ev": -0.079
       }
      },
      "moneyline": {
@@ -1066,7 +1053,7 @@
     },
     "blend": {
      "margin": 22.4,
-     "total": 161.93,
+     "total": 162.63,
      "home_spread": -22.5,
      "home_win": 0.973,
      "weight": 0.7
@@ -1074,16 +1061,16 @@
    },
    "sharp": {
     "moneyline": {
-     "home": -47,
-     "away": 47
+     "home": -48,
+     "away": 48
     },
     "spread": {
-     "home": 41,
-     "away": -41
+     "home": 25,
+     "away": -25
     },
     "total": {
-     "over": 68,
-     "under": -68
+     "over": 62,
+     "under": -62
     }
    },
    "passes": [],
@@ -1205,12 +1192,12 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 25,
-     "away": -25
+     "home": -1,
+     "away": 1
     },
     "spread": {
-     "home": 46,
-     "away": -46
+     "home": 5,
+     "away": -5
     },
     "total": {
      "over": -50,
@@ -1336,16 +1323,16 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 31,
-     "away": -31
+     "home": 34,
+     "away": -34
     },
     "spread": {
-     "away": 40,
-     "home": -40
+     "away": 36,
+     "home": -36
     },
     "total": {
-     "over": -42,
-     "under": 42
+     "over": -37,
+     "under": 37
     }
    },
    "passes": [],
@@ -1380,8 +1367,8 @@
    "odds": {
     "provider": "Draft Kings",
     "home_spread": -2.5,
-    "home_spread_odds": -118.0,
-    "away_spread_odds": -103.0,
+    "home_spread_odds": -114.0,
+    "away_spread_odds": -106.0,
     "total": 142.5,
     "over_odds": -110.0,
     "under_odds": -110.0,
@@ -1417,15 +1404,15 @@
       "edge": 2.67,
       "home": {
        "line": -2.5,
-       "odds": -118.0,
+       "odds": -114.0,
        "p": 0.527,
-       "ev": -0.026
+       "ev": -0.01
       },
       "away": {
        "line": 2.5,
-       "odds": -103.0,
+       "odds": -106.0,
        "p": 0.473,
-       "ev": -0.068
+       "ev": -0.081
       }
      },
      "total": {
@@ -1467,12 +1454,12 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 9,
-     "away": -9
+     "home": 13,
+     "away": -13
     },
     "spread": {
-     "home": 58,
-     "away": -58
+     "home": -10,
+     "away": 10
     },
     "total": {
      "over": 57,
@@ -1511,13 +1498,13 @@
    "odds": {
     "provider": "Draft Kings",
     "home_spread": -1.5,
-    "home_spread_odds": -102.0,
-    "away_spread_odds": -119.0,
-    "total": 154.5,
-    "over_odds": -113.0,
-    "under_odds": -107.0,
-    "home_ml": -119.0,
-    "away_ml": -101.0
+    "home_spread_odds": 103.0,
+    "away_spread_odds": -124.0,
+    "total": 155.5,
+    "over_odds": -108.0,
+    "under_odds": -112.0,
+    "home_ml": -111.0,
+    "away_ml": -108.0
    },
    "open": {
     "home_spread": 1.5,
@@ -1548,49 +1535,49 @@
       "edge": 4.0,
       "home": {
        "line": -1.5,
-       "odds": -102.0,
+       "odds": 103.0,
        "p": 0.541,
-       "ev": 0.071
+       "ev": 0.097
       },
       "away": {
        "line": 1.5,
-       "odds": -119.0,
+       "odds": -124.0,
        "p": 0.459,
-       "ev": -0.155
+       "ev": -0.17
       }
      },
      "total": {
-      "edge": 3.95,
+      "edge": 2.95,
       "over": {
-       "line": 154.5,
-       "odds": -113.0,
-       "p": 0.528,
-       "ev": -0.005
+       "line": 155.5,
+       "odds": -108.0,
+       "p": 0.521,
+       "ev": 0.003
       },
       "under": {
-       "line": 154.5,
-       "odds": -107.0,
-       "p": 0.472,
-       "ev": -0.086
+       "line": 155.5,
+       "odds": -112.0,
+       "p": 0.479,
+       "ev": -0.093
       }
      },
      "moneyline": {
-      "edge": 0.16,
+      "edge": 0.177,
       "home": {
-       "odds": -119.0,
+       "odds": -111.0,
        "p": 0.591,
-       "ev": 0.087
+       "ev": 0.123
       },
       "away": {
-       "odds": -101.0,
+       "odds": -108.0,
        "p": 0.409,
-       "ev": -0.186
+       "ev": -0.212
       }
      }
     },
     "blend": {
      "margin": 2.7,
-     "total": 155.68,
+     "total": 156.38,
      "home_spread": -2.5,
      "home_win": 0.591,
      "weight": 0.7
@@ -1598,12 +1585,12 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 26,
-     "away": -26
+     "home": 27,
+     "away": -27
     },
     "spread": {
-     "home": -29,
-     "away": 29
+     "home": -35,
+     "away": 35
     },
     "total": {
      "over": -19,
@@ -1615,15 +1602,15 @@
      "market": "spread",
      "side": "home",
      "line": -1.5,
-     "odds": -102.0,
+     "odds": 103.0,
      "p": 0.541,
-     "ev": 0.071,
+     "ev": 0.097,
      "edge": 4.0,
      "label": "Oregon St -1.5",
      "blend_line": -2.7,
      "sharp": "opposed",
      "moved": -3.0,
-     "reason": "Sharp money on the other side (handle beats bets by 29)"
+     "reason": "Sharp money on the other side (handle beats bets by 35)"
     }
    ],
    "picks": [

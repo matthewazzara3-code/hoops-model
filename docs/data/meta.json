@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17T01:30:19.887969-05:00",
- "slate": "2026-12-16",
+ "updated": "2026-12-17T14:40:16.265888-05:00",
+ "slate": "2026-12-17",
  "model_version": "1.2",
  "sharp_markets": [
   "spread"
  ],
- "games_fit": 2356,
- "data_through": "2026-12-15",
+ "games_fit": 2409,
+ "data_through": "2026-12-16",
  "hca_pts": {
   "conference": 3.0,
   "non_conference": 4.5
  },
- "league_total": 149.1,
+ "league_total": 149.2,
  "rules": {
   "spread": {
    "min_edge": 3.0,
@@ -37,7 +37,19 @@
  },
  "market_weight": 0.7,
  "log": [
-  "Fit on 2356 games through 2026-12-15",
-  "Splits: 14 games, 3 sides with handle >= bets + 30"
+  "Fit on 2409 games through 2026-12-16",
+  "Splits: 14 games, 14 sides with handle >= bets + 30",
+  "Pass: Holy Cross @ Texas A&M Holy Cross +43.5: Sharp money on the other side (handle beats bets by 29)",
+  "Pass: Holy Cross @ Texas A&M Under 164.5: DK line moved 3.0 pts against it",
+  "New pick: Coppin St @ Liberty Over 134.5 (-114) EV 5.4%",
+  "New pick: Manhattan @ Wagner Wagner -2.5 (-106) EV 8.7%",
+  "New pick: Manhattan @ Wagner Wagner ML (-148) EV 7.6%",
+  "Pass: MTSU @ UAB Over 149.5: Sharp money on the other side (handle beats bets by 24)",
+  "New pick: Grambling @ Duke Grambling +35.5 (-112) EV 10.1%",
+  "New pick: NC A&T @ Howard NC A&T ML (+238) EV 6.6%",
+  "Pass: NC A&T @ Howard NC A&T +6.5: Sharp money on the other side (handle beats bets by 24)",
+  "New pick: Bethune @ Iowa Bethune +24.5 (-109) EV 4.1%",
+  "New pick: Bethune @ Iowa Over 140.5 (-108) EV 5.8%",
+  "New pick: Jackson St @ Oklahoma Jackson St +24.5 (-109) EV 4.1%"
  ]
 }

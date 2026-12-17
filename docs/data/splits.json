@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:38:12.986108-05:00",
+ "updated": "2026-12-17T01:30:19.887969-05:00",
  "error": null,
  "games": [
   {
@@ -50,26 +50,78 @@
      {
       "label": "Wagner",
       "odds": -124,
-      "handle": 79,
-      "bets": 43
+      "handle": 100,
+      "bets": 50
      },
      {
       "label": "Manhattan",
       "odds": 103,
-      "handle": 21,
-      "bets": 57
+      "handle": 0,
+      "bets": 50
      }
     ],
     "spread": [
      {
       "label": "Wagner -1.5",
-      "odds": -111,
+      "odds": -107,
       "handle": 100,
       "bets": 100
      },
      {
       "label": "Manhattan +1.5",
-      "odds": -109,
+      "odds": -113,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35209137",
+   "away": "Coppin State",
+   "home": "Liberty",
+   "when": "Thu 12/17 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Liberty",
+      "odds": -3500,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Coppin State",
+      "odds": 1740,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Liberty -21.5",
+      "odds": -105,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Coppin State +21.5",
+      "odds": -115,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 134.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 134.5",
+      "odds": -110,
       "handle": 0,
       "bets": 0
      }
@@ -143,58 +195,6 @@
    "model": null
   },
   {
-   "event_id": "35209137",
-   "away": "Coppin State",
-   "home": "Liberty",
-   "when": "Thu 12/17 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Liberty",
-      "odds": -3500,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Coppin State",
-      "odds": 1740,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Liberty -21.5",
-      "odds": -105,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Coppin State +21.5",
-      "odds": -115,
-      "handle": 100,
-      "bets": 100
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 134.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 134.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
    "event_id": "35209141",
    "away": "Middle Tennessee",
    "home": "UAB",
@@ -204,14 +204,14 @@
      {
       "label": "UAB",
       "odds": -221,
-      "handle": 58,
-      "bets": 86
+      "handle": 65,
+      "bets": 89
      },
      {
       "label": "Middle Tennessee",
       "odds": 181,
-      "handle": 42,
-      "bets": 14
+      "handle": 35,
+      "bets": 11
      }
     ],
     "spread": [
@@ -241,13 +241,13 @@
     "moneyline": [
      {
       "label": "Howard",
-      "odds": -267,
+      "odds": -289,
       "handle": 100,
       "bets": 100
      },
      {
       "label": "North Carolina A&T",
-      "odds": 216,
+      "odds": 233,
       "handle": 0,
       "bets": 0
      }
@@ -369,27 +369,27 @@
     "moneyline": [
      {
       "label": "Houston Christian",
-      "odds": -442,
+      "odds": -470,
       "handle": 100,
       "bets": 100
      },
      {
       "label": "Nicholls State",
-      "odds": 346,
+      "odds": 365,
       "handle": 0,
       "bets": 0
      }
     ],
     "spread": [
      {
-      "label": "Houston Christian -8.5",
-      "odds": -110,
+      "label": "Houston Christian -9.5",
+      "odds": -105,
       "handle": 100,
       "bets": 100
      },
      {
-      "label": "Nicholls State +8.5",
-      "odds": -110,
+      "label": "Nicholls State +9.5",
+      "odds": -115,
       "handle": 0,
       "bets": 0
      }
@@ -430,6 +430,58 @@
       "odds": -101,
       "handle": 0,
       "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35209146",
+   "away": "Bethune-Cookman",
+   "home": "Iowa",
+   "when": "Thu 12/17 \u00b7 9:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Iowa",
+      "odds": -10000,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Bethune-Cookman",
+      "odds": 4300,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Iowa -27.5",
+      "odds": -109,
+      "handle": 11,
+      "bets": 60
+     },
+     {
+      "label": "Bethune-Cookman +27.5",
+      "odds": -111,
+      "handle": 89,
+      "bets": 40
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 140.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 140.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
      }
     ]
    },
@@ -481,58 +533,6 @@
     "total": 154.33,
     "home_spread": -17.0
    }
-  },
-  {
-   "event_id": "35209146",
-   "away": "Bethune-Cookman",
-   "home": "Iowa",
-   "when": "Thu 12/17 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Iowa",
-      "odds": -10000,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Bethune-Cookman",
-      "odds": 4300,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Iowa -27.5",
-      "odds": -109,
-      "handle": 99,
-      "bets": 75
-     },
-     {
-      "label": "Bethune-Cookman +27.5",
-      "odds": -111,
-      "handle": 1,
-      "bets": 25
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 140.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Under 140.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 100
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
   },
   {
    "event_id": "35209149",

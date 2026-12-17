@@ -1,5 +1,43 @@
 [
  {
+  "id": "401921172-moneyline-away",
+  "game_id": "401921172",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T02:30Z",
+  "matchup": "Cleveland St @ Oregon St",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 2000,
+  "label": "Cleveland State",
+  "handle": 51,
+  "bets": 16,
+  "diff": 35,
+  "made_at": "2026-12-17T18:31:01.795213-05:00",
+  "model_agrees": false,
+  "close_line": null,
+  "close_odds": 2000.0
+ },
+ {
+  "id": "401921172-total-over",
+  "game_id": "401921172",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T02:30Z",
+  "matchup": "Cleveland St @ Oregon St",
+  "market": "total",
+  "side": "over",
+  "line": 157.5,
+  "odds": -105,
+  "label": "Over 157.5",
+  "handle": 82,
+  "bets": 37,
+  "diff": 45,
+  "made_at": "2026-12-17T18:31:01.795213-05:00",
+  "model_agrees": "True",
+  "close_line": 157.5,
+  "close_odds": -105.0
+ },
+ {
   "id": "401911528-spread-home",
   "game_id": "401911528",
   "date": "2026-12-17",
@@ -34,7 +72,7 @@
   "diff": 33,
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
-  "close_line": 146.5,
+  "close_line": 147.5,
   "close_odds": -111.0
  },
  {
@@ -91,8 +129,8 @@
   "diff": 50,
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
-  "close_line": 143.5,
-  "close_odds": -113.0
+  "close_line": 141.5,
+  "close_odds": -112.0
  },
  {
   "id": "401924957-spread-home",
@@ -111,7 +149,7 @@
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
   "close_line": -9.5,
-  "close_odds": -109.0
+  "close_odds": -103.0
  },
  {
   "id": "401924957-total-over",
@@ -130,7 +168,7 @@
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
   "close_line": 143.5,
-  "close_odds": -116.0
+  "close_odds": -109.0
  },
  {
   "id": "401928809-total-over",
@@ -148,8 +186,8 @@
   "diff": 46,
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
-  "close_line": 149.5,
-  "close_odds": -107.0
+  "close_line": 151.5,
+  "close_odds": -109.0
  },
  {
   "id": "401909691-total-under",
@@ -168,7 +206,7 @@
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
   "close_line": 147.5,
-  "close_odds": -106.0
+  "close_odds": -115.0
  },
  {
   "id": "401925634-moneyline-away",
@@ -244,7 +282,45 @@
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "False",
   "close_line": 164.5,
-  "close_odds": -107.0
+  "close_odds": -115.0
+ },
+ {
+  "id": "401924782-total-under",
+  "game_id": "401924782",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T00:00Z",
+  "matchup": "Manhattan @ Wagner",
+  "market": "total",
+  "side": "under",
+  "line": 135.5,
+  "odds": -110,
+  "label": "Under 135.5",
+  "handle": 78,
+  "bets": 48,
+  "diff": 30,
+  "made_at": "2026-12-17T18:31:01.795213-05:00",
+  "model_agrees": "False",
+  "close_line": 135.5,
+  "close_odds": -110.0
+ },
+ {
+  "id": "401920927-total-under",
+  "game_id": "401920927",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T00:00Z",
+  "matchup": "Mount St Marys @ Nebraska",
+  "market": "total",
+  "side": "under",
+  "line": 143.5,
+  "odds": -114,
+  "label": "Under 143.5",
+  "handle": 95,
+  "bets": 33,
+  "diff": 62,
+  "made_at": "2026-12-17T18:31:01.795213-05:00",
+  "model_agrees": "False",
+  "close_line": 143.5,
+  "close_odds": -114.0
  },
  {
   "id": "401922513-spread-away",

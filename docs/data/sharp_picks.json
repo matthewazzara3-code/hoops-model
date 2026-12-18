@@ -34,8 +34,8 @@
   "diff": 45,
   "made_at": "2026-12-17T18:31:01.795213-05:00",
   "model_agrees": "True",
-  "close_line": 157.5,
-  "close_odds": -105.0
+  "close_line": 154.5,
+  "close_odds": -116.0
  },
  {
   "id": "401911528-spread-home",
@@ -73,7 +73,7 @@
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
   "close_line": 147.5,
-  "close_odds": -111.0
+  "close_odds": -113.0
  },
  {
   "id": "401920730-spread-away",
@@ -131,6 +131,25 @@
   "model_agrees": "True",
   "close_line": 141.5,
   "close_odds": -112.0
+ },
+ {
+  "id": "401906812-moneyline-away",
+  "game_id": "401906812",
+  "date": "2026-12-17",
+  "tip": "2026-12-18T02:00Z",
+  "matchup": "Jackson St @ Oklahoma",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 3400,
+  "label": "Jackson State",
+  "handle": 49,
+  "bets": 15,
+  "diff": 34,
+  "made_at": "2026-12-17T20:42:57.217955-05:00",
+  "model_agrees": true,
+  "close_line": null,
+  "close_odds": 3400.0
  },
  {
   "id": "401924957-spread-home",
@@ -339,7 +358,11 @@
   "made_at": "2026-12-17T14:40:16.265888-05:00",
   "model_agrees": "True",
   "close_line": 8.5,
-  "close_odds": -106.0
+  "close_odds": -106.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "ILST 69, MUR 95",
+  "clv": 0.0
  },
  {
   "id": "401926075-total-under",

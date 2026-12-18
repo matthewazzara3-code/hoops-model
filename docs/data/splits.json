@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:02:16.299200-05:00",
+ "updated": "2026-12-18T00:50:37.576144-05:00",
  "error": null,
  "games": [
   {
@@ -11,43 +11,43 @@
     "moneyline": [
      {
       "label": "Illinois Chicago",
-      "odds": -137,
+      "odds": -131,
       "handle": 6,
-      "bets": 43
+      "bets": 50
      },
      {
       "label": "Charlotte",
-      "odds": 114,
+      "odds": 108,
       "handle": 94,
-      "bets": 57
+      "bets": 50
      }
     ],
     "spread": [
      {
       "label": "Illinois Chicago -1.5",
-      "odds": -118,
+      "odds": -111,
       "handle": 0,
       "bets": 0
      },
      {
       "label": "Charlotte +1.5",
-      "odds": -103,
+      "odds": -109,
       "handle": 100,
       "bets": 100
      }
     ],
     "total": [
      {
-      "label": "Over 140.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
+      "label": "Over 141.5",
+      "odds": -108,
+      "handle": 68,
+      "bets": 67
      },
      {
-      "label": "Under 140.5",
-      "odds": -106,
-      "handle": 0,
-      "bets": 0
+      "label": "Under 141.5",
+      "odds": -112,
+      "handle": 32,
+      "bets": 33
      }
     ]
    },
@@ -65,13 +65,13 @@
       "label": "Loyola Chicago",
       "odds": -138,
       "handle": 9,
-      "bets": 83
+      "bets": 71
      },
      {
       "label": "Florida Atlantic",
       "odds": 115,
       "handle": 91,
-      "bets": 17
+      "bets": 29
      }
     ],
     "spread": [
@@ -138,16 +138,16 @@
    "markets": {
     "spread": [
      {
-      "label": "Vanderbilt -38.5",
-      "odds": -116,
-      "handle": 88,
-      "bets": 80
+      "label": "Vanderbilt -39.5",
+      "odds": -104,
+      "handle": 97,
+      "bets": 83
      },
      {
-      "label": "Southern Indiana +38.5",
-      "odds": -104,
-      "handle": 12,
-      "bets": 20
+      "label": "Southern Indiana +39.5",
+      "odds": -116,
+      "handle": 3,
+      "bets": 17
      }
     ]
    },
@@ -217,13 +217,13 @@
       "label": "Florida -10.5",
       "odds": -108,
       "handle": 100,
-      "bets": 100
+      "bets": 90
      },
      {
       "label": "Grand Canyon +10.5",
       "odds": -112,
       "handle": 0,
-      "bets": 0
+      "bets": 10
      }
     ]
    },
@@ -260,6 +260,20 @@
    "home": "Niagara",
    "when": "Fri 12/18 \u00b7 6:30 PM ET",
    "markets": {
+    "moneyline": [
+     {
+      "label": "Niagara",
+      "odds": -139,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Binghamton",
+      "odds": 115,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
     "spread": [
      {
       "label": "Niagara -2.5",
@@ -301,13 +315,13 @@
     "spread": [
      {
       "label": "Richmond -6.5",
-      "odds": -112,
+      "odds": -107,
       "handle": 100,
       "bets": 75
      },
      {
       "label": "William & Mary +6.5",
-      "odds": -108,
+      "odds": -113,
       "handle": 0,
       "bets": 25
      }
@@ -324,44 +338,6 @@
       "odds": -106,
       "handle": 2,
       "bets": 67
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35213137",
-   "away": "Georgia State",
-   "home": "Pittsburgh",
-   "when": "Fri 12/18 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Pittsburgh",
-      "odds": -2800,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Georgia State",
-      "odds": 1520,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 149.5",
-      "odds": -107,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 149.5",
-      "odds": -113,
-      "handle": 0,
-      "bets": 0
      }
     ]
    },
@@ -421,6 +397,44 @@
    "model": null
   },
   {
+   "event_id": "35213137",
+   "away": "Georgia State",
+   "home": "Pittsburgh",
+   "when": "Fri 12/18 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Pittsburgh",
+      "odds": -2800,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Georgia State",
+      "odds": 1520,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 149.5",
+      "odds": -107,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 149.5",
+      "odds": -113,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
    "event_id": "35213135",
    "away": "Drake",
    "home": "Davidson",
@@ -444,14 +458,14 @@
      {
       "label": "Davidson -3.5",
       "odds": -115,
-      "handle": 100,
-      "bets": 100
+      "handle": 59,
+      "bets": 75
      },
      {
       "label": "Drake +3.5",
       "odds": -105,
-      "handle": 0,
-      "bets": 0
+      "handle": 41,
+      "bets": 25
      }
     ]
    },
@@ -573,6 +587,44 @@
    "model": null
   },
   {
+   "event_id": "35213136",
+   "away": "Fairleigh Dickinson",
+   "home": "Loyola Maryland",
+   "when": "Fri 12/18 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Loyola Maryland",
+      "odds": 130,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Fairleigh Dickinson",
+      "odds": -158,
+      "handle": 100,
+      "bets": 100
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 138.5",
+      "odds": -109,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 138.5",
+      "odds": -111,
+      "handle": 100,
+      "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
    "event_id": "35213134",
    "away": "Campbell",
    "home": "East Carolina",
@@ -602,44 +654,6 @@
      {
       "label": "Under 148.5",
       "odds": -108,
-      "handle": 100,
-      "bets": 100
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35213136",
-   "away": "Fairleigh Dickinson",
-   "home": "Loyola Maryland",
-   "when": "Fri 12/18 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Loyola Maryland",
-      "odds": 130,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Fairleigh Dickinson",
-      "odds": -158,
-      "handle": 100,
-      "bets": 100
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 140.5",
-      "odds": -105,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Under 140.5",
-      "odds": -115,
       "handle": 100,
       "bets": 100
      }
@@ -706,6 +720,20 @@
       "bets": 0
      }
     ],
+    "spread": [
+     {
+      "label": "Wichita State -26.5",
+      "odds": -111,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "South Carolina State +26.5",
+      "odds": -109,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
     "total": [
      {
       "label": "Over 147.5",
@@ -735,19 +763,19 @@
       "label": "LSU",
       "odds": -413,
       "handle": 99,
-      "bets": 94
+      "bets": 90
      },
      {
       "label": "High Point",
       "odds": 325,
       "handle": 1,
-      "bets": 6
+      "bets": 10
      }
     ],
     "spread": [
      {
       "label": "LSU -8.5",
-      "odds": -105,
+      "odds": -104,
       "handle": 100,
       "bets": 100
      },
@@ -768,58 +796,6 @@
      {
       "label": "Under 154.5",
       "odds": -110,
-      "handle": 100,
-      "bets": 100
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35213149",
-   "away": "Utah Tech",
-   "home": "UC Riverside",
-   "when": "Fri 12/18 \u00b7 8:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "UC Riverside",
-      "odds": -196,
-      "handle": 30,
-      "bets": 40
-     },
-     {
-      "label": "Utah Tech",
-      "odds": 161,
-      "handle": 70,
-      "bets": 60
-     }
-    ],
-    "spread": [
-     {
-      "label": "UC Riverside -4.5",
-      "odds": -107,
-      "handle": 69,
-      "bets": 67
-     },
-     {
-      "label": "Utah Tech +4.5",
-      "odds": -113,
-      "handle": 31,
-      "bets": 33
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 154.5",
-      "odds": -115,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Under 154.5",
-      "odds": -105,
       "handle": 100,
       "bets": 100
      }
@@ -874,6 +850,58 @@
       "odds": -107,
       "handle": 0,
       "bets": 67
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35213149",
+   "away": "Utah Tech",
+   "home": "UC Riverside",
+   "when": "Fri 12/18 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "UC Riverside",
+      "odds": -196,
+      "handle": 30,
+      "bets": 40
+     },
+     {
+      "label": "Utah Tech",
+      "odds": 161,
+      "handle": 70,
+      "bets": 60
+     }
+    ],
+    "spread": [
+     {
+      "label": "UC Riverside -4.5",
+      "odds": -107,
+      "handle": 69,
+      "bets": 67
+     },
+     {
+      "label": "Utah Tech +4.5",
+      "odds": -113,
+      "handle": 31,
+      "bets": 33
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 154.5",
+      "odds": -115,
+      "handle": 0,
+      "bets": 0
+     },
+     {
+      "label": "Under 154.5",
+      "odds": -105,
+      "handle": 100,
+      "bets": 100
      }
     ]
    },
@@ -1125,27 +1153,27 @@
     "moneyline": [
      {
       "label": "Stanford",
-      "odds": -770,
+      "odds": -720,
       "handle": 100,
       "bets": 100
      },
      {
       "label": "San Jose State",
-      "odds": 561,
+      "odds": 530,
       "handle": 0,
       "bets": 0
      }
     ],
     "total": [
      {
-      "label": "Over 143.5",
-      "odds": -110,
+      "label": "Over 144.5",
+      "odds": -107,
       "handle": 100,
       "bets": 100
      },
      {
-      "label": "Under 143.5",
-      "odds": -110,
+      "label": "Under 144.5",
+      "odds": -113,
       "handle": 0,
       "bets": 0
      }

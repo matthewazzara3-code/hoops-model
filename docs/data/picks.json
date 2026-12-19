@@ -134,8 +134,8 @@
   "matchup": "Xavier @ Marquette",
   "model_version": "1.2",
   "model_line": 143.52,
-  "close_line": 149.5,
-  "close_odds": -110.0
+  "close_line": 148.5,
+  "close_odds": -108.0
  },
  {
   "market": "moneyline",
@@ -204,7 +204,30 @@
   "model_version": "1.2",
   "model_line": 0.68,
   "close_line": null,
-  "close_odds": -111.0
+  "close_odds": -117.0
+ },
+ {
+  "market": "spread",
+  "side": "home",
+  "line": -1.5,
+  "odds": 100.0,
+  "p": 0.54,
+  "ev": 0.08,
+  "edge": 3.88,
+  "label": "Liberty -1.5",
+  "blend_line": -2.7,
+  "sharp": null,
+  "moved": -3.0,
+  "id": "401911193-spread",
+  "game_id": "401911193",
+  "date": "2026-12-19",
+  "made_at": "2026-12-19T17:00:37.527724-05:00",
+  "tip": "2026-12-19T23:00Z",
+  "matchup": "Dayton @ Liberty",
+  "model_version": "1.2",
+  "model_line": -5.5,
+  "close_line": -1.5,
+  "close_odds": 100.0
  },
  {
   "market": "total",
@@ -227,7 +250,7 @@
   "model_version": "1.2",
   "model_line": 140.67,
   "close_line": 131.5,
-  "close_odds": -111.0
+  "close_odds": -110.0
  },
  {
   "market": "moneyline",
@@ -273,7 +296,7 @@
   "model_version": "1.2",
   "model_line": -29.5,
   "close_line": 36.5,
-  "close_odds": -113.0
+  "close_odds": -106.0
  },
  {
   "market": "spread",
@@ -595,7 +618,11 @@
   "model_version": "1.2",
   "model_line": 0.377,
   "close_line": null,
-  "close_odds": 208.0
+  "close_odds": 208.0,
+  "result": "W",
+  "units": 2.08,
+  "final": "BELL 72, APSU 65",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -618,7 +645,11 @@
   "model_version": "1.2",
   "model_line": 168.49,
   "close_line": 176.5,
-  "close_odds": -105.0
+  "close_odds": -105.0,
+  "result": "W",
+  "units": 0.952,
+  "final": "GASO 69, ARST 93",
+  "clv": -0.0
  },
  {
   "market": "total",
@@ -664,7 +695,11 @@
   "model_version": "1.2",
   "model_line": 153.27,
   "close_line": 144.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "W",
+  "units": 0.893,
+  "final": "RAD 64, UNCW 92",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -687,7 +722,11 @@
   "model_version": "1.2",
   "model_line": -17.0,
   "close_line": 24.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "W",
+  "units": 0.901,
+  "final": "COPP 56, JOES 72",
+  "clv": 0.0
  },
  {
   "market": "spread",

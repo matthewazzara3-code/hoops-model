@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated": "2026-12-19T23:44:23.276372-05:00",
+ "updated": "2026-12-20T00:34:23.843075-05:00",
  "games": [
   {
    "id": "401909793",
@@ -1018,7 +1018,12 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1472,7 +1477,11 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "spread": {
+     "home": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -2589,7 +2598,18 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": -67
+    },
+    "spread": {
+     "home": 0
+    },
+    "total": {
+     "over": 35,
+     "under": -35
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -4436,7 +4456,11 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "spread": {
+     "home": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -7531,7 +7555,16 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "spread": {
+     "away": 2,
+     "home": -2
+    }
+   },
    "passes": [],
    "picks": [
     "401921761-spread",
@@ -8550,16 +8583,16 @@
    "date": "2026-12-20T03:00Z",
    "neutral": true,
    "conf": false,
-   "state": "in",
-   "detail": "11:19 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "21",
     "name": "San Diego State Aztecs",
     "short": "San Diego St",
     "abbr": "SDSU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-    "score": 44,
+    "score": 70,
     "rank": null
    },
    "away": {
@@ -8568,7 +8601,7 @@
     "short": "BYU",
     "abbr": "BYU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-    "score": 46,
+    "score": 69,
     "rank": 24
    },
    "odds": {
@@ -8669,16 +8702,16 @@
    "date": "2026-12-20T03:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "1:04 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "2463",
     "name": "Cal State Northridge Matadors",
     "short": "CSU Northridge",
     "abbr": "CSUN",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png",
-    "score": 121,
+    "score": 123,
     "rank": null
    },
    "away": {
@@ -8687,7 +8720,7 @@
     "short": "La Sierra",
     "abbr": "LSIU",
     "logo": "https://a.espncdn.com/guid/60f461b9-4e33-8731-a39e-f00e8fe446b7/logos/default.png",
-    "score": 63,
+    "score": 65,
     "rank": null
    },
    "odds": null,
@@ -8722,16 +8755,16 @@
    "date": "2026-12-20T03:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "8:54 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "264",
     "name": "Washington Huskies",
     "short": "Washington",
     "abbr": "WASH",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-    "score": 51,
+    "score": 70,
     "rank": null
    },
    "away": {
@@ -8740,7 +8773,7 @@
     "short": "Baylor",
     "abbr": "BAY",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-    "score": 52,
+    "score": 79,
     "rank": null
    },
    "odds": {

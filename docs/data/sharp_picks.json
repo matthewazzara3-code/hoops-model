@@ -16,7 +16,7 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "True",
   "close_line": 6.5,
-  "close_odds": -108.0
+  "close_odds": -113.0
  },
  {
   "id": "401921677-total-over",
@@ -92,7 +92,7 @@
   "made_at": "2026-12-19T17:00:37.527724-05:00",
   "model_agrees": "False",
   "close_line": 148.5,
-  "close_odds": -108.0
+  "close_odds": -110.0
  },
  {
   "id": "401918081-total-over",
@@ -114,6 +114,25 @@
   "close_odds": -107.0
  },
  {
+  "id": "401917581-moneyline-away",
+  "game_id": "401917581",
+  "date": "2026-12-19",
+  "tip": "2026-12-20T02:00Z",
+  "matchup": "Bakersfield @ LMU",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 249,
+  "label": "CSU Bakersfield",
+  "handle": 72,
+  "bets": 22,
+  "diff": 50,
+  "made_at": "2026-12-19T19:45:07.763447-05:00",
+  "model_agrees": true,
+  "close_line": null,
+  "close_odds": 249.0
+ },
+ {
   "id": "401925870-spread-home",
   "game_id": "401925870",
   "date": "2026-12-19",
@@ -129,8 +148,8 @@
   "diff": 34,
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "True",
-  "close_line": 12.5,
-  "close_odds": -118.0
+  "close_line": 11.5,
+  "close_odds": -112.0
  },
  {
   "id": "401920466-total-over",
@@ -149,7 +168,7 @@
   "made_at": "2026-12-19T17:00:37.527724-05:00",
   "model_agrees": "False",
   "close_line": 146.5,
-  "close_odds": -110.0
+  "close_odds": -114.0
  },
  {
   "id": "401920572-moneyline-away",
@@ -225,7 +244,26 @@
   "made_at": "2026-12-19T17:00:37.527724-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 110.0
+  "close_odds": 114.0
+ },
+ {
+  "id": "401917580-spread-home",
+  "game_id": "401917580",
+  "date": "2026-12-19",
+  "tip": "2026-12-20T01:00Z",
+  "matchup": "Wyoming @ Portland",
+  "market": "spread",
+  "side": "home",
+  "line": 9.5,
+  "odds": -112,
+  "label": "Portland +9.5",
+  "handle": 79,
+  "bets": 45,
+  "diff": 34,
+  "made_at": "2026-12-19T19:45:07.763447-05:00",
+  "model_agrees": "True",
+  "close_line": 9.5,
+  "close_odds": -112.0
  },
  {
   "id": "401917579-moneyline-away",
@@ -605,7 +643,11 @@
   "made_at": "2026-12-19T17:00:37.527724-05:00",
   "model_agrees": "True",
   "close_line": -1.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "W",
+  "units": 0.926,
+  "final": "ODU 84, USA 56",
+  "clv": 0.0
  },
  {
   "id": "401921675-moneyline-away",
@@ -624,7 +666,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": -118.0
+  "close_odds": -118.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "GONZ 74, MSU 76",
+  "clv": 1.1
  },
  {
   "id": "401919053-total-under",
@@ -643,7 +689,11 @@
   "made_at": "2026-12-19T17:00:37.527724-05:00",
   "model_agrees": "False",
   "close_line": 146.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "HC 67, TCU 90",
+  "clv": -0.0
  },
  {
   "id": "401924862-spread-away",
@@ -662,7 +712,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "True",
   "close_line": 33.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "QUIN 46, UCLA 114",
+  "clv": 0.0
  },
  {
   "id": "401920353-spread-away",
@@ -681,7 +735,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "False",
   "close_line": 6.5,
-  "close_odds": -116.0
+  "close_odds": -116.0,
+  "result": "W",
+  "units": 0.862,
+  "final": "SAC 88, FRES 68",
+  "clv": 0.0
  },
  {
   "id": "401911826-spread-away",
@@ -700,7 +758,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "True",
   "close_line": 9.5,
-  "close_odds": -115.0
+  "close_odds": -115.0,
+  "result": "W",
+  "units": 0.87,
+  "final": "UNCG 67, ETSU 73",
+  "clv": 0.0
  },
  {
   "id": "401920081-moneyline-away",
@@ -719,7 +781,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 204.0
+  "close_odds": 204.0,
+  "result": "W",
+  "units": 2.04,
+  "final": "GMU 66, TOW 56",
+  "clv": 0.0
  },
  {
   "id": "401920081-spread-away",
@@ -738,7 +804,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "True",
   "close_line": 5.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "W",
+  "units": 0.962,
+  "final": "GMU 66, TOW 56",
+  "clv": 0.0
  },
  {
   "id": "401920081-total-under",
@@ -757,7 +827,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "True",
   "close_line": 130.5,
-  "close_odds": -114.0
+  "close_odds": -114.0,
+  "result": "W",
+  "units": 0.877,
+  "final": "GMU 66, TOW 56",
+  "clv": -0.0
  },
  {
   "id": "401911953-moneyline-away",
@@ -845,7 +919,11 @@
   "made_at": "2026-12-19T14:03:58.596652-05:00",
   "model_agrees": "True",
   "close_line": 146.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "VCU 86, MSST 90",
+  "clv": -0.0
  },
  {
   "id": "401911954-spread-away",

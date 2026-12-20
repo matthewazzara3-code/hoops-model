@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated": "2026-12-19T19:45:07.763447-05:00",
+ "updated": "2026-12-19T20:22:54.680855-05:00",
  "games": [
   {
    "id": "401909793",
@@ -6219,16 +6219,16 @@
    "date": "2026-12-19T22:30Z",
    "neutral": false,
    "conf": true,
-   "state": "in",
-   "detail": "1:43 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "292",
     "name": "UT Rio Grande Valley Vaqueros",
     "short": "UT Rio Grande",
     "abbr": "RGV",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
-    "score": 69,
+    "score": 74,
     "rank": null
    },
    "away": {
@@ -6237,7 +6237,7 @@
     "short": "SF Austin",
     "abbr": "SFA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
-    "score": 64,
+    "score": 70,
     "rank": null
    },
    "odds": {
@@ -6326,125 +6326,6 @@
      "total": 143.44,
      "home_spread": 1.5,
      "home_win": 0.451,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
-   "id": "401909768",
-   "date": "2026-12-19T22:30Z",
-   "neutral": true,
-   "conf": false,
-   "state": "in",
-   "detail": "3:51 - 2nd",
-   "completed": false,
-   "home": {
-    "id": "2509",
-    "name": "Purdue Boilermakers",
-    "short": "Purdue",
-    "abbr": "PUR",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-    "score": 61,
-    "rank": null
-   },
-   "away": {
-    "id": "38",
-    "name": "Colorado Buffaloes",
-    "short": "Colorado",
-    "abbr": "COLO",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
-    "score": 63,
-    "rank": null
-   },
-   "odds": {
-    "provider": "DraftKings",
-    "home_spread": -6.5,
-    "home_spread_odds": -110.0,
-    "away_spread_odds": -109.0,
-    "total": 138.5,
-    "over_odds": -111.0,
-    "under_odds": -109.0,
-    "home_ml": -279.0,
-    "away_ml": 226.0
-   },
-   "open": {
-    "home_spread": -6.5,
-    "total": 139.5,
-    "home_ml": -279.0,
-    "away_ml": 226.0
-   },
-   "tv": "FS1",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 72.2,
-     "away_pts": 67.8,
-     "margin": 4.38,
-     "total": 139.94,
-     "pace": 64.9,
-     "home_spread": -4.5,
-     "home_win": 0.647,
-     "home_ml": -183,
-     "away_ml": 183
-    },
-    "known": true,
-    "games_played": [
-     12,
-     11
-    ],
-    "markets": {
-     "spread": {
-      "edge": -2.12,
-      "home": {
-       "line": -6.5,
-       "odds": -110.0,
-       "p": 0.478,
-       "ev": -0.087
-      },
-      "away": {
-       "line": 6.5,
-       "odds": -109.0,
-       "p": 0.522,
-       "ev": 0.0
-      }
-     },
-     "total": {
-      "edge": 1.44,
-      "over": {
-       "line": 138.5,
-       "odds": -111.0,
-       "p": 0.51,
-       "ev": -0.03
-      },
-      "under": {
-       "line": 138.5,
-       "odds": -109.0,
-       "p": 0.49,
-       "ev": -0.061
-      }
-     },
-     "moneyline": {
-      "edge": -0.059,
-      "home": {
-       "odds": -279.0,
-       "p": 0.693,
-       "ev": -0.059
-      },
-      "away": {
-       "odds": 226.0,
-       "p": 0.307,
-       "ev": 0.001
-      }
-     }
-    },
-    "blend": {
-     "margin": 5.86,
-     "total": 138.93,
-     "home_spread": -6.0,
-     "home_win": 0.693,
      "weight": 0.7
     }
    },
@@ -6575,20 +6456,258 @@
    ]
   },
   {
+   "id": "401909768",
+   "date": "2026-12-19T22:30Z",
+   "neutral": true,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "2509",
+    "name": "Purdue Boilermakers",
+    "short": "Purdue",
+    "abbr": "PUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+    "score": 77,
+    "rank": null
+   },
+   "away": {
+    "id": "38",
+    "name": "Colorado Buffaloes",
+    "short": "Colorado",
+    "abbr": "COLO",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+    "score": 70,
+    "rank": null
+   },
+   "odds": {
+    "provider": "DraftKings",
+    "home_spread": -6.5,
+    "home_spread_odds": -110.0,
+    "away_spread_odds": -109.0,
+    "total": 138.5,
+    "over_odds": -111.0,
+    "under_odds": -109.0,
+    "home_ml": -279.0,
+    "away_ml": 226.0
+   },
+   "open": {
+    "home_spread": -6.5,
+    "total": 139.5,
+    "home_ml": -279.0,
+    "away_ml": 226.0
+   },
+   "tv": "FS1",
+   "odds_closed": true,
+   "eval": {
+    "model": {
+     "home_pts": 72.2,
+     "away_pts": 67.8,
+     "margin": 4.38,
+     "total": 139.94,
+     "pace": 64.9,
+     "home_spread": -4.5,
+     "home_win": 0.647,
+     "home_ml": -183,
+     "away_ml": 183
+    },
+    "known": true,
+    "games_played": [
+     12,
+     11
+    ],
+    "markets": {
+     "spread": {
+      "edge": -2.12,
+      "home": {
+       "line": -6.5,
+       "odds": -110.0,
+       "p": 0.478,
+       "ev": -0.087
+      },
+      "away": {
+       "line": 6.5,
+       "odds": -109.0,
+       "p": 0.522,
+       "ev": 0.0
+      }
+     },
+     "total": {
+      "edge": 1.44,
+      "over": {
+       "line": 138.5,
+       "odds": -111.0,
+       "p": 0.51,
+       "ev": -0.03
+      },
+      "under": {
+       "line": 138.5,
+       "odds": -109.0,
+       "p": 0.49,
+       "ev": -0.061
+      }
+     },
+     "moneyline": {
+      "edge": -0.059,
+      "home": {
+       "odds": -279.0,
+       "p": 0.693,
+       "ev": -0.059
+      },
+      "away": {
+       "odds": 226.0,
+       "p": 0.307,
+       "ev": 0.001
+      }
+     }
+    },
+    "blend": {
+     "margin": 5.86,
+     "total": 138.93,
+     "home_spread": -6.0,
+     "home_win": 0.693,
+     "weight": 0.7
+    }
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
+   "id": "401911215",
+   "date": "2026-12-19T23:00Z",
+   "neutral": true,
+   "conf": false,
+   "state": "in",
+   "detail": "0:27 - OT",
+   "completed": false,
+   "home": {
+    "id": "45",
+    "name": "George Washington Revolutionaries",
+    "short": "G Washington",
+    "abbr": "GW",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
+    "score": 76,
+    "rank": null
+   },
+   "away": {
+    "id": "2539",
+    "name": "San Francisco Dons",
+    "short": "San Francisco",
+    "abbr": "SF",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png",
+    "score": 72,
+    "rank": null
+   },
+   "odds": {
+    "provider": "DraftKings",
+    "home_spread": -6.5,
+    "home_spread_odds": -111.0,
+    "away_spread_odds": -109.0,
+    "total": 140.5,
+    "over_odds": -105.0,
+    "under_odds": -116.0,
+    "home_ml": -290.0,
+    "away_ml": 234.0
+   },
+   "open": {
+    "home_spread": -6.5,
+    "total": 140.5,
+    "home_ml": -290.0,
+    "away_ml": 234.0
+   },
+   "tv": "CBSSN",
+   "odds_closed": true,
+   "eval": {
+    "model": {
+     "home_pts": 72.5,
+     "away_pts": 65.8,
+     "margin": 6.69,
+     "total": 138.25,
+     "pace": 68.2,
+     "home_spread": -6.5,
+     "home_win": 0.719,
+     "home_ml": -256,
+     "away_ml": 256
+    },
+    "known": true,
+    "games_played": [
+     12,
+     13
+    ],
+    "markets": {
+     "spread": {
+      "edge": 0.19,
+      "home": {
+       "line": -6.5,
+       "odds": -111.0,
+       "p": 0.502,
+       "ev": -0.046
+      },
+      "away": {
+       "line": 6.5,
+       "odds": -109.0,
+       "p": 0.498,
+       "ev": -0.045
+      }
+     },
+     "total": {
+      "edge": -2.25,
+      "over": {
+       "line": 140.5,
+       "odds": -105.0,
+       "p": 0.484,
+       "ev": -0.055
+      },
+      "under": {
+       "line": 140.5,
+       "odds": -116.0,
+       "p": 0.516,
+       "ev": -0.04
+      }
+     },
+     "moneyline": {
+      "edge": 0.006,
+      "home": {
+       "odds": -290.0,
+       "p": 0.715,
+       "ev": -0.038
+      },
+      "away": {
+       "odds": 234.0,
+       "p": 0.285,
+       "ev": -0.048
+      }
+     }
+    },
+    "blend": {
+     "margin": 6.56,
+     "total": 139.82,
+     "home_spread": -6.5,
+     "home_win": 0.715,
+     "weight": 0.7
+    }
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
    "id": "401922228",
    "date": "2026-12-19T23:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "4:51 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "250",
     "name": "UT Arlington Mavericks",
     "short": "UT Arlington",
     "abbr": "UTA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
-    "score": 65,
+    "score": 79,
     "rank": null
    },
    "away": {
@@ -6597,7 +6716,7 @@
     "short": "North Florida",
     "abbr": "UNF",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
-    "score": 90,
+    "score": 100,
     "rank": null
    },
    "odds": {
@@ -6698,16 +6817,16 @@
    "date": "2026-12-19T23:00Z",
    "neutral": false,
    "conf": true,
-   "state": "in",
-   "detail": "5:41 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "2837",
     "name": "East Texas A&M Lions",
     "short": "East Texas A&M",
     "abbr": "ETAM",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
-    "score": 57,
+    "score": 79,
     "rank": null
    },
    "away": {
@@ -6716,7 +6835,7 @@
     "short": "SE Louisiana",
     "abbr": "SELA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
-    "score": 83,
+    "score": 96,
     "rank": null
    },
    "odds": {
@@ -6815,139 +6934,20 @@
    ]
   },
   {
-   "id": "401911215",
-   "date": "2026-12-19T23:00Z",
-   "neutral": true,
-   "conf": false,
-   "state": "in",
-   "detail": "6:25 - 2nd",
-   "completed": false,
-   "home": {
-    "id": "45",
-    "name": "George Washington Revolutionaries",
-    "short": "G Washington",
-    "abbr": "GW",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
-    "score": 49,
-    "rank": null
-   },
-   "away": {
-    "id": "2539",
-    "name": "San Francisco Dons",
-    "short": "San Francisco",
-    "abbr": "SF",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png",
-    "score": 51,
-    "rank": null
-   },
-   "odds": {
-    "provider": "DraftKings",
-    "home_spread": -6.5,
-    "home_spread_odds": -111.0,
-    "away_spread_odds": -109.0,
-    "total": 140.5,
-    "over_odds": -105.0,
-    "under_odds": -116.0,
-    "home_ml": -290.0,
-    "away_ml": 234.0
-   },
-   "open": {
-    "home_spread": -6.5,
-    "total": 140.5,
-    "home_ml": -290.0,
-    "away_ml": 234.0
-   },
-   "tv": "CBSSN",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 72.5,
-     "away_pts": 65.8,
-     "margin": 6.69,
-     "total": 138.25,
-     "pace": 68.2,
-     "home_spread": -6.5,
-     "home_win": 0.719,
-     "home_ml": -256,
-     "away_ml": 256
-    },
-    "known": true,
-    "games_played": [
-     12,
-     13
-    ],
-    "markets": {
-     "spread": {
-      "edge": 0.19,
-      "home": {
-       "line": -6.5,
-       "odds": -111.0,
-       "p": 0.502,
-       "ev": -0.046
-      },
-      "away": {
-       "line": 6.5,
-       "odds": -109.0,
-       "p": 0.498,
-       "ev": -0.045
-      }
-     },
-     "total": {
-      "edge": -2.25,
-      "over": {
-       "line": 140.5,
-       "odds": -105.0,
-       "p": 0.484,
-       "ev": -0.055
-      },
-      "under": {
-       "line": 140.5,
-       "odds": -116.0,
-       "p": 0.516,
-       "ev": -0.04
-      }
-     },
-     "moneyline": {
-      "edge": 0.006,
-      "home": {
-       "odds": -290.0,
-       "p": 0.715,
-       "ev": -0.038
-      },
-      "away": {
-       "odds": 234.0,
-       "p": 0.285,
-       "ev": -0.048
-      }
-     }
-    },
-    "blend": {
-     "margin": 6.56,
-     "total": 139.82,
-     "home_spread": -6.5,
-     "home_win": 0.715,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
    "id": "401911193",
    "date": "2026-12-19T23:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "1:55 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "2335",
     "name": "Liberty Flames",
     "short": "Liberty",
     "abbr": "LIB",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-    "score": 79,
+    "score": 85,
     "rank": null
    },
    "away": {
@@ -6956,7 +6956,7 @@
     "short": "Dayton",
     "abbr": "DAY",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
-    "score": 76,
+    "score": 81,
     "rank": null
    },
    "odds": {
@@ -7062,7 +7062,7 @@
    "neutral": true,
    "conf": false,
    "state": "in",
-   "detail": "16:41 - 2nd",
+   "detail": "3:42 - 2nd",
    "completed": false,
    "home": {
     "id": "12",
@@ -7070,7 +7070,7 @@
     "short": "Arizona",
     "abbr": "ARIZ",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-    "score": 50,
+    "score": 72,
     "rank": 11
    },
    "away": {
@@ -7079,7 +7079,7 @@
     "short": "Arkansas",
     "abbr": "ARK",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-    "score": 42,
+    "score": 69,
     "rank": null
    },
    "odds": {
@@ -7181,7 +7181,7 @@
    "neutral": false,
    "conf": true,
    "state": "in",
-   "detail": "18:55 - 2nd",
+   "detail": "5:17 - 2nd",
    "completed": false,
    "home": {
     "id": "269",
@@ -7189,7 +7189,7 @@
     "short": "Marquette",
     "abbr": "MARQ",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
-    "score": 42,
+    "score": 67,
     "rank": null
    },
    "away": {
@@ -7198,7 +7198,7 @@
     "short": "Xavier",
     "abbr": "XAV",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
-    "score": 23,
+    "score": 46,
     "rank": null
    },
    "odds": {
@@ -7303,7 +7303,7 @@
    "neutral": true,
    "conf": false,
    "state": "in",
-   "detail": "5:50 - 1st",
+   "detail": "16:32 - 2nd",
    "completed": false,
    "home": {
     "id": "145",
@@ -7311,7 +7311,7 @@
     "short": "Ole Miss",
     "abbr": "MISS",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-    "score": 27,
+    "score": 51,
     "rank": 20
    },
    "away": {
@@ -7320,7 +7320,7 @@
     "short": "NC State",
     "abbr": "NCSU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-    "score": 16,
+    "score": 37,
     "rank": null
    },
    "odds": {
@@ -7422,7 +7422,7 @@
    "neutral": false,
    "conf": false,
    "state": "in",
-   "detail": "0:46 - 1st",
+   "detail": "12:22 - 2nd",
    "completed": false,
    "home": {
     "id": "254",
@@ -7430,7 +7430,7 @@
     "short": "Utah",
     "abbr": "UTAH",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-    "score": 32,
+    "score": 45,
     "rank": null
    },
    "away": {
@@ -7439,7 +7439,7 @@
     "short": "Sam Houston",
     "abbr": "SHSU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-    "score": 35,
+    "score": 49,
     "rank": null
    },
    "odds": {
@@ -7544,7 +7544,7 @@
    "neutral": false,
    "conf": false,
    "state": "in",
-   "detail": "3:49 - 1st",
+   "detail": "14:00 - 2nd",
    "completed": false,
    "home": {
     "id": "2210",
@@ -7552,7 +7552,7 @@
     "short": "Elon",
     "abbr": "ELON",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
-    "score": 38,
+    "score": 58,
     "rank": null
    },
    "away": {
@@ -7561,7 +7561,7 @@
     "short": "Montreat",
     "abbr": "MNTT",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2410.png",
-    "score": 15,
+    "score": 28,
     "rank": null
    },
    "odds": null,
@@ -7597,7 +7597,7 @@
    "neutral": true,
    "conf": false,
    "state": "in",
-   "detail": "14:37 - 1st",
+   "detail": "0:33 - 1st",
    "completed": false,
    "home": {
     "id": "2547",
@@ -7605,7 +7605,7 @@
     "short": "Seattle U",
     "abbr": "SEA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
-    "score": 4,
+    "score": 34,
     "rank": null
    },
    "away": {
@@ -7614,7 +7614,7 @@
     "short": "Washington St",
     "abbr": "WSU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
-    "score": 6,
+    "score": 23,
     "rank": null
    },
    "odds": {
@@ -7715,8 +7715,8 @@
    "date": "2026-12-20T01:00Z",
    "neutral": false,
    "conf": true,
-   "state": "pre",
-   "detail": "12/19 - 8:00 PM EST",
+   "state": "in",
+   "detail": "11:40 - 1st",
    "completed": false,
    "home": {
     "id": "156",
@@ -7724,7 +7724,7 @@
     "short": "Creighton",
     "abbr": "CREI",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
-    "score": 0,
+    "score": 20,
     "rank": null
    },
    "away": {
@@ -7733,7 +7733,7 @@
     "short": "Villanova",
     "abbr": "VILL",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
-    "score": 0,
+    "score": 16,
     "rank": null
    },
    "odds": {
@@ -7748,12 +7748,13 @@
     "away_ml": 206.0
    },
    "open": {
-    "home_spread": -4.5,
-    "total": 148.5,
-    "home_ml": -258.0,
-    "away_ml": 210.0
+    "home_spread": -5.5,
+    "total": 149.5,
+    "home_ml": -253.0,
+    "away_ml": 206.0
    },
    "tv": "Fox",
+   "odds_closed": true,
    "eval": {
     "model": {
      "home_pts": 75.4,
@@ -7824,20 +7825,7 @@
      "weight": 0.7
     }
    },
-   "sharp": {
-    "moneyline": {
-     "home": -13,
-     "away": 13
-    },
-    "spread": {
-     "home": 14,
-     "away": -14
-    },
-    "total": {
-     "over": -3,
-     "under": 3
-    }
-   },
+   "sharp": {},
    "passes": [],
    "picks": []
   },
@@ -7846,8 +7834,8 @@
    "date": "2026-12-20T01:00Z",
    "neutral": false,
    "conf": false,
-   "state": "pre",
-   "detail": "12/19 - 8:00 PM EST",
+   "state": "in",
+   "detail": "11:32 - 1st",
    "completed": false,
    "home": {
     "id": "198",
@@ -7855,7 +7843,7 @@
     "short": "Oral Roberts",
     "abbr": "ORU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/198.png",
-    "score": 0,
+    "score": 20,
     "rank": null
    },
    "away": {
@@ -7864,7 +7852,7 @@
     "short": "C Arkansas",
     "abbr": "CARK",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
-    "score": 0,
+    "score": 17,
     "rank": null
    },
    "odds": {
@@ -7879,12 +7867,13 @@
     "away_ml": -138.0
    },
    "open": {
-    "home_spread": 2.5,
-    "total": 147.5,
+    "home_spread": 1.5,
+    "total": 151.5,
     "home_ml": 110.0,
     "away_ml": -133.0
    },
    "tv": "Summit League Network",
+   "odds_closed": true,
    "eval": {
     "model": {
      "home_pts": 75.2,
@@ -7955,36 +7944,8 @@
      "weight": 0.7
     }
    },
-   "sharp": {
-    "moneyline": {
-     "home": 8,
-     "away": -8
-    },
-    "spread": {
-     "away": -8,
-     "home": 8
-    },
-    "total": {
-     "over": 0,
-     "under": 0
-    }
-   },
-   "passes": [
-    {
-     "market": "total",
-     "side": "under",
-     "line": 153.5,
-     "odds": -107.0,
-     "p": 0.534,
-     "ev": 0.034,
-     "edge": 4.9,
-     "label": "Under 153.5",
-     "blend_line": 152.0,
-     "sharp": null,
-     "moved": 6.0,
-     "reason": "DK line moved 6.0 pts against it"
-    }
-   ],
+   "sharp": {},
+   "passes": [],
    "picks": [
     "401917945-spread"
    ]
@@ -7994,8 +7955,8 @@
    "date": "2026-12-20T01:00Z",
    "neutral": false,
    "conf": false,
-   "state": "pre",
-   "detail": "12/19 - 8:00 PM EST",
+   "state": "in",
+   "detail": "9:51 - 1st",
    "completed": false,
    "home": {
     "id": "2501",
@@ -8003,7 +7964,7 @@
     "short": "Portland",
     "abbr": "PORT",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png",
-    "score": 0,
+    "score": 12,
     "rank": null
    },
    "away": {
@@ -8012,7 +7973,7 @@
     "short": "Wyoming",
     "abbr": "WYO",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
-    "score": 0,
+    "score": 13,
     "rank": null
    },
    "odds": {
@@ -8027,12 +7988,13 @@
     "away_ml": -487.0
    },
    "open": {
-    "home_spread": 8.5,
+    "home_spread": 10.5,
     "total": 149.5,
-    "home_ml": 317.0,
-    "away_ml": -402.0
+    "home_ml": 411.0,
+    "away_ml": -535.0
    },
    "tv": "ESPN+",
+   "odds_closed": true,
    "eval": {
     "model": {
      "home_pts": 72.8,
@@ -8103,20 +8065,7 @@
      "weight": 0.7
     }
    },
-   "sharp": {
-    "moneyline": {
-     "home": -2,
-     "away": 2
-    },
-    "spread": {
-     "away": -34,
-     "home": 34
-    },
-    "total": {
-     "over": -1,
-     "under": 1
-    }
-   },
+   "sharp": {},
    "passes": [],
    "picks": []
   },
@@ -8147,13 +8096,13 @@
     "rank": null
    },
    "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "home_spread": -11.5,
     "home_spread_odds": -107.0,
     "away_spread_odds": -113.0,
-    "total": 146.5,
-    "over_odds": -114.0,
-    "under_odds": -106.0,
+    "total": 145.5,
+    "over_odds": -106.0,
+    "under_odds": -114.0,
     "home_ml": -700.0,
     "away_ml": 516.0
    },
@@ -8198,18 +8147,18 @@
       }
      },
      "total": {
-      "edge": -4.02,
+      "edge": -3.02,
       "over": {
-       "line": 146.5,
-       "odds": -114.0,
-       "p": 0.472,
-       "ev": -0.114
+       "line": 145.5,
+       "odds": -106.0,
+       "p": 0.479,
+       "ev": -0.069
       },
       "under": {
-       "line": 146.5,
-       "odds": -106.0,
-       "p": 0.528,
-       "ev": 0.026
+       "line": 145.5,
+       "odds": -114.0,
+       "p": 0.521,
+       "ev": -0.022
       }
      },
      "moneyline": {
@@ -8228,7 +8177,7 @@
     },
     "blend": {
      "margin": 10.57,
-     "total": 145.29,
+     "total": 144.59,
      "home_spread": -10.5,
      "home_win": 0.818,
      "weight": 0.7
@@ -8236,16 +8185,16 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 1,
-     "away": -1
+     "home": 0,
+     "away": 0
     },
     "spread": {
-     "home": 10,
-     "away": -10
+     "home": 12,
+     "away": -12
     },
     "total": {
-     "over": 20,
-     "under": -20
+     "over": 12,
+     "under": -13
     }
    },
    "passes": [],
@@ -8278,7 +8227,7 @@
     "rank": 18
    },
    "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "home_spread": 11.5,
     "home_spread_odds": -112.0,
     "away_spread_odds": -108.0,
@@ -8367,12 +8316,12 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 22,
-     "away": -22
+     "home": 16,
+     "away": -16
     },
     "spread": {
-     "away": -18,
-     "home": 18
+     "away": -10,
+     "home": 10
     },
     "total": {
      "over": 0,
@@ -8409,7 +8358,7 @@
     "rank": null
    },
    "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "home_spread": -7.5,
     "home_spread_odds": -106.0,
     "away_spread_odds": -114.0,
@@ -8498,16 +8447,16 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 9,
-     "away": -9
+     "home": 5,
+     "away": -5
     },
     "spread": {
-     "home": 17,
-     "away": -17
+     "home": 10,
+     "away": -10
     },
     "total": {
-     "over": 25,
-     "under": -25
+     "over": 19,
+     "under": -19
     }
    },
    "passes": [],
@@ -8540,13 +8489,13 @@
     "rank": null
    },
    "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "home_spread": -7.5,
     "home_spread_odds": -106.0,
     "away_spread_odds": -114.0,
-    "total": 148.5,
-    "over_odds": -112.0,
-    "under_odds": -108.0,
+    "total": 150.5,
+    "over_odds": -113.0,
+    "under_odds": -107.0,
     "home_ml": -310.0,
     "away_ml": 249.0
    },
@@ -8591,18 +8540,18 @@
       }
      },
      "total": {
-      "edge": 1.1,
+      "edge": -0.9,
       "over": {
-       "line": 148.5,
-       "odds": -112.0,
-       "p": 0.508,
-       "ev": -0.039
+       "line": 150.5,
+       "odds": -113.0,
+       "p": 0.494,
+       "ev": -0.069
       },
       "under": {
-       "line": 148.5,
-       "odds": -108.0,
-       "p": 0.492,
-       "ev": -0.052
+       "line": 150.5,
+       "odds": -107.0,
+       "p": 0.506,
+       "ev": -0.021
       }
      },
      "moneyline": {
@@ -8621,7 +8570,7 @@
     },
     "blend": {
      "margin": 6.8,
-     "total": 148.83,
+     "total": 150.23,
      "home_spread": -7.0,
      "home_win": 0.718,
      "weight": 0.7
@@ -8629,16 +8578,16 @@
    },
    "sharp": {
     "moneyline": {
-     "home": -50,
-     "away": 50
+     "home": -9,
+     "away": 9
     },
     "spread": {
-     "home": -8,
-     "away": 8
+     "home": -6,
+     "away": 6
     },
     "total": {
-     "over": 0,
-     "under": 0
+     "over": 38,
+     "under": -38
     }
    },
    "passes": [],
@@ -8671,7 +8620,7 @@
     "rank": 24
    },
    "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "home_spread": 6.5,
     "home_spread_odds": -113.0,
     "away_spread_odds": -107.0,
@@ -8760,16 +8709,16 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 9,
-     "away": -9
+     "home": 7,
+     "away": -7
     },
     "spread": {
-     "away": -41,
-     "home": 41
+     "away": -37,
+     "home": 37
     },
     "total": {
-     "over": 29,
-     "under": -29
+     "over": 24,
+     "under": -24
     }
    },
    "passes": [],
@@ -8855,7 +8804,7 @@
     "rank": null
    },
    "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "home_spread": 7.5,
     "home_spread_odds": -104.0,
     "away_spread_odds": -117.0,
@@ -8944,12 +8893,12 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 10,
-     "away": -10
+     "home": 9,
+     "away": -9
     },
     "spread": {
-     "away": -35,
-     "home": 35
+     "away": -21,
+     "home": 21
     },
     "total": {
      "over": -33,

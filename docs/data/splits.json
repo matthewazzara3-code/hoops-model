@@ -1,193 +1,7 @@
 {
- "updated": "2026-12-19T19:45:07.763447-05:00",
+ "updated": "2026-12-19T20:22:54.680855-05:00",
  "error": null,
  "games": [
-  {
-   "event_id": "35218835",
-   "away": "Villanova",
-   "home": "Creighton",
-   "when": "Sat 12/19 \u00b7 8:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Creighton",
-      "odds": -253,
-      "handle": 70,
-      "bets": 83,
-      "model_agrees": false
-     },
-     {
-      "label": "Villanova",
-      "odds": 206,
-      "handle": 30,
-      "bets": 17,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Creighton -5.5",
-      "odds": -114,
-      "handle": 81,
-      "bets": 67,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Villanova +5.5",
-      "odds": -106,
-      "handle": 19,
-      "bets": 33,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 149.5",
-      "odds": -107,
-      "handle": 55,
-      "bets": 58,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 149.5",
-      "odds": -113,
-      "handle": 45,
-      "bets": 42,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401920572",
-   "model": {
-    "margin": 5.07,
-    "total": 145.72,
-    "home_spread": -5.0
-   }
-  },
-  {
-   "event_id": "35218836",
-   "away": "Wyoming",
-   "home": "Portland",
-   "when": "Sat 12/19 \u00b7 8:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Portland",
-      "odds": 378,
-      "handle": 2,
-      "bets": 4,
-      "model_agrees": true
-     },
-     {
-      "label": "Wyoming",
-      "odds": -487,
-      "handle": 98,
-      "bets": 96,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Wyoming -9.5",
-      "odds": -108,
-      "handle": 21,
-      "bets": 55,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Portland +9.5",
-      "odds": -112,
-      "handle": 79,
-      "bets": 45,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 149.5",
-      "odds": -113,
-      "handle": 49,
-      "bets": 50,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 149.5",
-      "odds": -107,
-      "handle": 51,
-      "bets": 50,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401917580",
-   "model": {
-    "margin": -8.48,
-    "total": 154.07,
-    "home_spread": 8.5
-   }
-  },
-  {
-   "event_id": "35218834",
-   "away": "Central Arkansas",
-   "home": "Oral Roberts",
-   "when": "Sat 12/19 \u00b7 8:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Oral Roberts",
-      "odds": 114,
-      "handle": 42,
-      "bets": 34,
-      "model_agrees": true
-     },
-     {
-      "label": "Central Arkansas",
-      "odds": -138,
-      "handle": 58,
-      "bets": 66,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Central Arkansas -2.5",
-      "odds": -102,
-      "handle": 28,
-      "bets": 36,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Oral Roberts +2.5",
-      "odds": -118,
-      "handle": 72,
-      "bets": 64,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 153.5",
-      "odds": -113,
-      "handle": 60,
-      "bets": 60,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 153.5",
-      "odds": -107,
-      "handle": 40,
-      "bets": 40,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401917945",
-   "model": {
-    "margin": 1.78,
-    "total": 148.6,
-    "home_spread": -2.0
-   }
-  },
   {
    "event_id": "35218837",
    "away": "DePaul",
@@ -199,14 +13,14 @@
       "label": "St. Johns",
       "odds": -700,
       "handle": 100,
-      "bets": 99,
+      "bets": 100,
       "model_agrees": false
      },
      {
       "label": "DePaul",
       "odds": 516,
       "handle": 0,
-      "bets": 1,
+      "bets": 0,
       "model_agrees": true
      }
     ],
@@ -214,31 +28,31 @@
      {
       "label": "St. Johns -11.5",
       "odds": -107,
-      "handle": 90,
-      "bets": 80,
+      "handle": 93,
+      "bets": 81,
       "model_agrees": "False"
      },
      {
       "label": "DePaul +11.5",
       "odds": -113,
-      "handle": 10,
-      "bets": 20,
+      "handle": 7,
+      "bets": 19,
       "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 146.5",
-      "odds": -114,
+      "label": "Over 145.5",
+      "odds": -106,
       "handle": 100,
-      "bets": 80,
+      "bets": 88,
       "model_agrees": "False"
      },
      {
-      "label": "Under 146.5",
-      "odds": -106,
+      "label": "Under 145.5",
+      "odds": -114,
       "handle": 0,
-      "bets": 20,
+      "bets": 13,
       "model_agrees": "True"
      }
     ]
@@ -254,20 +68,20 @@
    "event_id": "35218838",
    "away": "Utah State",
    "home": "Tulsa",
-   "when": "Sat 12/19 \u00b7 8:30 PM ET",
+   "when": "Sat 12/19 \u00b7 8:40 PM ET",
    "markets": {
     "moneyline": [
      {
       "label": "Tulsa",
       "odds": 562,
-      "handle": 24,
+      "handle": 18,
       "bets": 2,
       "model_agrees": true
      },
      {
       "label": "Utah State",
       "odds": -770,
-      "handle": 76,
+      "handle": 82,
       "bets": 98,
       "model_agrees": false
      }
@@ -276,15 +90,15 @@
      {
       "label": "Utah State -11.5",
       "odds": -108,
-      "handle": 44,
-      "bets": 62,
+      "handle": 54,
+      "bets": 64,
       "model_agrees": "True"
      },
      {
       "label": "Tulsa +11.5",
       "odds": -112,
-      "handle": 56,
-      "bets": 38,
+      "handle": 46,
+      "bets": 36,
       "model_agrees": "False"
      }
     ],
@@ -322,15 +136,15 @@
      {
       "label": "Cincinnati",
       "odds": -346,
-      "handle": 100,
-      "bets": 91,
+      "handle": 94,
+      "bets": 89,
       "model_agrees": false
      },
      {
       "label": "Clemson",
       "odds": 276,
-      "handle": 0,
-      "bets": 9,
+      "handle": 6,
+      "bets": 11,
       "model_agrees": true
      }
     ],
@@ -338,15 +152,15 @@
      {
       "label": "Cincinnati -7.5",
       "odds": -106,
-      "handle": 90,
-      "bets": 73,
+      "handle": 78,
+      "bets": 68,
       "model_agrees": "False"
      },
      {
       "label": "Clemson +7.5",
       "odds": -114,
-      "handle": 10,
-      "bets": 27,
+      "handle": 22,
+      "bets": 32,
       "model_agrees": "True"
      }
     ],
@@ -354,15 +168,15 @@
      {
       "label": "Over 140.5",
       "odds": -107,
-      "handle": 96,
-      "bets": 71,
+      "handle": 86,
+      "bets": 67,
       "model_agrees": "False"
      },
      {
       "label": "Under 140.5",
       "odds": -113,
-      "handle": 4,
-      "bets": 29,
+      "handle": 14,
+      "bets": 33,
       "model_agrees": "True"
      }
     ]
@@ -384,15 +198,15 @@
      {
       "label": "Loyola Marymount",
       "odds": -310,
-      "handle": 28,
-      "bets": 78,
+      "handle": 70,
+      "bets": 79,
       "model_agrees": false
      },
      {
       "label": "CSU Bakersfield",
       "odds": 249,
-      "handle": 72,
-      "bets": 22,
+      "handle": 30,
+      "bets": 21,
       "model_agrees": true
      }
     ],
@@ -400,32 +214,32 @@
      {
       "label": "Loyola Marymount -7.5",
       "odds": -106,
-      "handle": 36,
-      "bets": 44,
+      "handle": 39,
+      "bets": 45,
       "model_agrees": "False"
      },
      {
       "label": "CSU Bakersfield +7.5",
       "odds": -114,
-      "handle": 64,
-      "bets": 56,
+      "handle": 61,
+      "bets": 55,
       "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 148.5",
-      "odds": -112,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": "True"
+      "label": "Over 151.5",
+      "odds": -108,
+      "handle": 71,
+      "bets": 33,
+      "model_agrees": "False"
      },
      {
-      "label": "Under 148.5",
-      "odds": -108,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": "False"
+      "label": "Under 151.5",
+      "odds": -112,
+      "handle": 29,
+      "bets": 67,
+      "model_agrees": "True"
      }
     ]
    },
@@ -446,14 +260,14 @@
      {
       "label": "San Diego State",
       "odds": 197,
-      "handle": 17,
+      "handle": 15,
       "bets": 8,
       "model_agrees": true
      },
      {
       "label": "BYU",
       "odds": -242,
-      "handle": 83,
+      "handle": 85,
       "bets": 92,
       "model_agrees": false
      }
@@ -462,15 +276,15 @@
      {
       "label": "BYU -6.5",
       "odds": -107,
-      "handle": 15,
-      "bets": 56,
+      "handle": 18,
+      "bets": 55,
       "model_agrees": "False"
      },
      {
       "label": "San Diego State +6.5",
       "odds": -113,
-      "handle": 85,
-      "bets": 44,
+      "handle": 82,
+      "bets": 45,
       "model_agrees": "True"
      }
     ],
@@ -478,15 +292,15 @@
      {
       "label": "Over 157.5",
       "odds": -113,
-      "handle": 96,
-      "bets": 67,
+      "handle": 97,
+      "bets": 73,
       "model_agrees": "False"
      },
      {
       "label": "Under 157.5",
       "odds": -107,
-      "handle": 4,
-      "bets": 33,
+      "handle": 3,
+      "bets": 27,
       "model_agrees": "True"
      }
     ]
@@ -508,15 +322,15 @@
      {
       "label": "Washington",
       "odds": 279,
-      "handle": 21,
-      "bets": 11,
+      "handle": 19,
+      "bets": 10,
       "model_agrees": true
      },
      {
       "label": "Baylor",
       "odds": -351,
-      "handle": 79,
-      "bets": 89,
+      "handle": 81,
+      "bets": 90,
       "model_agrees": false
      }
     ],
@@ -524,15 +338,15 @@
      {
       "label": "Baylor -7.5",
       "odds": -117,
-      "handle": 13,
-      "bets": 48,
+      "handle": 29,
+      "bets": 50,
       "model_agrees": "False"
      },
      {
       "label": "Washington +7.5",
       "odds": -104,
-      "handle": 87,
-      "bets": 52,
+      "handle": 71,
+      "bets": 50,
       "model_agrees": "True"
      }
     ],

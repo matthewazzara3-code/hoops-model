@@ -54,7 +54,26 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 1540.0
+  "close_odds": 1380.0
+ },
+ {
+  "id": "401913533-total-over",
+  "game_id": "401913533",
+  "date": "2026-12-20",
+  "tip": "2026-12-21T00:30Z",
+  "matchup": "Illinois @ Missouri",
+  "market": "total",
+  "side": "over",
+  "line": 169.5,
+  "odds": -105,
+  "label": "Over 169.5",
+  "handle": 84,
+  "bets": 38,
+  "diff": 46,
+  "made_at": "2026-12-20T18:22:07.859841-05:00",
+  "model_agrees": "False",
+  "close_line": 170.5,
+  "close_odds": -109.0
  },
  {
   "id": "401929397-spread-away",
@@ -72,8 +91,46 @@
   "diff": 39,
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
-  "close_line": 10.5,
-  "close_odds": -110.0
+  "close_line": 9.5,
+  "close_odds": -105.0
+ },
+ {
+  "id": "401917582-spread-away",
+  "game_id": "401917582",
+  "date": "2026-12-20",
+  "tip": "2026-12-21T00:00Z",
+  "matchup": "San Diego @ Arizona St",
+  "market": "spread",
+  "side": "away",
+  "line": 13.5,
+  "odds": -108,
+  "label": "San Diego +13.5",
+  "handle": 88,
+  "bets": 57,
+  "diff": 31,
+  "made_at": "2026-12-20T18:22:07.859841-05:00",
+  "model_agrees": "True",
+  "close_line": 13.5,
+  "close_odds": -108.0
+ },
+ {
+  "id": "401929397-total-over",
+  "game_id": "401929397",
+  "date": "2026-12-20",
+  "tip": "2026-12-21T00:00Z",
+  "matchup": "Omaha @ Kent State",
+  "market": "total",
+  "side": "over",
+  "line": 144.5,
+  "odds": -106,
+  "label": "Over 144.5",
+  "handle": 99,
+  "bets": 50,
+  "diff": 49,
+  "made_at": "2026-12-20T18:22:07.859841-05:00",
+  "model_agrees": "False",
+  "close_line": 144.5,
+  "close_odds": -106.0
  },
  {
   "id": "401925884-total-under",
@@ -206,7 +263,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "False",
   "close_line": 142.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "W",
+  "units": 0.926,
+  "final": "BCU 66, UNT 62",
+  "clv": -0.0
  },
  {
   "id": "401920360-spread-home",
@@ -225,7 +286,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "False",
   "close_line": -7.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "NKU 66, HARV 58",
+  "clv": 0.0
  },
  {
   "id": "401920360-total-under",
@@ -244,7 +309,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
   "close_line": 140.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "W",
+  "units": 0.901,
+  "final": "NKU 66, HARV 58",
+  "clv": -0.0
  },
  {
   "id": "401906858-total-under",
@@ -263,7 +332,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "False",
   "close_line": 131.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "W",
+  "units": 0.901,
+  "final": "MRST 33, TENN 62",
+  "clv": -0.0
  },
  {
   "id": "401911259-spread-away",
@@ -282,7 +355,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
   "close_line": 29.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "W",
+  "units": 0.917,
+  "final": "JKST 63, SLU 79",
+  "clv": 0.0
  },
  {
   "id": "401911259-total-over",
@@ -301,7 +378,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
   "close_line": 156.5,
-  "close_odds": -107.0
+  "close_odds": -107.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "JKST 63, SLU 79",
+  "clv": 0.0
  },
  {
   "id": "401921677-spread-home",

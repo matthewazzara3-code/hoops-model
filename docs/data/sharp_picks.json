@@ -1,5 +1,24 @@
 [
  {
+  "id": "401930158-moneyline-away",
+  "game_id": "401930158",
+  "date": "2026-12-20",
+  "tip": "2026-12-21T02:00Z",
+  "matchup": "Howard @ UTEP",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 238,
+  "label": "Howard",
+  "handle": 63,
+  "bets": 21,
+  "diff": 42,
+  "made_at": "2026-12-20T20:31:24.605974-05:00",
+  "model_agrees": false,
+  "close_line": null,
+  "close_odds": 238.0
+ },
+ {
   "id": "401911236-spread-away",
   "game_id": "401911236",
   "date": "2026-12-20",
@@ -16,7 +35,7 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "False",
   "close_line": -6.5,
-  "close_odds": -112.0
+  "close_odds": -110.0
  },
  {
   "id": "401911236-total-under",
@@ -35,7 +54,7 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
   "close_line": 141.5,
-  "close_odds": -109.0
+  "close_odds": -110.0
  },
  {
   "id": "401913533-moneyline-home",
@@ -149,7 +168,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "False",
   "close_line": 150.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "W",
+  "units": 0.885,
+  "final": "UND 55, MTST 82",
+  "clv": -0.0
  },
  {
   "id": "401923266-spread-away",
@@ -168,7 +191,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "False",
   "close_line": -4.5,
-  "close_odds": -117.0
+  "close_odds": -117.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "FAU 74, CSU 96",
+  "clv": 0.0
  },
  {
   "id": "401920163-spread-home",
@@ -187,7 +214,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
   "close_line": -9.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "UTU 74, CSUF 96",
+  "clv": 0.0
  },
  {
   "id": "401920163-total-over",
@@ -206,7 +237,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "False",
   "close_line": 168.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "W",
+  "units": 0.885,
+  "final": "UTU 74, CSUF 96",
+  "clv": 0.0
  },
  {
   "id": "401925920-spread-away",
@@ -225,7 +260,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
   "close_line": 13.5,
-  "close_odds": -105.0
+  "close_odds": -105.0,
+  "result": "W",
+  "units": 0.952,
+  "final": "PRST 76, ORE 86",
+  "clv": 0.0
  },
  {
   "id": "401925920-total-over",
@@ -244,7 +283,11 @@
   "made_at": "2026-12-20T14:14:51.492774-05:00",
   "model_agrees": "True",
   "close_line": 155.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "W",
+  "units": 0.909,
+  "final": "PRST 76, ORE 86",
+  "clv": 0.0
  },
  {
   "id": "401925835-total-under",

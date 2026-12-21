@@ -1,255 +1,7 @@
 {
- "updated": "2026-12-20T18:22:07.859841-05:00",
+ "updated": "2026-12-20T20:31:24.605974-05:00",
  "error": null,
  "games": [
-  {
-   "event_id": "35226762",
-   "away": "San Diego",
-   "home": "Arizona State",
-   "when": "Sun 12/20 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Arizona State",
-      "odds": -980,
-      "handle": 83,
-      "bets": 95,
-      "model_agrees": false
-     },
-     {
-      "label": "San Diego",
-      "odds": 690,
-      "handle": 17,
-      "bets": 5,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Arizona State -13.5",
-      "odds": -112,
-      "handle": 12,
-      "bets": 43,
-      "model_agrees": "False"
-     },
-     {
-      "label": "San Diego +13.5",
-      "odds": -108,
-      "handle": 88,
-      "bets": 57,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 140.5",
-      "odds": -111,
-      "handle": 100,
-      "bets": 94,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 140.5",
-      "odds": -109,
-      "handle": 0,
-      "bets": 6,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401917582",
-   "model": {
-    "margin": 9.5,
-    "total": 148.33,
-    "home_spread": -9.5
-   }
-  },
-  {
-   "event_id": "35226761",
-   "away": "Omaha",
-   "home": "Kent State",
-   "when": "Sun 12/20 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Kent State",
-      "odds": -536,
-      "handle": 98,
-      "bets": 97,
-      "model_agrees": false
-     },
-     {
-      "label": "Omaha",
-      "odds": 412,
-      "handle": 2,
-      "bets": 3,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Kent State -9.5",
-      "odds": -115,
-      "handle": 4,
-      "bets": 55,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Omaha +9.5",
-      "odds": -105,
-      "handle": 96,
-      "bets": 45,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 144.5",
-      "odds": -106,
-      "handle": 99,
-      "bets": 50,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 144.5",
-      "odds": -115,
-      "handle": 1,
-      "bets": 50,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401929397",
-   "model": {
-    "margin": 8.74,
-    "total": 143.79,
-    "home_spread": -8.5
-   }
-  },
-  {
-   "event_id": "35226763",
-   "away": "Illinois",
-   "home": "Missouri",
-   "when": "Sun 12/20 \u00b7 7:35 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Missouri",
-      "odds": 1380,
-      "handle": 66,
-      "bets": 9,
-      "model_agrees": false
-     },
-     {
-      "label": "Illinois",
-      "odds": -2500,
-      "handle": 34,
-      "bets": 91,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Illinois -18.5",
-      "odds": -115,
-      "handle": 86,
-      "bets": 78,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Missouri +18.5",
-      "odds": -105,
-      "handle": 14,
-      "bets": 22,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 169.5",
-      "odds": -105,
-      "handle": 84,
-      "bets": 38,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 169.5",
-      "odds": -115,
-      "handle": 16,
-      "bets": 62,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401913533",
-   "model": {
-    "margin": -21.72,
-    "total": 162.85,
-    "home_spread": 21.5
-   }
-  },
-  {
-   "event_id": "35226764",
-   "away": "Nevada",
-   "home": "Loyola Chicago",
-   "when": "Sun 12/20 \u00b7 8:30 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Loyola Chicago",
-      "odds": 248,
-      "handle": 11,
-      "bets": 15,
-      "model_agrees": true
-     },
-     {
-      "label": "Nevada",
-      "odds": -309,
-      "handle": 89,
-      "bets": 85,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Nevada -6.5",
-      "odds": -112,
-      "handle": 87,
-      "bets": 74,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Loyola Chicago +6.5",
-      "odds": -108,
-      "handle": 13,
-      "bets": 26,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 141.5",
-      "odds": -111,
-      "handle": 43,
-      "bets": 85,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 141.5",
-      "odds": -109,
-      "handle": 57,
-      "bets": 15,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401911236",
-   "model": {
-    "margin": -3.39,
-    "total": 137.97,
-    "home_spread": 3.5
-   }
-  },
   {
    "event_id": "35226765",
    "away": "Howard",
@@ -260,15 +12,15 @@
      {
       "label": "UTEP",
       "odds": -295,
-      "handle": 58,
-      "bets": 83,
+      "handle": 37,
+      "bets": 79,
       "model_agrees": true
      },
      {
       "label": "Howard",
       "odds": 238,
-      "handle": 42,
-      "bets": 17,
+      "handle": 63,
+      "bets": 21,
       "model_agrees": false
      }
     ],
@@ -276,31 +28,31 @@
      {
       "label": "UTEP -6.5",
       "odds": -111,
-      "handle": 84,
-      "bets": 69,
+      "handle": 94,
+      "bets": 79,
       "model_agrees": "True"
      },
      {
       "label": "Howard +6.5",
       "odds": -108,
-      "handle": 16,
-      "bets": 31,
+      "handle": 6,
+      "bets": 21,
       "model_agrees": "False"
      }
     ],
     "total": [
      {
-      "label": "Over 140.5",
-      "odds": -114,
-      "handle": 91,
-      "bets": 73,
+      "label": "Over 141.5",
+      "odds": -106,
+      "handle": 94,
+      "bets": 82,
       "model_agrees": "True"
      },
      {
-      "label": "Under 140.5",
-      "odds": -106,
-      "handle": 9,
-      "bets": 27,
+      "label": "Under 141.5",
+      "odds": -114,
+      "handle": 6,
+      "bets": 18,
       "model_agrees": "False"
      }
     ]
@@ -321,16 +73,16 @@
     "moneyline": [
      {
       "label": "Hawaii",
-      "odds": -126,
-      "handle": 37,
-      "bets": 43,
+      "odds": -130,
+      "handle": 58,
+      "bets": 48,
       "model_agrees": false
      },
      {
       "label": "UC Irvine",
-      "odds": 104,
-      "handle": 63,
-      "bets": 57,
+      "odds": 108,
+      "handle": 42,
+      "bets": 52,
       "model_agrees": true
      }
     ],
@@ -338,15 +90,15 @@
      {
       "label": "Hawaii -1.5",
       "odds": -116,
-      "handle": 8,
-      "bets": 27,
+      "handle": 22,
+      "bets": 37,
       "model_agrees": "False"
      },
      {
       "label": "UC Irvine +1.5",
       "odds": -105,
-      "handle": 92,
-      "bets": 73,
+      "handle": 78,
+      "bets": 63,
       "model_agrees": "True"
      }
     ],
@@ -354,15 +106,15 @@
      {
       "label": "Over 140.5",
       "odds": -112,
-      "handle": 61,
-      "bets": 73,
+      "handle": 73,
+      "bets": 79,
       "model_agrees": "True"
      },
      {
       "label": "Under 140.5",
       "odds": -108,
-      "handle": 39,
-      "bets": 27,
+      "handle": 27,
+      "bets": 21,
       "model_agrees": "False"
      }
     ]

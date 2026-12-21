@@ -19,8 +19,8 @@
   "matchup": "N Illinois @ Arizona",
   "model_version": "1.2",
   "model_line": -20.5,
-  "close_line": 26.5,
-  "close_odds": -109.0
+  "close_line": 25.5,
+  "close_odds": -111.0
  },
  {
   "market": "total",
@@ -43,7 +43,7 @@
   "model_version": "1.2",
   "model_line": 158.48,
   "close_line": 152.5,
-  "close_odds": -106.0
+  "close_odds": -110.0
  },
  {
   "market": "spread",
@@ -66,7 +66,7 @@
   "model_version": "1.2",
   "model_line": -26.0,
   "close_line": 38.5,
-  "close_odds": -107.0
+  "close_odds": -113.0
  },
  {
   "market": "total",
@@ -157,8 +157,8 @@
   "matchup": "McNeese @ East Texas A&M",
   "model_version": "1.2",
   "model_line": 6.0,
-  "close_line": 10.5,
-  "close_odds": -107.0
+  "close_line": 11.5,
+  "close_odds": -113.0
  },
  {
   "market": "total",
@@ -180,8 +180,8 @@
   "matchup": "McNeese @ East Texas A&M",
   "model_version": "1.2",
   "model_line": 154.36,
-  "close_line": 148.5,
-  "close_odds": -112.0
+  "close_line": 149.5,
+  "close_odds": -109.0
  },
  {
   "market": "spread",
@@ -203,8 +203,8 @@
   "matchup": "SE Louisiana @ N'Western St",
   "model_version": "1.2",
   "model_line": -5.5,
-  "close_line": -2.5,
-  "close_odds": -104.0
+  "close_line": -3.5,
+  "close_odds": -103.0
  },
  {
   "market": "moneyline",
@@ -227,7 +227,7 @@
   "model_version": "1.2",
   "model_line": 0.69,
   "close_line": null,
-  "close_odds": -138.0
+  "close_odds": -158.0
  },
  {
   "market": "total",
@@ -273,7 +273,7 @@
   "model_version": "1.2",
   "model_line": -41.5,
   "close_line": 48.5,
-  "close_odds": -108.0
+  "close_odds": -112.0
  },
  {
   "market": "total",
@@ -318,8 +318,8 @@
   "matchup": "SC State @ West Virginia",
   "model_version": "1.2",
   "model_line": -29.0,
-  "close_line": 36.5,
-  "close_odds": -109.0
+  "close_line": 34.5,
+  "close_odds": -114.0
  },
  {
   "market": "total",
@@ -341,8 +341,8 @@
   "matchup": "Quinnipiac @ Pepperdine",
   "model_version": "1.2",
   "model_line": 152.48,
-  "close_line": 145.5,
-  "close_odds": -114.0
+  "close_line": 147.5,
+  "close_odds": -105.0
  },
  {
   "market": "total",
@@ -365,7 +365,7 @@
   "model_version": "1.2",
   "model_line": 151.72,
   "close_line": 156.5,
-  "close_odds": -109.0
+  "close_odds": -113.0
  },
  {
   "market": "total",
@@ -411,7 +411,7 @@
   "model_version": "1.2",
   "model_line": -8.5,
   "close_line": -4.5,
-  "close_odds": -112.0
+  "close_odds": -108.0
  },
  {
   "market": "total",
@@ -434,7 +434,7 @@
   "model_version": "1.2",
   "model_line": 157.24,
   "close_line": 149.5,
-  "close_odds": -107.0
+  "close_odds": -111.0
  },
  {
   "market": "moneyline",
@@ -460,6 +460,98 @@
   "close_odds": 217.0
  },
  {
+  "market": "total",
+  "side": "over",
+  "line": 130.5,
+  "odds": -108.0,
+  "p": 0.534,
+  "ev": 0.028,
+  "edge": 4.82,
+  "label": "Over 130.5",
+  "blend_line": 132.0,
+  "sharp": "agrees",
+  "moved": 2.0,
+  "id": "401924943-total",
+  "game_id": "401924943",
+  "date": "2026-12-21",
+  "made_at": "2026-12-21T17:29:48.921023-05:00",
+  "tip": "2026-12-22T00:00Z",
+  "matchup": "Bucknell @ Hofstra",
+  "model_version": "1.2",
+  "model_line": 135.32,
+  "close_line": 130.5,
+  "close_odds": -108.0
+ },
+ {
+  "market": "total",
+  "side": "over",
+  "line": 144.5,
+  "odds": -113.0,
+  "p": 0.543,
+  "ev": 0.023,
+  "edge": 6.09,
+  "label": "Over 144.5",
+  "blend_line": 146.3,
+  "sharp": null,
+  "moved": 2.0,
+  "id": "401922257-total",
+  "game_id": "401922257",
+  "date": "2026-12-21",
+  "made_at": "2026-12-21T17:29:48.921023-05:00",
+  "tip": "2026-12-22T00:00Z",
+  "matchup": "West Florida @ North Alabama",
+  "model_version": "1.2",
+  "model_line": 150.59,
+  "close_line": 144.5,
+  "close_odds": -113.0
+ },
+ {
+  "market": "spread",
+  "side": "home",
+  "line": -1.5,
+  "odds": -102.0,
+  "p": 0.541,
+  "ev": 0.071,
+  "edge": 3.9,
+  "label": "Stetson -1.5",
+  "blend_line": -2.7,
+  "sharp": null,
+  "moved": -3.0,
+  "id": "401922244-spread",
+  "game_id": "401922244",
+  "date": "2026-12-21",
+  "made_at": "2026-12-21T17:29:48.921023-05:00",
+  "tip": "2026-12-22T00:00Z",
+  "matchup": "Tarleton St @ Stetson",
+  "model_version": "1.2",
+  "model_line": -5.5,
+  "close_line": -1.5,
+  "close_odds": -102.0
+ },
+ {
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "odds": -120.0,
+  "p": 0.592,
+  "ev": 0.086,
+  "edge": 0.161,
+  "label": "Stetson ML",
+  "blend_line": 0.592,
+  "sharp": null,
+  "moved": -0.04,
+  "id": "401922244-moneyline",
+  "game_id": "401922244",
+  "date": "2026-12-21",
+  "made_at": "2026-12-21T17:29:48.921023-05:00",
+  "tip": "2026-12-22T00:00Z",
+  "matchup": "Tarleton St @ Stetson",
+  "model_version": "1.2",
+  "model_line": 0.681,
+  "close_line": null,
+  "close_odds": -120.0
+ },
+ {
   "market": "spread",
   "side": "away",
   "line": 27.5,
@@ -480,7 +572,7 @@
   "model_version": "1.2",
   "model_line": -21.0,
   "close_line": 27.5,
-  "close_odds": -104.0
+  "close_odds": -114.0
  },
  {
   "market": "spread",
@@ -502,8 +594,8 @@
   "matchup": "N Arizona @ Iowa State",
   "model_version": "1.2",
   "model_line": -23.5,
-  "close_line": 28.5,
-  "close_odds": -113.0
+  "close_line": 27.5,
+  "close_odds": -107.0
  },
  {
   "market": "total",
@@ -526,7 +618,30 @@
   "model_version": "1.2",
   "model_line": 142.17,
   "close_line": 137.5,
-  "close_odds": -107.0
+  "close_odds": -108.0
+ },
+ {
+  "market": "total",
+  "side": "over",
+  "line": 137.5,
+  "odds": -108.0,
+  "p": 0.546,
+  "ev": 0.052,
+  "edge": 6.6,
+  "label": "Over 137.5",
+  "blend_line": 139.5,
+  "sharp": null,
+  "moved": -2.0,
+  "id": "401920347-total",
+  "game_id": "401920347",
+  "date": "2026-12-21",
+  "made_at": "2026-12-21T17:29:48.921023-05:00",
+  "tip": "2026-12-21T23:00Z",
+  "matchup": "CA Baptist @ Purdue",
+  "model_version": "1.2",
+  "model_line": 144.1,
+  "close_line": 137.5,
+  "close_odds": -108.0
  },
  {
   "market": "total",
@@ -548,8 +663,8 @@
   "matchup": "Santa Clara @ Boise St",
   "model_version": "1.2",
   "model_line": 161.31,
-  "close_line": 167.5,
-  "close_odds": -106.0
+  "close_line": 168.5,
+  "close_odds": -110.0
  },
  {
   "market": "spread",
@@ -572,7 +687,11 @@
   "model_version": "1.2",
   "model_line": 2.5,
   "close_line": 8.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UIC 71, MOST 49",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -595,7 +714,11 @@
   "model_version": "1.2",
   "model_line": -7.5,
   "close_line": 12.5,
-  "close_odds": -116.0
+  "close_odds": -116.0,
+  "result": "W",
+  "units": 0.862,
+  "final": "UNCA 55, UAB 65",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -618,7 +741,11 @@
   "model_version": "1.2",
   "model_line": -1.5,
   "close_line": 6.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "EKU 95, AF 111",
+  "clv": 0.0
  },
  {
   "market": "moneyline",
@@ -641,7 +768,11 @@
   "model_version": "1.2",
   "model_line": 0.446,
   "close_line": null,
-  "close_odds": 216.0
+  "close_odds": 216.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "EKU 95, AF 111",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -664,7 +795,11 @@
   "model_version": "1.2",
   "model_line": -26.0,
   "close_line": 32.5,
-  "close_odds": -114.0
+  "close_odds": -114.0,
+  "result": "W",
+  "units": 0.877,
+  "final": "UNF 73, TA&M 95",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -687,7 +822,11 @@
   "model_version": "1.2",
   "model_line": 171.58,
   "close_line": 180.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "W",
+  "units": 0.926,
+  "final": "UNF 73, TA&M 95",
+  "clv": -0.0
  },
  {
   "market": "spread",
@@ -710,7 +849,11 @@
   "model_version": "1.2",
   "model_line": 3.0,
   "close_line": 6.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "MRMK 72, ME 56",
+  "clv": 0.0
  },
  {
   "market": "moneyline",
@@ -733,7 +876,11 @@
   "model_version": "1.2",
   "model_line": 0.399,
   "close_line": null,
-  "close_odds": 232.0
+  "close_odds": 232.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "MRMK 72, ME 56",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -756,7 +903,11 @@
   "model_version": "1.2",
   "model_line": -22.0,
   "close_line": 27.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "W",
+  "units": 0.893,
+  "final": "LEM 66, ND 81",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -779,7 +930,11 @@
   "model_version": "1.2",
   "model_line": -33.0,
   "close_line": 40.5,
-  "close_odds": -106.0
+  "close_odds": -106.0,
+  "result": "W",
+  "units": 0.943,
+  "final": "UPST 69, MIA 97",
+  "clv": 0.0
  },
  {
   "market": "total",

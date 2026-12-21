@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:16:03.379080-05:00",
+ "updated": "2026-12-21T01:11:51.445770-05:00",
  "error": null,
  "games": [
   {
@@ -88,14 +88,14 @@
      {
       "label": "Grambling",
       "odds": 151,
-      "handle": 85,
-      "bets": 50
+      "handle": 49,
+      "bets": 33
      },
      {
       "label": "Appalachian State",
       "odds": -183,
-      "handle": 15,
-      "bets": 50
+      "handle": 51,
+      "bets": 67
      }
     ],
     "total": [
@@ -124,28 +124,28 @@
    "markets": {
     "spread": [
      {
-      "label": "Texas A&M -31.5",
-      "odds": -115,
+      "label": "Texas A&M -32.5",
+      "odds": -104,
       "handle": 100,
       "bets": 100
      },
      {
-      "label": "North Florida +31.5",
-      "odds": -105,
+      "label": "North Florida +32.5",
+      "odds": -116,
       "handle": 0,
       "bets": 0
      }
     ],
     "total": [
      {
-      "label": "Over 179.5",
-      "odds": -113,
+      "label": "Over 180.5",
+      "odds": -107,
       "handle": 100,
       "bets": 100
      },
      {
-      "label": "Under 179.5",
-      "odds": -107,
+      "label": "Under 180.5",
+      "odds": -113,
       "handle": 0,
       "bets": 0
      }
@@ -217,44 +217,6 @@
    "model": null
   },
   {
-   "event_id": "35231388",
-   "away": "UNC Asheville",
-   "home": "UAB",
-   "when": "Mon 12/21 \u00b7 3:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "UAB",
-      "odds": -1020,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "UNC Asheville",
-      "odds": 720,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 150.5",
-      "odds": -116,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 150.5",
-      "odds": -104,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
    "event_id": "35231385",
    "away": "Eastern Kentucky",
    "home": "Air Force",
@@ -298,6 +260,44 @@
      {
       "label": "Under 167.5",
       "odds": -108,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35231388",
+   "away": "UNC Asheville",
+   "home": "UAB",
+   "when": "Mon 12/21 \u00b7 3:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "UAB",
+      "odds": -910,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "UNC Asheville",
+      "odds": 650,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 151.5",
+      "odds": -105,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 151.5",
+      "odds": -116,
       "handle": 0,
       "bets": 0
      }
@@ -761,13 +761,13 @@
       "label": "Duke",
       "odds": -177,
       "handle": 96,
-      "bets": 80
+      "bets": 82
      },
      {
       "label": "Texas Tech",
       "odds": 146,
       "handle": 4,
-      "bets": 20
+      "bets": 18
      }
     ],
     "spread": [
@@ -821,6 +821,58 @@
       "handle": 0,
       "bets": 0
      }
+    ],
+    "total": [
+     {
+      "label": "Over 155.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 155.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35231399",
+   "away": "Bradley",
+   "home": "Northern Iowa",
+   "when": "Mon 12/21 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Northern Iowa",
+      "odds": -213,
+      "handle": 26,
+      "bets": 67
+     },
+     {
+      "label": "Bradley",
+      "odds": 174,
+      "handle": 74,
+      "bets": 33
+     }
+    ],
+    "spread": [
+     {
+      "label": "Northern Iowa -4.5",
+      "odds": -114,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Bradley +4.5",
+      "odds": -106,
+      "handle": 0,
+      "bets": 0
+     }
     ]
    },
    "espn_id": null,
@@ -842,44 +894,6 @@
      {
       "label": "Lafayette",
       "odds": 670,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35231399",
-   "away": "Bradley",
-   "home": "Northern Iowa",
-   "when": "Mon 12/21 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Northern Iowa",
-      "odds": -213,
-      "handle": 94,
-      "bets": 80
-     },
-     {
-      "label": "Bradley",
-      "odds": 174,
-      "handle": 6,
-      "bets": 20
-     }
-    ],
-    "spread": [
-     {
-      "label": "Northern Iowa -4.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Bradley +4.5",
-      "odds": -106,
       "handle": 0,
       "bets": 0
      }
@@ -1055,13 +1069,13 @@
     "total": [
      {
       "label": "Over 149.5",
-      "odds": -113,
+      "odds": -107,
       "handle": 100,
       "bets": 100
      },
      {
       "label": "Under 149.5",
-      "odds": -107,
+      "odds": -113,
       "handle": 0,
       "bets": 0
      }
@@ -1238,14 +1252,14 @@
      {
       "label": "South Dakota State",
       "odds": -244,
-      "handle": 66,
-      "bets": 50
+      "handle": 90,
+      "bets": 67
      },
      {
       "label": "Green Bay",
       "odds": 198,
-      "handle": 34,
-      "bets": 50
+      "handle": 10,
+      "bets": 33
      }
     ],
     "spread": [

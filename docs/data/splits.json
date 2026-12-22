@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:32:07.792055-05:00",
+ "updated": "2026-12-22T01:59:18.120042-05:00",
  "error": null,
  "games": [
   {
@@ -116,14 +116,14 @@
      {
       "label": "IU Indianapolis",
       "odds": -176,
-      "handle": 98,
-      "bets": 83
+      "handle": 82,
+      "bets": 63
      },
      {
       "label": "Charleston Southern",
       "odds": 145,
-      "handle": 2,
-      "bets": 17
+      "handle": 18,
+      "bets": 38
      }
     ],
     "spread": [
@@ -498,14 +498,14 @@
      {
       "label": "Colorado",
       "odds": -3100,
-      "handle": 49,
-      "bets": 90
+      "handle": 54,
+      "bets": 91
      },
      {
       "label": "North Dakota",
       "odds": 1640,
-      "handle": 51,
-      "bets": 10
+      "handle": 46,
+      "bets": 9
      }
     ],
     "spread": [
@@ -1013,6 +1013,30 @@
    "model": null
   },
   {
+   "event_id": "35236911",
+   "away": "Bethune-Cookman",
+   "home": "Florida State",
+   "when": "Tue 12/22 \u00b7 6:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Florida State",
+      "odds": -4600,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Bethune-Cookman",
+      "odds": 2100,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
    "event_id": "35236914",
    "away": "LIU",
    "home": "San Diego State",
@@ -1183,58 +1207,6 @@
    }
   },
   {
-   "event_id": "35236934",
-   "away": "Southern Illinois",
-   "home": "Drake",
-   "when": "Tue 12/22 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Drake",
-      "odds": -171,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Southern Illinois",
-      "odds": 141,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Drake -3.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Southern Illinois +3.5",
-      "odds": -106,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 146.5",
-      "odds": -107,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 146.5",
-      "odds": -113,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
    "event_id": "35236923",
    "away": "Bryant",
    "home": "George Mason",
@@ -1281,13 +1253,13 @@
     "moneyline": [
      {
       "label": "Georgia Tech",
-      "odds": -450,
+      "odds": -428,
       "handle": 100,
       "bets": 100
      },
      {
       "label": "Longwood",
-      "odds": 352,
+      "odds": 336,
       "handle": 0,
       "bets": 0
      }
@@ -1302,6 +1274,58 @@
      {
       "label": "Under 166.5",
       "odds": -112,
+      "handle": 0,
+      "bets": 0
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35236934",
+   "away": "Southern Illinois",
+   "home": "Drake",
+   "when": "Tue 12/22 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Drake",
+      "odds": -171,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Southern Illinois",
+      "odds": 141,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Drake -3.5",
+      "odds": -114,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Southern Illinois +3.5",
+      "odds": -106,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 146.5",
+      "odds": -107,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Under 146.5",
+      "odds": -113,
       "handle": 0,
       "bets": 0
      }
@@ -1387,44 +1411,6 @@
    "model": null
   },
   {
-   "event_id": "35236932",
-   "away": "Samford",
-   "home": "Chattanooga",
-   "when": "Tue 12/22 \u00b7 7:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Chattanooga",
-      "odds": -169,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Samford",
-      "odds": 139,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Chattanooga -3.5",
-      "odds": -113,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Samford +3.5",
-      "odds": -107,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
    "event_id": "35236935",
    "away": "Stonehill",
    "home": "Boston College",
@@ -1456,6 +1442,44 @@
       "odds": -114,
       "handle": 100,
       "bets": 100
+     }
+    ]
+   },
+   "espn_id": null,
+   "model": null
+  },
+  {
+   "event_id": "35236932",
+   "away": "Samford",
+   "home": "Chattanooga",
+   "when": "Tue 12/22 \u00b7 7:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Chattanooga",
+      "odds": -169,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Samford",
+      "odds": 139,
+      "handle": 0,
+      "bets": 0
+     }
+    ],
+    "spread": [
+     {
+      "label": "Chattanooga -3.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 100
+     },
+     {
+      "label": "Samford +3.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 0
      }
     ]
    },
@@ -1672,28 +1696,28 @@
      {
       "label": "Xavier",
       "odds": -182,
-      "handle": 1,
-      "bets": 20
+      "handle": 76,
+      "bets": 33
      },
      {
       "label": "Creighton",
       "odds": 150,
-      "handle": 99,
-      "bets": 80
+      "handle": 24,
+      "bets": 67
      }
     ],
     "spread": [
      {
       "label": "Xavier -3.5",
       "odds": -117,
-      "handle": 81,
-      "bets": 82
+      "handle": 96,
+      "bets": 85
      },
      {
       "label": "Creighton +3.5",
       "odds": -103,
-      "handle": 19,
-      "bets": 18
+      "handle": 4,
+      "bets": 15
      }
     ],
     "total": [
@@ -1724,14 +1748,14 @@
      {
       "label": "SMU",
       "odds": -156,
-      "handle": 31,
-      "bets": 50
+      "handle": 97,
+      "bets": 60
      },
      {
       "label": "Oklahoma",
       "odds": 129,
-      "handle": 69,
-      "bets": 50
+      "handle": 3,
+      "bets": 40
      }
     ],
     "spread": [
@@ -1936,44 +1960,6 @@
      {
       "label": "Western Michigan",
       "odds": 2100,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35236961",
-   "away": "Alabama State",
-   "home": "Hawaii",
-   "when": "Tue 12/22 \u00b7 11:59 PM ET",
-   "markets": {
-    "spread": [
-     {
-      "label": "Hawaii -22.5",
-      "odds": -115,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Alabama State +22.5",
-      "odds": -105,
-      "handle": 100,
-      "bets": 100
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 135.5",
-      "odds": -111,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 135.5",
-      "odds": -109,
       "handle": 0,
       "bets": 0
      }

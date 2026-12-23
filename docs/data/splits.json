@@ -1,468 +1,227 @@
 {
- "updated": "2026-12-22T20:14:19.129112-05:00",
+ "updated": "2026-12-22T21:51:24.948374-05:00",
  "error": null,
  "games": [
   {
-   "event_id": "35236948",
-   "away": "Creighton",
-   "home": "Xavier",
-   "when": "Tue 12/22 \u00b7 8:30 PM ET",
+   "event_id": "35236959",
+   "away": "Washington State",
+   "home": "Eastern Washington",
+   "when": "Tue 12/22 \u00b7 10:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Xavier",
-      "odds": -192,
-      "handle": 85,
-      "bets": 65,
+      "label": "Eastern Washington",
+      "odds": 175,
+      "handle": 35,
+      "bets": 19,
       "model_agrees": false
      },
      {
-      "label": "Creighton",
-      "odds": 158,
-      "handle": 15,
-      "bets": 35,
+      "label": "Washington State",
+      "odds": -213,
+      "handle": 65,
+      "bets": 81,
       "model_agrees": true
      }
     ],
     "spread": [
      {
-      "label": "Xavier -4.5",
-      "odds": -106,
-      "handle": 41,
+      "label": "Washington State -4.5",
+      "odds": -117,
+      "handle": 52,
       "bets": 38,
-      "model_agrees": "False"
+      "model_agrees": "True"
      },
      {
-      "label": "Creighton +4.5",
-      "odds": -114,
-      "handle": 59,
+      "label": "Eastern Washington +4.5",
+      "odds": -104,
+      "handle": 48,
       "bets": 63,
-      "model_agrees": "True"
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
-      "label": "Over 158.5",
-      "odds": -106,
-      "handle": 99,
-      "bets": 47,
-      "model_agrees": "False"
+      "label": "Over 149.5",
+      "odds": -109,
+      "handle": 65,
+      "bets": 56,
+      "model_agrees": "True"
      },
      {
-      "label": "Under 158.5",
-      "odds": -114,
-      "handle": 1,
-      "bets": 53,
-      "model_agrees": "True"
+      "label": "Under 149.5",
+      "odds": -111,
+      "handle": 35,
+      "bets": 44,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": "401920574",
+   "espn_id": "401920725",
    "model": {
-    "margin": 2.53,
-    "total": 156.17,
-    "home_spread": -2.5
+    "margin": -4.51,
+    "total": 150.09,
+    "home_spread": 4.5
    }
   },
   {
-   "event_id": "35236950",
-   "away": "Oklahoma",
-   "home": "SMU",
-   "when": "Tue 12/22 \u00b7 8:30 PM ET",
+   "event_id": "35236957",
+   "away": "Pacific",
+   "home": "Sacramento State",
+   "when": "Tue 12/22 \u00b7 10:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "SMU",
-      "odds": -167,
-      "handle": 83,
-      "bets": 79,
-      "model_agrees": true
+      "label": "Sacramento State",
+      "odds": -101,
+      "handle": 28,
+      "bets": 38,
+      "model_agrees": false
      },
      {
-      "label": "Oklahoma",
-      "odds": 138,
-      "handle": 17,
-      "bets": 21,
-      "model_agrees": false
+      "label": "Pacific",
+      "odds": -119,
+      "handle": 72,
+      "bets": 62,
+      "model_agrees": true
      }
     ],
     "spread": [
      {
-      "label": "SMU -3.5",
-      "odds": -106,
-      "handle": 75,
-      "bets": 73,
+      "label": "Pacific -1.5",
+      "odds": -108,
+      "handle": 84,
+      "bets": 42,
       "model_agrees": "True"
      },
      {
-      "label": "Oklahoma +3.5",
-      "odds": -114,
-      "handle": 25,
-      "bets": 27,
+      "label": "Sacramento State +1.5",
+      "odds": -112,
+      "handle": 16,
+      "bets": 58,
       "model_agrees": "False"
      }
     ],
     "total": [
      {
       "label": "Over 146.5",
-      "odds": -114,
-      "handle": 40,
-      "bets": 58,
-      "model_agrees": "True"
+      "odds": -109,
+      "handle": 90,
+      "bets": 50,
+      "model_agrees": "False"
      },
      {
       "label": "Under 146.5",
-      "odds": -106,
-      "handle": 60,
-      "bets": 42,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401906813",
-   "model": {
-    "margin": 8.05,
-    "total": 150.66,
-    "home_spread": -8.0
-   }
-  },
-  {
-   "event_id": "35236949",
-   "away": "Lehigh",
-   "home": "Auburn",
-   "when": "Tue 12/22 \u00b7 8:30 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Lehigh",
-      "odds": 6200,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": null
-     }
-    ],
-    "spread": [
-     {
-      "label": "Auburn -29.5",
-      "odds": -114,
-      "handle": 31,
-      "bets": 41,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Lehigh +29.5",
-      "odds": -106,
-      "handle": 69,
-      "bets": 59,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 148.5",
-      "odds": -109,
-      "handle": 88,
-      "bets": 71,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 148.5",
-      "odds": -111,
-      "handle": 12,
-      "bets": 29,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401920804",
-   "model": {
-    "margin": 22.75,
-    "total": 149.19,
-    "home_spread": -23.0
-   }
-  },
-  {
-   "event_id": "35236951",
-   "away": "Evansville",
-   "home": "Valparaiso",
-   "when": "Tue 12/22 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Valparaiso",
-      "odds": -537,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": true
-     },
-     {
-      "label": "Evansville",
-      "odds": 412,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Valparaiso -10.5",
-      "odds": -109,
-      "handle": 15,
-      "bets": 50,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Evansville +10.5",
-      "odds": -111,
-      "handle": 85,
-      "bets": 50,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 148.5",
-      "odds": -111,
-      "handle": 1,
-      "bets": 40,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 148.5",
-      "odds": -109,
-      "handle": 99,
-      "bets": 60,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401922520",
-   "model": {
-    "margin": 10.46,
-    "total": 151.86,
-    "home_spread": -10.5
-   }
-  },
-  {
-   "event_id": "35236954",
-   "away": "Southern Utah",
-   "home": "Utah",
-   "when": "Tue 12/22 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Utah",
-      "odds": -1560,
-      "handle": 75,
-      "bets": 96,
-      "model_agrees": false
-     },
-     {
-      "label": "Southern Utah",
-      "odds": 1000,
-      "handle": 25,
-      "bets": 4,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Utah -15.5",
-      "odds": -102,
-      "handle": 20,
-      "bets": 61,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Southern Utah +15.5",
-      "odds": -118,
-      "handle": 80,
-      "bets": 39,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 147.5",
       "odds": -110,
-      "handle": 20,
-      "bets": 40,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 147.5",
-      "odds": -109,
-      "handle": 80,
-      "bets": 60,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401921762",
-   "model": {
-    "margin": 6.68,
-    "total": 149.07,
-    "home_spread": -6.5
-   }
-  },
-  {
-   "event_id": "35236952",
-   "away": "Harvard",
-   "home": "Saint Marys",
-   "when": "Tue 12/22 \u00b7 9:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Saint Marys",
-      "odds": -2600,
-      "handle": 37,
-      "bets": 95,
-      "model_agrees": true
-     },
-     {
-      "label": "Harvard",
-      "odds": 1420,
-      "handle": 63,
-      "bets": 5,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Saint Marys -17.5",
-      "odds": -116,
-      "handle": 90,
-      "bets": 89,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Harvard +17.5",
-      "odds": -104,
       "handle": 10,
-      "bets": 11,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 140.5",
-      "odds": -116,
-      "handle": 68,
-      "bets": 46,
+      "bets": 50,
       "model_agrees": "True"
-     },
-     {
-      "label": "Under 140.5",
-      "odds": -104,
-      "handle": 32,
-      "bets": 54,
-      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": "401917585",
+   "espn_id": "401917586",
    "model": {
-    "margin": 18.18,
-    "total": 146.2,
-    "home_spread": -18.0
+    "margin": -2.87,
+    "total": 141.72,
+    "home_spread": 3.0
    }
   },
   {
-   "event_id": "35237482",
-   "away": "La Salle",
-   "home": "BYU",
-   "when": "Tue 12/22 \u00b7 9:00 PM ET",
+   "event_id": "35236958",
+   "away": "UC Davis",
+   "home": "Seattle",
+   "when": "Tue 12/22 \u00b7 10:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "BYU",
-      "odds": -10000,
-      "handle": 15,
-      "bets": 96,
+      "label": "Seattle",
+      "odds": -1600,
+      "handle": 74,
+      "bets": 94,
       "model_agrees": true
      },
      {
-      "label": "La Salle",
-      "odds": 3100,
-      "handle": 85,
-      "bets": 4,
+      "label": "UC Davis",
+      "odds": 1020,
+      "handle": 26,
+      "bets": 6,
       "model_agrees": false
      }
     ],
     "spread": [
      {
-      "label": "BYU -27.5",
-      "odds": -110,
-      "handle": 8,
-      "bets": 42,
+      "label": "Seattle -16.5",
+      "odds": -103,
+      "handle": 10,
+      "bets": 32,
       "model_agrees": "False"
      },
      {
-      "label": "La Salle +27.5",
-      "odds": -110,
-      "handle": 92,
-      "bets": 58,
+      "label": "UC Davis +16.5",
+      "odds": -118,
+      "handle": 90,
+      "bets": 68,
       "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 162.5",
+      "label": "Over 141.5",
       "odds": -111,
-      "handle": 44,
-      "bets": 50,
+      "handle": 49,
+      "bets": 64,
       "model_agrees": "False"
      },
      {
-      "label": "Under 162.5",
+      "label": "Under 141.5",
       "odds": -109,
-      "handle": 56,
-      "bets": 50,
+      "handle": 51,
+      "bets": 36,
       "model_agrees": "True"
      }
     ]
    },
-   "espn_id": "401921745",
+   "espn_id": "401911529",
    "model": {
-    "margin": 25.56,
-    "total": 160.27,
-    "home_spread": -25.5
+    "margin": 15.91,
+    "total": 139.97,
+    "home_spread": -16.0
    }
   },
   {
    "event_id": "35236960",
    "away": "Western Michigan",
    "home": "USC",
-   "when": "Tue 12/22 \u00b7 10:00 PM ET",
+   "when": "Tue 12/22 \u00b7 10:05 PM ET",
    "markets": {
     "moneyline": [
      {
       "label": "USC",
       "odds": -5200,
-      "handle": 78,
-      "bets": 98,
+      "handle": 19,
+      "bets": 89,
       "model_agrees": false
      },
      {
       "label": "Western Michigan",
       "odds": 2100,
-      "handle": 22,
-      "bets": 2,
+      "handle": 81,
+      "bets": 11,
       "model_agrees": true
      }
     ],
     "spread": [
      {
       "label": "USC -22.5",
-      "odds": -106,
-      "handle": 38,
+      "odds": -110,
+      "handle": 50,
       "bets": 80,
       "model_agrees": "False"
      },
      {
       "label": "Western Michigan +22.5",
-      "odds": -114,
-      "handle": 62,
+      "odds": -110,
+      "handle": 50,
       "bets": 20,
       "model_agrees": "True"
      }
@@ -470,17 +229,17 @@
     "total": [
      {
       "label": "Over 148.5",
-      "odds": -109,
-      "handle": 12,
-      "bets": 42,
-      "model_agrees": "True"
+      "odds": -111,
+      "handle": 3,
+      "bets": 32,
+      "model_agrees": "False"
      },
      {
       "label": "Under 148.5",
-      "odds": -111,
-      "handle": 88,
-      "bets": 58,
-      "model_agrees": "False"
+      "odds": -109,
+      "handle": 97,
+      "bets": 68,
+      "model_agrees": "True"
      }
     ]
    },
@@ -495,7 +254,7 @@
    "event_id": "35236955",
    "away": "Cal Poly",
    "home": "UNLV",
-   "when": "Tue 12/22 \u00b7 10:00 PM ET",
+   "when": "Tue 12/22 \u00b7 10:05 PM ET",
    "markets": {
     "moneyline": [
      {
@@ -515,33 +274,33 @@
     ],
     "spread": [
      {
-      "label": "UNLV -11.5",
-      "odds": -107,
-      "handle": 56,
-      "bets": 70,
+      "label": "UNLV -10.5",
+      "odds": -116,
+      "handle": 60,
+      "bets": 63,
       "model_agrees": "True"
      },
      {
-      "label": "Cal Poly +11.5",
-      "odds": -113,
-      "handle": 44,
-      "bets": 30,
+      "label": "Cal Poly +10.5",
+      "odds": -104,
+      "handle": 40,
+      "bets": 38,
       "model_agrees": "False"
      }
     ],
     "total": [
      {
-      "label": "Over 166.5",
-      "odds": -112,
-      "handle": 93,
-      "bets": 57,
+      "label": "Over 168.5",
+      "odds": -107,
+      "handle": 73,
+      "bets": 48,
       "model_agrees": "False"
      },
      {
-      "label": "Under 166.5",
-      "odds": -108,
-      "handle": 7,
-      "bets": 43,
+      "label": "Under 168.5",
+      "odds": -113,
+      "handle": 27,
+      "bets": 52,
       "model_agrees": "True"
      }
     ]
@@ -557,21 +316,21 @@
    "event_id": "35236956",
    "away": "North Dakota State",
    "home": "CSUN",
-   "when": "Tue 12/22 \u00b7 10:00 PM ET",
+   "when": "Tue 12/22 \u00b7 10:05 PM ET",
    "markets": {
     "moneyline": [
      {
       "label": "CSUN",
       "odds": -256,
-      "handle": 94,
-      "bets": 96,
+      "handle": 78,
+      "bets": 87,
       "model_agrees": true
      },
      {
       "label": "North Dakota State",
       "odds": 208,
-      "handle": 6,
-      "bets": 4,
+      "handle": 22,
+      "bets": 13,
       "model_agrees": false
      }
     ],
@@ -579,14 +338,14 @@
      {
       "label": "CSUN -5.5",
       "odds": -115,
-      "handle": 44,
+      "handle": 46,
       "bets": 71,
       "model_agrees": "True"
      },
      {
       "label": "North Dakota State +5.5",
       "odds": -105,
-      "handle": 56,
+      "handle": 54,
       "bets": 29,
       "model_agrees": "False"
      }
@@ -595,15 +354,15 @@
      {
       "label": "Over 165.5",
       "odds": -109,
-      "handle": 75,
-      "bets": 54,
+      "handle": 66,
+      "bets": 40,
       "model_agrees": "True"
      },
      {
       "label": "Under 165.5",
       "odds": -111,
-      "handle": 25,
-      "bets": 46,
+      "handle": 34,
+      "bets": 60,
       "model_agrees": "False"
      }
     ]
@@ -616,192 +375,6 @@
    }
   },
   {
-   "event_id": "35236959",
-   "away": "Washington State",
-   "home": "Eastern Washington",
-   "when": "Tue 12/22 \u00b7 10:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Eastern Washington",
-      "odds": 175,
-      "handle": 17,
-      "bets": 5,
-      "model_agrees": false
-     },
-     {
-      "label": "Washington State",
-      "odds": -213,
-      "handle": 83,
-      "bets": 95,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Washington State -5.5",
-      "odds": -101,
-      "handle": 49,
-      "bets": 57,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Eastern Washington +5.5",
-      "odds": -119,
-      "handle": 51,
-      "bets": 43,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 149.5",
-      "odds": -107,
-      "handle": 88,
-      "bets": 64,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 149.5",
-      "odds": -113,
-      "handle": 12,
-      "bets": 36,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401920725",
-   "model": {
-    "margin": -4.51,
-    "total": 150.09,
-    "home_spread": 4.5
-   }
-  },
-  {
-   "event_id": "35236958",
-   "away": "UC Davis",
-   "home": "Seattle",
-   "when": "Tue 12/22 \u00b7 10:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Seattle",
-      "odds": -1600,
-      "handle": 98,
-      "bets": 97,
-      "model_agrees": true
-     },
-     {
-      "label": "UC Davis",
-      "odds": 1020,
-      "handle": 2,
-      "bets": 3,
-      "model_agrees": false
-     }
-    ],
-    "spread": [
-     {
-      "label": "Seattle -15.5",
-      "odds": -115,
-      "handle": 10,
-      "bets": 50,
-      "model_agrees": "True"
-     },
-     {
-      "label": "UC Davis +15.5",
-      "odds": -105,
-      "handle": 90,
-      "bets": 50,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 141.5",
-      "odds": -111,
-      "handle": 100,
-      "bets": 83,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 141.5",
-      "odds": -109,
-      "handle": 0,
-      "bets": 17,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401911529",
-   "model": {
-    "margin": 15.91,
-    "total": 139.97,
-    "home_spread": -16.0
-   }
-  },
-  {
-   "event_id": "35236957",
-   "away": "Pacific",
-   "home": "Sacramento State",
-   "when": "Tue 12/22 \u00b7 10:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Sacramento State",
-      "odds": 103,
-      "handle": 26,
-      "bets": 46,
-      "model_agrees": false
-     },
-     {
-      "label": "Pacific",
-      "odds": -125,
-      "handle": 74,
-      "bets": 54,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Pacific -1.5",
-      "odds": -112,
-      "handle": 73,
-      "bets": 50,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Sacramento State +1.5",
-      "odds": -108,
-      "handle": 27,
-      "bets": 50,
-      "model_agrees": "False"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 145.5",
-      "odds": -114,
-      "handle": 95,
-      "bets": 50,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 145.5",
-      "odds": -106,
-      "handle": 5,
-      "bets": 50,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401917586",
-   "model": {
-    "margin": -2.87,
-    "total": 141.72,
-    "home_spread": 3.0
-   }
-  },
-  {
    "event_id": "35236961",
    "away": "Alabama State",
    "home": "Hawaii",
@@ -811,15 +384,15 @@
      {
       "label": "Hawaii",
       "odds": -6000,
-      "handle": 76,
-      "bets": 94,
+      "handle": 48,
+      "bets": 79,
       "model_agrees": false
      },
      {
       "label": "Alabama State",
       "odds": 2400,
-      "handle": 24,
-      "bets": 6,
+      "handle": 52,
+      "bets": 21,
       "model_agrees": true
      }
     ],
@@ -827,14 +400,14 @@
      {
       "label": "Hawaii -22.5",
       "odds": -116,
-      "handle": 60,
+      "handle": 57,
       "bets": 63,
       "model_agrees": "False"
      },
      {
       "label": "Alabama State +22.5",
       "odds": -104,
-      "handle": 40,
+      "handle": 43,
       "bets": 38,
       "model_agrees": "True"
      }
@@ -843,15 +416,15 @@
      {
       "label": "Over 135.5",
       "odds": -113,
-      "handle": 100,
-      "bets": 67,
+      "handle": 92,
+      "bets": 55,
       "model_agrees": "True"
      },
      {
       "label": "Under 135.5",
       "odds": -107,
-      "handle": 0,
-      "bets": 33,
+      "handle": 8,
+      "bets": 45,
       "model_agrees": "False"
      }
     ]

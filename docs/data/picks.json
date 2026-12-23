@@ -1,5 +1,51 @@
 [
  {
+  "market": "spread",
+  "side": "home",
+  "line": 8.5,
+  "odds": -112.0,
+  "p": 0.582,
+  "ev": 0.101,
+  "edge": 7.86,
+  "label": "Seton Hall +8.5",
+  "blend_line": 6.1,
+  "sharp": null,
+  "moved": 0.0,
+  "id": "401920577-spread",
+  "game_id": "401920577",
+  "date": "2026-12-23",
+  "made_at": "2026-12-23T08:34:04.690166-05:00",
+  "tip": "2026-12-24T01:00Z",
+  "matchup": "St John's @ Seton Hall",
+  "model_version": "1.2",
+  "model_line": 0.5,
+  "close_line": 8.5,
+  "close_odds": -112.0
+ },
+ {
+  "market": "spread",
+  "side": "away",
+  "line": 21.5,
+  "odds": -114.0,
+  "p": 0.586,
+  "ev": 0.1,
+  "edge": 8.36,
+  "label": "Idaho +21.5",
+  "blend_line": 19.0,
+  "sharp": "agrees",
+  "moved": -1.0,
+  "id": "401921738-spread",
+  "game_id": "401921738",
+  "date": "2026-12-23",
+  "made_at": "2026-12-23T08:34:04.690166-05:00",
+  "tip": "2026-12-24T01:00Z",
+  "matchup": "Idaho @ Arizona St",
+  "model_version": "1.2",
+  "model_line": -13.0,
+  "close_line": 21.5,
+  "close_odds": -114.0
+ },
+ {
   "market": "total",
   "side": "over",
   "line": 136.5,
@@ -20,7 +66,11 @@
   "model_version": "1.2",
   "model_line": 141.94,
   "close_line": 135.5,
-  "close_odds": -113.0
+  "close_odds": -113.0,
+  "result": "W",
+  "units": 0.952,
+  "final": "ALST 67, HAW 79",
+  "clv": -1.0
  },
  {
   "market": "spread",
@@ -43,7 +93,11 @@
   "model_version": "1.2",
   "model_line": -19.5,
   "close_line": 22.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "W",
+  "units": 0.962,
+  "final": "ALST 67, HAW 79",
+  "clv": 0.0
  },
  {
   "market": "spread",

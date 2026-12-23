@@ -1,24 +1,34 @@
 {
  "overall": {
-  "w": 303,
+  "w": 305,
   "l": 286,
   "p": 0,
-  "units": 2.18,
-  "roi": 0.4,
-  "win_pct": 51.4,
+  "units": 4.09,
+  "roi": 0.7,
+  "win_pct": 51.6,
   "avg_clv": -0.01,
-  "clv_n": 589
+  "clv_n": 591
  },
  "by_market": {
+  "total": {
+   "w": 95,
+   "l": 93,
+   "p": 0,
+   "units": -5.99,
+   "roi": -3.2,
+   "win_pct": 50.5,
+   "avg_clv": -0.06,
+   "clv_n": 188
+  },
   "spread": {
-   "w": 141,
+   "w": 142,
    "l": 144,
    "p": 0,
-   "units": -14.95,
-   "roi": -5.2,
-   "win_pct": 49.5,
+   "units": -13.99,
+   "roi": -4.9,
+   "win_pct": 49.7,
    "avg_clv": 0.1,
-   "clv_n": 285
+   "clv_n": 286
   },
   "moneyline": {
    "w": 68,
@@ -29,16 +39,6 @@
    "win_pct": 58.1,
    "avg_clv": -0.21,
    "clv_n": 117
-  },
-  "total": {
-   "w": 94,
-   "l": 93,
-   "p": 0,
-   "units": -6.94,
-   "roi": -3.7,
-   "win_pct": 50.3,
-   "avg_clv": -0.06,
-   "clv_n": 187
   }
  },
  "curve": [
@@ -184,21 +184,21 @@
   },
   {
    "date": "2026-12-22",
-   "units": 2.18,
-   "day": 3.83
+   "units": 4.09,
+   "day": 5.74
   }
  ],
  "pending": 2,
  "today": {
-  "w": 19,
-  "l": 13,
+  "w": 0,
+  "l": 0,
   "p": 0,
-  "units": 3.83,
-  "roi": 12.0,
-  "win_pct": 59.4,
-  "avg_clv": -0.02,
-  "clv_n": 32,
-  "date": "2026-12-22",
+  "units": 0,
+  "roi": 0.0,
+  "win_pct": 0.0,
+  "avg_clv": null,
+  "clv_n": 0,
+  "date": "2026-12-23",
   "pending": 2
  },
  "model_sharp_agree": {
@@ -234,6 +234,6 @@
     "clv_n": 290
    }
   },
-  "pending": 0
+  "pending": 4
  }
 }

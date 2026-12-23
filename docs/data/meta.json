@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-23T01:28:39.832317-05:00",
- "slate": "2026-12-22",
+ "updated": "2026-12-23T08:34:04.690166-05:00",
+ "slate": "2026-12-23",
  "model_version": "1.2",
  "sharp_markets": [
   "spread"
  ],
- "games_fit": 2658,
- "data_through": "2026-12-21",
+ "games_fit": 2745,
+ "data_through": "2026-12-22",
  "hca_pts": {
   "conference": 3.1,
   "non_conference": 4.5
  },
- "league_total": 149.1,
+ "league_total": 149.0,
  "rules": {
   "spread": {
    "min_edge": 3.0,
@@ -37,7 +37,15 @@
  },
  "market_weight": 0.7,
  "log": [
-  "Fit on 2658 games through 2026-12-21",
-  "Splits: 9 games, 4 sides with handle >= bets + 30"
+  "Fit on 2745 games through 2026-12-22",
+  "Splits: 9 games, 12 sides with handle >= bets + 30",
+  "Pass: NJIT @ Wagner Wagner -2.5: Sharp money on the other side (handle beats bets by 20)",
+  "Pass: NJIT @ Wagner Wagner ML: Sharp money on the other side (handle beats bets by 21)",
+  "Pass: Georgetown @ UConn Over 148.5: DK line moved 4.0 pts against it",
+  "Pass: New Mexico @ Boise St Boise St +2.5: Sharp money on the other side (handle beats bets by 40)",
+  "Pass: New Mexico @ Boise St Under 163.5: Sharp money on the other side (handle beats bets by 35)",
+  "New pick: St John's @ Seton Hall Seton Hall +8.5 (-112) EV 10.1%",
+  "New pick: Idaho @ Arizona St Idaho +21.5 (-114) EV 10.0%",
+  "Pass: Idaho @ Arizona St Over 145.5: DK line moved 4.0 pts against it"
  ]
 }

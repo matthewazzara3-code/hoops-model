@@ -19,8 +19,31 @@
   "matchup": "Alabama St @ Hawai'i",
   "model_version": "1.2",
   "model_line": 141.94,
-  "close_line": 136.5,
-  "close_odds": -105.0
+  "close_line": 135.5,
+  "close_odds": -113.0
+ },
+ {
+  "market": "spread",
+  "side": "away",
+  "line": 22.5,
+  "odds": -104.0,
+  "p": 0.532,
+  "ev": 0.043,
+  "edge": 3.09,
+  "label": "Alabama St +22.5",
+  "blend_line": 21.6,
+  "sharp": null,
+  "moved": 2.0,
+  "id": "401925666-spread",
+  "game_id": "401925666",
+  "date": "2026-12-22",
+  "made_at": "2026-12-22T20:14:19.129112-05:00",
+  "tip": "2026-12-23T04:59Z",
+  "matchup": "Alabama St @ Hawai'i",
+  "model_version": "1.2",
+  "model_line": -19.5,
+  "close_line": 22.5,
+  "close_odds": -104.0
  },
  {
   "market": "spread",
@@ -42,8 +65,8 @@
   "matchup": "W Michigan @ USC",
   "model_version": "1.2",
   "model_line": -18.0,
-  "close_line": 21.5,
-  "close_odds": -109.0
+  "close_line": 22.5,
+  "close_odds": -114.0
  },
  {
   "market": "moneyline",
@@ -66,7 +89,7 @@
   "model_version": "1.2",
   "model_line": 0.596,
   "close_line": null,
-  "close_odds": -132.0
+  "close_odds": -125.0
  },
  {
   "market": "spread",
@@ -111,8 +134,8 @@
   "matchup": "Lehigh @ Auburn",
   "model_version": "1.2",
   "model_line": -23.0,
-  "close_line": 31.5,
-  "close_odds": -114.0
+  "close_line": 29.5,
+  "close_odds": -106.0
  },
  {
   "market": "spread",
@@ -135,7 +158,7 @@
   "model_version": "1.2",
   "model_line": -8.0,
   "close_line": -3.5,
-  "close_odds": -107.0
+  "close_odds": -106.0
  },
  {
   "market": "total",
@@ -157,8 +180,8 @@
   "matchup": "Oklahoma @ SMU",
   "model_version": "1.2",
   "model_line": 150.66,
-  "close_line": 145.5,
-  "close_odds": -107.0
+  "close_line": 146.5,
+  "close_odds": -114.0
  },
  {
   "market": "moneyline",
@@ -641,7 +664,11 @@
   "model_version": "1.2",
   "model_line": -22.0,
   "close_line": 27.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "W",
+  "units": 0.901,
+  "final": "UL 66, LSU 83",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -664,7 +691,11 @@
   "model_version": "1.2",
   "model_line": 151.29,
   "close_line": 144.5,
-  "close_odds": -104.0
+  "close_odds": -104.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "LIU 49, SDSU 86",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -710,7 +741,11 @@
   "model_version": "1.2",
   "model_line": 0.687,
   "close_line": null,
-  "close_odds": -120.0
+  "close_odds": -120.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "PORT 83, LBSU 75",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -733,7 +768,11 @@
   "model_version": "1.2",
   "model_line": -21.5,
   "close_line": 27.5,
-  "close_odds": -107.0
+  "close_odds": -107.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "USM 56, MISS 85",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -756,7 +795,11 @@
   "model_version": "1.2",
   "model_line": -18.0,
   "close_line": 27.5,
-  "close_odds": -107.0
+  "close_odds": -107.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "NCCU 62, SC 98",
+  "clv": 0.0
  },
  {
   "market": "spread",

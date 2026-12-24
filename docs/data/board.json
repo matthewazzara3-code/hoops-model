@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated": "2026-12-23T20:20:29.213308-05:00",
+ "updated": "2026-12-23T21:54:34.754202-05:00",
  "games": [
   {
    "id": "401920874",
@@ -479,125 +479,6 @@
    "picks": []
   },
   {
-   "id": "401917589",
-   "date": "2026-12-23T23:00Z",
-   "neutral": true,
-   "conf": false,
-   "state": "post",
-   "detail": "Final",
-   "completed": true,
-   "home": {
-    "id": "204",
-    "name": "Oregon State Beavers",
-    "short": "Oregon St",
-    "abbr": "ORST",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-    "score": 85,
-    "rank": null
-   },
-   "away": {
-    "id": "2541",
-    "name": "Santa Clara Broncos",
-    "short": "Santa Clara",
-    "abbr": "SCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
-    "score": 100,
-    "rank": null
-   },
-   "odds": {
-    "provider": "DraftKings",
-    "home_spread": -2.5,
-    "home_spread_odds": -114.0,
-    "away_spread_odds": -106.0,
-    "total": 167.5,
-    "over_odds": -108.0,
-    "under_odds": -112.0,
-    "home_ml": -155.0,
-    "away_ml": 128.0
-   },
-   "open": {
-    "home_spread": -2.5,
-    "total": 167.5,
-    "home_ml": -139.0,
-    "away_ml": 115.0
-   },
-   "tv": "USA Net",
-   "odds_closed": true,
-   "eval": {
-    "model": {
-     "home_pts": 81.8,
-     "away_pts": 81.2,
-     "margin": 0.64,
-     "total": 163.02,
-     "pace": 74.8,
-     "home_spread": -0.5,
-     "home_win": 0.523,
-     "home_ml": -109,
-     "away_ml": 109
-    },
-    "known": true,
-    "games_played": [
-     14,
-     14
-    ],
-    "markets": {
-     "spread": {
-      "edge": -1.86,
-      "home": {
-       "line": -2.5,
-       "odds": -114.0,
-       "p": 0.48,
-       "ev": -0.098
-      },
-      "away": {
-       "line": 2.5,
-       "odds": -106.0,
-       "p": 0.52,
-       "ev": 0.01
-      }
-     },
-     "total": {
-      "edge": -4.48,
-      "over": {
-       "line": 167.5,
-       "odds": -108.0,
-       "p": 0.469,
-       "ev": -0.098
-      },
-      "under": {
-       "line": 167.5,
-       "odds": -112.0,
-       "p": 0.531,
-       "ev": 0.006
-      }
-     },
-     "moneyline": {
-      "edge": -0.058,
-      "home": {
-       "odds": -155.0,
-       "p": 0.568,
-       "ev": -0.066
-      },
-      "away": {
-       "odds": 128.0,
-       "p": 0.432,
-       "ev": -0.014
-      }
-     }
-    },
-    "blend": {
-     "margin": 1.94,
-     "total": 166.16,
-     "home_spread": -2.0,
-     "home_win": 0.568,
-     "weight": 0.7
-    }
-   },
-   "sharp": {},
-   "passes": [],
-   "picks": []
-  },
-  {
    "id": "401920576",
    "date": "2026-12-23T23:00Z",
    "neutral": false,
@@ -717,20 +598,139 @@
    "picks": []
   },
   {
+   "id": "401917589",
+   "date": "2026-12-23T23:00Z",
+   "neutral": true,
+   "conf": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
+   "home": {
+    "id": "204",
+    "name": "Oregon State Beavers",
+    "short": "Oregon St",
+    "abbr": "ORST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+    "score": 85,
+    "rank": null
+   },
+   "away": {
+    "id": "2541",
+    "name": "Santa Clara Broncos",
+    "short": "Santa Clara",
+    "abbr": "SCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+    "score": 100,
+    "rank": null
+   },
+   "odds": {
+    "provider": "DraftKings",
+    "home_spread": -2.5,
+    "home_spread_odds": -114.0,
+    "away_spread_odds": -106.0,
+    "total": 167.5,
+    "over_odds": -108.0,
+    "under_odds": -112.0,
+    "home_ml": -155.0,
+    "away_ml": 128.0
+   },
+   "open": {
+    "home_spread": -2.5,
+    "total": 167.5,
+    "home_ml": -139.0,
+    "away_ml": 115.0
+   },
+   "tv": "USA Net",
+   "odds_closed": true,
+   "eval": {
+    "model": {
+     "home_pts": 81.8,
+     "away_pts": 81.2,
+     "margin": 0.64,
+     "total": 163.02,
+     "pace": 74.8,
+     "home_spread": -0.5,
+     "home_win": 0.523,
+     "home_ml": -109,
+     "away_ml": 109
+    },
+    "known": true,
+    "games_played": [
+     14,
+     14
+    ],
+    "markets": {
+     "spread": {
+      "edge": -1.86,
+      "home": {
+       "line": -2.5,
+       "odds": -114.0,
+       "p": 0.48,
+       "ev": -0.098
+      },
+      "away": {
+       "line": 2.5,
+       "odds": -106.0,
+       "p": 0.52,
+       "ev": 0.01
+      }
+     },
+     "total": {
+      "edge": -4.48,
+      "over": {
+       "line": 167.5,
+       "odds": -108.0,
+       "p": 0.469,
+       "ev": -0.098
+      },
+      "under": {
+       "line": 167.5,
+       "odds": -112.0,
+       "p": 0.531,
+       "ev": 0.006
+      }
+     },
+     "moneyline": {
+      "edge": -0.058,
+      "home": {
+       "odds": -155.0,
+       "p": 0.568,
+       "ev": -0.066
+      },
+      "away": {
+       "odds": 128.0,
+       "p": 0.432,
+       "ev": -0.014
+      }
+     }
+    },
+    "blend": {
+     "margin": 1.94,
+     "total": 166.16,
+     "home_spread": -2.0,
+     "home_win": 0.568,
+     "weight": 0.7
+    }
+   },
+   "sharp": {},
+   "passes": [],
+   "picks": []
+  },
+  {
    "id": "401920863",
    "date": "2026-12-24T00:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "14:31 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "276",
     "name": "Marshall Thundering Herd",
     "short": "Marshall",
     "abbr": "MRSH",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-    "score": 72,
+    "score": 105,
     "rank": null
    },
    "away": {
@@ -739,7 +739,7 @@
     "short": "WVU Tech",
     "abbr": "WVUT",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2706.png",
-    "score": 38,
+    "score": 60,
     "rank": null
    },
    "odds": null,
@@ -774,16 +774,16 @@
    "date": "2026-12-24T00:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "13:20 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "2168",
     "name": "Dayton Flyers",
     "short": "Dayton",
     "abbr": "DAY",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
-    "score": 53,
+    "score": 71,
     "rank": null
    },
    "away": {
@@ -792,7 +792,7 @@
     "short": "SE Louisiana",
     "abbr": "SELA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
-    "score": 40,
+    "score": 54,
     "rank": null
    },
    "odds": {
@@ -894,7 +894,7 @@
    "neutral": false,
    "conf": true,
    "state": "in",
-   "detail": "15:53 - 1st",
+   "detail": "7:34 - 2nd",
    "completed": false,
    "home": {
     "id": "2550",
@@ -902,7 +902,7 @@
     "short": "Seton Hall",
     "abbr": "HALL",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-    "score": 4,
+    "score": 47,
     "rank": null
    },
    "away": {
@@ -911,7 +911,7 @@
     "short": "St John's",
     "abbr": "SJU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-    "score": 6,
+    "score": 66,
     "rank": 14
    },
    "odds": {
@@ -1015,7 +1015,7 @@
    "neutral": false,
    "conf": false,
    "state": "in",
-   "detail": "11:24 - 1st",
+   "detail": "2:21 - 2nd",
    "completed": false,
    "home": {
     "id": "9",
@@ -1023,7 +1023,7 @@
     "short": "Arizona St",
     "abbr": "ASU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "score": 11,
+    "score": 67,
     "rank": null
    },
    "away": {
@@ -1032,7 +1032,7 @@
     "short": "Idaho",
     "abbr": "IDHO",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "score": 19,
+    "score": 58,
     "rank": null
    },
    "odds": {

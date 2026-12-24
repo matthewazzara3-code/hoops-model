@@ -1,15 +1,25 @@
 {
  "overall": {
-  "w": 305,
+  "w": 307,
   "l": 286,
   "p": 0,
-  "units": 4.09,
-  "roi": 0.7,
-  "win_pct": 51.6,
+  "units": 5.86,
+  "roi": 1.0,
+  "win_pct": 51.8,
   "avg_clv": -0.01,
-  "clv_n": 591
+  "clv_n": 593
  },
  "by_market": {
+  "spread": {
+   "w": 144,
+   "l": 144,
+   "p": 0,
+   "units": -12.22,
+   "roi": -4.2,
+   "win_pct": 50.0,
+   "avg_clv": 0.1,
+   "clv_n": 288
+  },
   "total": {
    "w": 95,
    "l": 93,
@@ -19,16 +29,6 @@
    "win_pct": 50.5,
    "avg_clv": -0.06,
    "clv_n": 188
-  },
-  "spread": {
-   "w": 142,
-   "l": 144,
-   "p": 0,
-   "units": -13.99,
-   "roi": -4.9,
-   "win_pct": 49.7,
-   "avg_clv": 0.1,
-   "clv_n": 286
   },
   "moneyline": {
    "w": 68,
@@ -186,54 +186,59 @@
    "date": "2026-12-22",
    "units": 4.09,
    "day": 5.74
+  },
+  {
+   "date": "2026-12-23",
+   "units": 5.86,
+   "day": 1.77
   }
  ],
- "pending": 2,
+ "pending": 0,
  "today": {
-  "w": 0,
+  "w": 2,
   "l": 0,
   "p": 0,
-  "units": 0,
-  "roi": 0.0,
-  "win_pct": 0.0,
-  "avg_clv": null,
-  "clv_n": 0,
+  "units": 1.77,
+  "roi": 88.5,
+  "win_pct": 100.0,
+  "avg_clv": 0.5,
+  "clv_n": 2,
   "date": "2026-12-23",
-  "pending": 2
+  "pending": 0
  },
  "model_sharp_agree": {
-  "w": 61,
+  "w": 62,
   "l": 54,
   "p": 0,
-  "units": 4.63,
-  "roi": 4.0,
-  "win_pct": 53.0,
+  "units": 5.5,
+  "roi": 4.7,
+  "win_pct": 53.4,
   "avg_clv": 0.03,
-  "clv_n": 115
+  "clv_n": 116
  },
  "sharp_sides": {
   "overall": {
-   "w": 132,
+   "w": 133,
    "l": 161,
    "p": 0,
-   "units": -41.04,
-   "roi": -14.0,
-   "win_pct": 45.1,
+   "units": -40.16,
+   "roi": -13.7,
+   "win_pct": 45.2,
    "avg_clv": -0.02,
-   "clv_n": 293
+   "clv_n": 294
   },
   "by_market": {
    "spread": {
-    "w": 132,
+    "w": 133,
     "l": 161,
     "p": 0,
-    "units": -41.04,
-    "roi": -14.0,
-    "win_pct": 45.1,
+    "units": -40.16,
+    "roi": -13.7,
+    "win_pct": 45.2,
     "avg_clv": -0.02,
-    "clv_n": 293
+    "clv_n": 294
    }
   },
-  "pending": 1
+  "pending": 0
  }
 }

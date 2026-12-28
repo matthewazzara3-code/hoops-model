@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-28T02:19:23.874932-05:00",
- "through": "2026-12-23",
+ "updated": "2026-12-28T11:17:30.662110-05:00",
+ "through": "2026-12-27",
  "teams": [
   {
    "team_id": "356",
    "team": "Illinois Fighting Illini",
    "games": 12,
-   "adj_o": 134.1,
+   "adj_o": 134.0,
    "adj_d": 90.1,
-   "adj_em": 44.1,
+   "adj_em": 43.9,
    "adj_t": 79.7,
    "wins": 11,
    "losses": 1
@@ -51,7 +51,7 @@
    "team": "UCLA Bruins",
    "games": 13,
    "adj_o": 117.6,
-   "adj_d": 88.1,
+   "adj_d": 88.2,
    "adj_em": 29.5,
    "adj_t": 68.8,
    "wins": 12,
@@ -72,7 +72,7 @@
    "team_id": "12",
    "team": "Arizona Wildcats",
    "games": 13,
-   "adj_o": 119.9,
+   "adj_o": 119.8,
    "adj_d": 91.8,
    "adj_em": 28.1,
    "adj_t": 75.1,
@@ -124,17 +124,6 @@
    "losses": 1
   },
   {
-   "team_id": "57",
-   "team": "Florida Gators",
-   "games": 13,
-   "adj_o": 122.2,
-   "adj_d": 95.4,
-   "adj_em": 26.8,
-   "adj_t": 67.8,
-   "wins": 11,
-   "losses": 2
-  },
-  {
    "team_id": "84",
    "team": "Indiana Hoosiers",
    "games": 14,
@@ -144,6 +133,17 @@
    "adj_t": 68.5,
    "wins": 14,
    "losses": 0
+  },
+  {
+   "team_id": "57",
+   "team": "Florida Gators",
+   "games": 13,
+   "adj_o": 122.1,
+   "adj_d": 95.4,
+   "adj_em": 26.7,
+   "adj_t": 67.8,
+   "wins": 11,
+   "losses": 2
   },
   {
    "team_id": "2390",
@@ -162,21 +162,21 @@
    "games": 14,
    "adj_o": 118.6,
    "adj_d": 92.5,
-   "adj_em": 26.2,
+   "adj_em": 26.1,
    "adj_t": 61.9,
    "wins": 12,
    "losses": 2
   },
   {
-   "team_id": "2641",
-   "team": "Texas Tech Red Raiders",
-   "games": 12,
-   "adj_o": 108.3,
-   "adj_d": 82.2,
+   "team_id": "269",
+   "team": "Marquette Golden Eagles",
+   "games": 14,
+   "adj_o": 112.7,
+   "adj_d": 86.7,
    "adj_em": 26.0,
-   "adj_t": 63.5,
-   "wins": 9,
-   "losses": 3
+   "adj_t": 65.6,
+   "wins": 10,
+   "losses": 4
   },
   {
    "team_id": "41",
@@ -190,15 +190,15 @@
    "losses": 4
   },
   {
-   "team_id": "269",
-   "team": "Marquette Golden Eagles",
-   "games": 14,
-   "adj_o": 112.7,
-   "adj_d": 86.7,
+   "team_id": "2641",
+   "team": "Texas Tech Red Raiders",
+   "games": 12,
+   "adj_o": 108.2,
+   "adj_d": 82.3,
    "adj_em": 26.0,
-   "adj_t": 65.6,
-   "wins": 10,
-   "losses": 4
+   "adj_t": 63.6,
+   "wins": 9,
+   "losses": 3
   },
   {
    "team_id": "145",
@@ -237,7 +237,7 @@
    "team_id": "99",
    "team": "LSU Tigers",
    "games": 13,
-   "adj_o": 119.6,
+   "adj_o": 119.5,
    "adj_d": 95.2,
    "adj_em": 24.3,
    "adj_t": 74.0,
@@ -270,7 +270,7 @@
    "team_id": "2250",
    "team": "Gonzaga Bulldogs",
    "games": 12,
-   "adj_o": 115.1,
+   "adj_o": 115.0,
    "adj_d": 93.6,
    "adj_em": 21.4,
    "adj_t": 74.8,
@@ -336,23 +336,12 @@
    "team_id": "2294",
    "team": "Iowa Hawkeyes",
    "games": 13,
-   "adj_o": 117.8,
+   "adj_o": 117.7,
    "adj_d": 97.2,
    "adj_em": 20.6,
    "adj_t": 57.6,
    "wins": 9,
    "losses": 4
-  },
-  {
-   "team_id": "197",
-   "team": "Oklahoma State Cowboys",
-   "games": 13,
-   "adj_o": 114.1,
-   "adj_d": 94.9,
-   "adj_em": 19.2,
-   "adj_t": 75.5,
-   "wins": 10,
-   "losses": 3
   },
   {
    "team_id": "152",
@@ -364,6 +353,17 @@
    "adj_t": 65.6,
    "wins": 10,
    "losses": 4
+  },
+  {
+   "team_id": "197",
+   "team": "Oklahoma State Cowboys",
+   "games": 13,
+   "adj_o": 114.0,
+   "adj_d": 94.9,
+   "adj_em": 19.2,
+   "adj_t": 75.5,
+   "wins": 10,
+   "losses": 3
   },
   {
    "team_id": "245",
@@ -380,9 +380,9 @@
    "team_id": "333",
    "team": "Alabama Crimson Tide",
    "games": 13,
-   "adj_o": 119.1,
+   "adj_o": 119.0,
    "adj_d": 100.9,
-   "adj_em": 18.2,
+   "adj_em": 18.1,
    "adj_t": 79.7,
    "wins": 8,
    "losses": 5
@@ -403,7 +403,7 @@
    "team": "Arkansas Razorbacks",
    "games": 13,
    "adj_o": 115.3,
-   "adj_d": 97.2,
+   "adj_d": 97.3,
    "adj_em": 18.0,
    "adj_t": 70.0,
    "wins": 9,
@@ -426,7 +426,7 @@
    "games": 12,
    "adj_o": 110.0,
    "adj_d": 92.7,
-   "adj_em": 17.4,
+   "adj_em": 17.3,
    "adj_t": 70.3,
    "wins": 9,
    "losses": 3
@@ -503,7 +503,7 @@
    "games": 14,
    "adj_o": 109.4,
    "adj_d": 93.3,
-   "adj_em": 16.1,
+   "adj_em": 16.0,
    "adj_t": 70.1,
    "wins": 13,
    "losses": 1
@@ -512,9 +512,9 @@
    "team_id": "194",
    "team": "Ohio State Buckeyes",
    "games": 14,
-   "adj_o": 115.3,
+   "adj_o": 115.2,
    "adj_d": 99.5,
-   "adj_em": 15.8,
+   "adj_em": 15.7,
    "adj_t": 69.3,
    "wins": 8,
    "losses": 6
@@ -523,23 +523,12 @@
    "team_id": "45",
    "team": "George Washington Revolutionaries",
    "games": 14,
-   "adj_o": 110.8,
+   "adj_o": 110.7,
    "adj_d": 95.1,
-   "adj_em": 15.7,
+   "adj_em": 15.6,
    "adj_t": 70.8,
    "wins": 12,
    "losses": 2
-  },
-  {
-   "team_id": "130",
-   "team": "Michigan Wolverines",
-   "games": 13,
-   "adj_o": 113.4,
-   "adj_d": 97.9,
-   "adj_em": 15.5,
-   "adj_t": 79.9,
-   "wins": 8,
-   "losses": 5
   },
   {
    "team_id": "259",
@@ -547,10 +536,21 @@
    "games": 14,
    "adj_o": 111.2,
    "adj_d": 95.6,
-   "adj_em": 15.5,
+   "adj_em": 15.6,
    "adj_t": 68.9,
    "wins": 11,
    "losses": 3
+  },
+  {
+   "team_id": "130",
+   "team": "Michigan Wolverines",
+   "games": 13,
+   "adj_o": 113.5,
+   "adj_d": 97.9,
+   "adj_em": 15.6,
+   "adj_t": 79.9,
+   "wins": 8,
+   "losses": 5
   },
   {
    "team_id": "344",
@@ -622,10 +622,10 @@
    "team_id": "305",
    "team": "DePaul Blue Demons",
    "games": 13,
-   "adj_o": 102.8,
-   "adj_d": 88.5,
-   "adj_em": 14.3,
-   "adj_t": 67.0,
+   "adj_o": 102.7,
+   "adj_d": 88.6,
+   "adj_em": 14.2,
+   "adj_t": 66.9,
    "wins": 9,
    "losses": 4
   },
@@ -634,7 +634,7 @@
    "team": "VCU Rams",
    "games": 13,
    "adj_o": 113.8,
-   "adj_d": 99.8,
+   "adj_d": 99.7,
    "adj_em": 14.0,
    "adj_t": 68.9,
    "wins": 10,
@@ -645,39 +645,39 @@
    "team": "Missouri Tigers",
    "games": 14,
    "adj_o": 110.9,
-   "adj_d": 97.0,
-   "adj_em": 13.9,
-   "adj_t": 69.1,
+   "adj_d": 97.1,
+   "adj_em": 13.8,
+   "adj_t": 69.0,
    "wins": 8,
    "losses": 6
-  },
-  {
-   "team_id": "2253",
-   "team": "Grand Canyon Lopes",
-   "games": 13,
-   "adj_o": 109.3,
-   "adj_d": 95.5,
-   "adj_em": 13.8,
-   "adj_t": 74.7,
-   "wins": 11,
-   "losses": 2
   },
   {
    "team_id": "2272",
    "team": "High Point Panthers",
    "games": 15,
-   "adj_o": 107.2,
-   "adj_d": 93.4,
-   "adj_em": 13.7,
-   "adj_t": 75.0,
+   "adj_o": 107.3,
+   "adj_d": 93.5,
+   "adj_em": 13.8,
+   "adj_t": 74.9,
    "wins": 14,
    "losses": 1
+  },
+  {
+   "team_id": "2253",
+   "team": "Grand Canyon Lopes",
+   "games": 13,
+   "adj_o": 109.2,
+   "adj_d": 95.6,
+   "adj_em": 13.7,
+   "adj_t": 74.7,
+   "wins": 11,
+   "losses": 2
   },
   {
    "team_id": "2752",
    "team": "Xavier Musketeers",
    "games": 14,
-   "adj_o": 106.0,
+   "adj_o": 106.1,
    "adj_d": 92.7,
    "adj_em": 13.4,
    "adj_t": 77.0,
@@ -696,17 +696,6 @@
    "losses": 3
   },
   {
-   "team_id": "2608",
-   "team": "Saint Mary's Gaels",
-   "games": 15,
-   "adj_o": 116.8,
-   "adj_d": 103.8,
-   "adj_em": 13.0,
-   "adj_t": 70.7,
-   "wins": 11,
-   "losses": 4
-  },
-  {
    "team_id": "153",
    "team": "North Carolina Tar Heels",
    "games": 13,
@@ -715,6 +704,17 @@
    "adj_em": 12.9,
    "adj_t": 74.3,
    "wins": 9,
+   "losses": 4
+  },
+  {
+   "team_id": "2608",
+   "team": "Saint Mary's Gaels",
+   "games": 15,
+   "adj_o": 116.7,
+   "adj_d": 103.8,
+   "adj_em": 12.9,
+   "adj_t": 70.7,
+   "wins": 11,
    "losses": 4
   },
   {
@@ -776,23 +776,12 @@
    "team_id": "2547",
    "team": "Seattle U Redhawks",
    "games": 14,
-   "adj_o": 102.7,
+   "adj_o": 102.8,
    "adj_d": 90.8,
    "adj_em": 12.0,
    "adj_t": 70.9,
    "wins": 11,
    "losses": 3
-  },
-  {
-   "team_id": "139",
-   "team": "Saint Louis Billikens",
-   "games": 13,
-   "adj_o": 112.9,
-   "adj_d": 101.0,
-   "adj_em": 11.9,
-   "adj_t": 74.3,
-   "wins": 9,
-   "losses": 4
   },
   {
    "team_id": "2724",
@@ -842,10 +831,10 @@
    "team_id": "167",
    "team": "New Mexico Lobos",
    "games": 13,
-   "adj_o": 109.7,
+   "adj_o": 109.6,
    "adj_d": 98.2,
    "adj_em": 11.4,
-   "adj_t": 72.6,
+   "adj_t": 72.7,
    "wins": 10,
    "losses": 3
   },
@@ -861,17 +850,6 @@
    "losses": 6
   },
   {
-   "team_id": "2440",
-   "team": "Nevada Wolf Pack",
-   "games": 13,
-   "adj_o": 109.2,
-   "adj_d": 98.0,
-   "adj_em": 11.2,
-   "adj_t": 73.1,
-   "wins": 11,
-   "losses": 2
-  },
-  {
    "team_id": "2166",
    "team": "Davidson Wildcats",
    "games": 14,
@@ -880,6 +858,17 @@
    "adj_em": 11.1,
    "adj_t": 63.6,
    "wins": 12,
+   "losses": 2
+  },
+  {
+   "team_id": "2440",
+   "team": "Nevada Wolf Pack",
+   "games": 13,
+   "adj_o": 109.1,
+   "adj_d": 98.0,
+   "adj_em": 11.0,
+   "adj_t": 73.1,
+   "wins": 11,
    "losses": 2
   },
   {
@@ -905,15 +894,37 @@
    "losses": 6
   },
   {
+   "team_id": "2244",
+   "team": "George Mason Patriots",
+   "games": 14,
+   "adj_o": 103.6,
+   "adj_d": 92.8,
+   "adj_em": 10.8,
+   "adj_t": 65.5,
+   "wins": 12,
+   "losses": 2
+  },
+  {
    "team_id": "68",
    "team": "Boise State Broncos",
    "games": 14,
-   "adj_o": 108.2,
+   "adj_o": 108.1,
    "adj_d": 97.7,
-   "adj_em": 10.5,
+   "adj_em": 10.4,
    "adj_t": 76.7,
    "wins": 9,
    "losses": 5
+  },
+  {
+   "team_id": "139",
+   "team": "Saint Louis Billikens",
+   "games": 14,
+   "adj_o": 111.7,
+   "adj_d": 101.3,
+   "adj_em": 10.4,
+   "adj_t": 75.2,
+   "wins": 10,
+   "losses": 4
   },
   {
    "team_id": "25",
@@ -938,26 +949,26 @@
    "losses": 6
   },
   {
+   "team_id": "2006",
+   "team": "Akron Zips",
+   "games": 12,
+   "adj_o": 109.6,
+   "adj_d": 99.6,
+   "adj_em": 10.0,
+   "adj_t": 70.1,
+   "wins": 9,
+   "losses": 3
+  },
+  {
    "team_id": "38",
    "team": "Colorado Buffaloes",
    "games": 13,
    "adj_o": 108.8,
    "adj_d": 98.8,
-   "adj_em": 10.0,
+   "adj_em": 9.9,
    "adj_t": 68.0,
    "wins": 7,
    "losses": 6
-  },
-  {
-   "team_id": "2006",
-   "team": "Akron Zips",
-   "games": 12,
-   "adj_o": 109.6,
-   "adj_d": 99.7,
-   "adj_em": 10.0,
-   "adj_t": 70.1,
-   "wins": 9,
-   "losses": 3
   },
   {
    "team_id": "2579",
@@ -971,26 +982,26 @@
    "losses": 2
   },
   {
-   "team_id": "2751",
-   "team": "Wyoming Cowboys",
-   "games": 14,
-   "adj_o": 108.3,
-   "adj_d": 98.6,
-   "adj_em": 9.8,
-   "adj_t": 64.6,
-   "wins": 10,
-   "losses": 4
-  },
-  {
    "team_id": "58",
    "team": "South Florida Bulls",
    "games": 14,
-   "adj_o": 112.8,
-   "adj_d": 103.2,
-   "adj_em": 9.6,
+   "adj_o": 112.9,
+   "adj_d": 103.3,
+   "adj_em": 9.7,
    "adj_t": 74.1,
    "wins": 9,
    "losses": 5
+  },
+  {
+   "team_id": "2751",
+   "team": "Wyoming Cowboys",
+   "games": 14,
+   "adj_o": 108.1,
+   "adj_d": 98.5,
+   "adj_em": 9.6,
+   "adj_t": 64.6,
+   "wins": 10,
+   "losses": 4
   },
   {
    "team_id": "2541",
@@ -1015,17 +1026,6 @@
    "losses": 2
   },
   {
-   "team_id": "2483",
-   "team": "Oregon Ducks",
-   "games": 13,
-   "adj_o": 113.0,
-   "adj_d": 104.1,
-   "adj_em": 8.9,
-   "adj_t": 69.7,
-   "wins": 8,
-   "losses": 5
-  },
-  {
    "team_id": "2287",
    "team": "Illinois State Redbirds",
    "games": 14,
@@ -1037,15 +1037,15 @@
    "losses": 6
   },
   {
-   "team_id": "2244",
-   "team": "George Mason Patriots",
+   "team_id": "2483",
+   "team": "Oregon Ducks",
    "games": 13,
-   "adj_o": 103.5,
-   "adj_d": 95.1,
-   "adj_em": 8.3,
-   "adj_t": 65.5,
-   "wins": 11,
-   "losses": 2
+   "adj_o": 113.0,
+   "adj_d": 104.1,
+   "adj_em": 8.9,
+   "adj_t": 69.7,
+   "wins": 8,
+   "losses": 5
   },
   {
    "team_id": "350",
@@ -1053,7 +1053,7 @@
    "games": 13,
    "adj_o": 110.3,
    "adj_d": 101.9,
-   "adj_em": 8.3,
+   "adj_em": 8.4,
    "adj_t": 72.1,
    "wins": 12,
    "losses": 1
@@ -1096,7 +1096,7 @@
    "team": "Portland State Vikings",
    "games": 14,
    "adj_o": 104.8,
-   "adj_d": 97.1,
+   "adj_d": 97.0,
    "adj_em": 7.8,
    "adj_t": 74.8,
    "wins": 9,
@@ -1151,8 +1151,8 @@
    "team": "Liberty Flames",
    "games": 14,
    "adj_o": 113.8,
-   "adj_d": 106.6,
-   "adj_em": 7.2,
+   "adj_d": 106.5,
+   "adj_em": 7.3,
    "adj_t": 65.0,
    "wins": 10,
    "losses": 4
@@ -1172,7 +1172,7 @@
    "team_id": "2603",
    "team": "Saint Joseph's Hawks",
    "games": 13,
-   "adj_o": 99.3,
+   "adj_o": 99.4,
    "adj_d": 92.8,
    "adj_em": 6.5,
    "adj_t": 73.8,
@@ -1183,7 +1183,7 @@
    "team_id": "338",
    "team": "Kennesaw State Owls",
    "games": 13,
-   "adj_o": 101.9,
+   "adj_o": 101.8,
    "adj_d": 95.4,
    "adj_em": 6.4,
    "adj_t": 78.1,
@@ -1213,17 +1213,6 @@
    "losses": 5
   },
   {
-   "team_id": "24",
-   "team": "Stanford Cardinal",
-   "games": 14,
-   "adj_o": 101.8,
-   "adj_d": 95.7,
-   "adj_em": 6.1,
-   "adj_t": 64.1,
-   "wins": 10,
-   "losses": 4
-  },
-  {
    "team_id": "193",
    "team": "Miami (OH) RedHawks",
    "games": 12,
@@ -1233,6 +1222,17 @@
    "adj_t": 72.8,
    "wins": 10,
    "losses": 2
+  },
+  {
+   "team_id": "24",
+   "team": "Stanford Cardinal",
+   "games": 14,
+   "adj_o": 101.8,
+   "adj_d": 95.8,
+   "adj_em": 6.0,
+   "adj_t": 64.1,
+   "wins": 10,
+   "losses": 4
   },
   {
    "team_id": "2110",
@@ -1255,17 +1255,6 @@
    "adj_t": 68.0,
    "wins": 8,
    "losses": 5
-  },
-  {
-   "team_id": "2534",
-   "team": "Sam Houston Bearkats",
-   "games": 13,
-   "adj_o": 103.7,
-   "adj_d": 98.2,
-   "adj_em": 5.4,
-   "adj_t": 74.1,
-   "wins": 7,
-   "losses": 6
   },
   {
    "team_id": "46",
@@ -1367,6 +1356,17 @@
    "losses": 4
   },
   {
+   "team_id": "231",
+   "team": "Furman Paladins",
+   "games": 15,
+   "adj_o": 108.4,
+   "adj_d": 104.1,
+   "adj_em": 4.3,
+   "adj_t": 71.6,
+   "wins": 12,
+   "losses": 3
+  },
+  {
    "team_id": "213",
    "team": "Penn State Nittany Lions",
    "games": 14,
@@ -1378,23 +1378,12 @@
    "losses": 5
   },
   {
-   "team_id": "231",
-   "team": "Furman Paladins",
-   "games": 15,
-   "adj_o": 108.3,
-   "adj_d": 104.1,
-   "adj_em": 4.3,
-   "adj_t": 71.6,
-   "wins": 12,
-   "losses": 3
-  },
-  {
    "team_id": "36",
    "team": "Colorado State Rams",
    "games": 14,
    "adj_o": 109.0,
-   "adj_d": 104.7,
-   "adj_em": 4.3,
+   "adj_d": 104.8,
+   "adj_em": 4.2,
    "adj_t": 70.0,
    "wins": 9,
    "losses": 5
@@ -1411,6 +1400,17 @@
    "losses": 4
   },
   {
+   "team_id": "2199",
+   "team": "Eastern Michigan Eagles",
+   "games": 13,
+   "adj_o": 99.4,
+   "adj_d": 95.3,
+   "adj_em": 4.2,
+   "adj_t": 66.0,
+   "wins": 8,
+   "losses": 5
+  },
+  {
    "team_id": "2032",
    "team": "Arkansas State Red Wolves",
    "games": 14,
@@ -1422,26 +1422,37 @@
    "losses": 3
   },
   {
-   "team_id": "2199",
-   "team": "Eastern Michigan Eagles",
-   "games": 13,
-   "adj_o": 99.4,
-   "adj_d": 95.2,
-   "adj_em": 4.1,
-   "adj_t": 65.9,
+   "team_id": "2534",
+   "team": "Sam Houston Bearkats",
+   "games": 14,
+   "adj_o": 103.6,
+   "adj_d": 99.5,
+   "adj_em": 4.0,
+   "adj_t": 74.3,
    "wins": 8,
-   "losses": 5
+   "losses": 6
   },
   {
    "team_id": "48",
    "team": "Delaware Blue Hens",
    "games": 13,
-   "adj_o": 102.4,
+   "adj_o": 102.3,
    "adj_d": 98.3,
    "adj_em": 4.0,
-   "adj_t": 69.2,
+   "adj_t": 69.1,
    "wins": 8,
    "losses": 5
+  },
+  {
+   "team_id": "295",
+   "team": "Old Dominion Monarchs",
+   "games": 14,
+   "adj_o": 105.2,
+   "adj_d": 101.3,
+   "adj_em": 3.9,
+   "adj_t": 63.5,
+   "wins": 10,
+   "losses": 4
   },
   {
    "team_id": "257",
@@ -1460,20 +1471,9 @@
    "games": 13,
    "adj_o": 102.7,
    "adj_d": 99.0,
-   "adj_em": 3.7,
+   "adj_em": 3.8,
    "adj_t": 74.5,
    "wins": 9,
-   "losses": 4
-  },
-  {
-   "team_id": "295",
-   "team": "Old Dominion Monarchs",
-   "games": 14,
-   "adj_o": 105.0,
-   "adj_d": 101.3,
-   "adj_em": 3.7,
-   "adj_t": 63.5,
-   "wins": 10,
    "losses": 4
   },
   {
@@ -1499,6 +1499,28 @@
    "losses": 2
   },
   {
+   "team_id": "2230",
+   "team": "Fordham Rams",
+   "games": 14,
+   "adj_o": 103.5,
+   "adj_d": 100.0,
+   "adj_em": 3.5,
+   "adj_t": 67.8,
+   "wins": 12,
+   "losses": 2
+  },
+  {
+   "team_id": "2459",
+   "team": "Northern Illinois Huskies",
+   "games": 14,
+   "adj_o": 109.2,
+   "adj_d": 105.7,
+   "adj_em": 3.5,
+   "adj_t": 63.0,
+   "wins": 9,
+   "losses": 5
+  },
+  {
    "team_id": "2900",
    "team": "St. Thomas Tommies",
    "games": 17,
@@ -1510,35 +1532,24 @@
    "losses": 8
   },
   {
-   "team_id": "2230",
-   "team": "Fordham Rams",
-   "games": 14,
-   "adj_o": 103.5,
-   "adj_d": 100.0,
-   "adj_em": 3.4,
-   "adj_t": 67.8,
-   "wins": 12,
-   "losses": 2
-  },
-  {
-   "team_id": "2459",
-   "team": "Northern Illinois Huskies",
-   "games": 14,
-   "adj_o": 109.2,
-   "adj_d": 105.8,
-   "adj_em": 3.4,
-   "adj_t": 63.0,
-   "wins": 9,
-   "losses": 5
-  },
-  {
    "team_id": "179",
    "team": "St. Bonaventure Bonnies",
    "games": 13,
    "adj_o": 105.7,
    "adj_d": 102.4,
    "adj_em": 3.3,
-   "adj_t": 65.6,
+   "adj_t": 65.7,
+   "wins": 9,
+   "losses": 4
+  },
+  {
+   "team_id": "2711",
+   "team": "Western Michigan Broncos",
+   "games": 13,
+   "adj_o": 102.4,
+   "adj_d": 99.4,
+   "adj_em": 3.0,
+   "adj_t": 68.9,
    "wins": 9,
    "losses": 4
   },
@@ -1554,23 +1565,12 @@
    "losses": 6
   },
   {
-   "team_id": "2711",
-   "team": "Western Michigan Broncos",
-   "games": 13,
-   "adj_o": 102.4,
-   "adj_d": 99.4,
-   "adj_em": 3.0,
-   "adj_t": 68.9,
-   "wins": 9,
-   "losses": 4
-  },
-  {
    "team_id": "2057",
    "team": "Belmont Bruins",
    "games": 14,
-   "adj_o": 102.1,
+   "adj_o": 102.2,
    "adj_d": 99.3,
-   "adj_em": 2.8,
+   "adj_em": 2.9,
    "adj_t": 65.9,
    "wins": 9,
    "losses": 5
@@ -1601,9 +1601,9 @@
    "team_id": "2492",
    "team": "Pepperdine Waves",
    "games": 15,
-   "adj_o": 107.4,
+   "adj_o": 107.3,
    "adj_d": 104.7,
-   "adj_em": 2.7,
+   "adj_em": 2.6,
    "adj_t": 67.7,
    "wins": 11,
    "losses": 4
@@ -1636,7 +1636,7 @@
    "games": 13,
    "adj_o": 105.8,
    "adj_d": 103.7,
-   "adj_em": 2.2,
+   "adj_em": 2.1,
    "adj_t": 78.1,
    "wins": 7,
    "losses": 6
@@ -1679,11 +1679,22 @@
    "team": "Marshall Thundering Herd",
    "games": 14,
    "adj_o": 101.9,
-   "adj_d": 100.1,
+   "adj_d": 100.0,
    "adj_em": 1.8,
-   "adj_t": 76.0,
+   "adj_t": 75.9,
    "wins": 8,
    "losses": 6
+  },
+  {
+   "team_id": "227",
+   "team": "Rhode Island Rams",
+   "games": 13,
+   "adj_o": 105.2,
+   "adj_d": 103.7,
+   "adj_em": 1.6,
+   "adj_t": 66.3,
+   "wins": 11,
+   "losses": 2
   },
   {
    "team_id": "2561",
@@ -1695,17 +1706,6 @@
    "adj_t": 82.0,
    "wins": 10,
    "losses": 4
-  },
-  {
-   "team_id": "227",
-   "team": "Rhode Island Rams",
-   "games": 13,
-   "adj_o": 105.2,
-   "adj_d": 103.7,
-   "adj_em": 1.5,
-   "adj_t": 66.3,
-   "wins": 11,
-   "losses": 2
   },
   {
    "team_id": "2571",
@@ -1723,7 +1723,7 @@
    "team": "Texas A&M-Corpus Christi Islanders",
    "games": 13,
    "adj_o": 100.2,
-   "adj_d": 98.6,
+   "adj_d": 98.7,
    "adj_em": 1.5,
    "adj_t": 70.3,
    "wins": 7,
@@ -1741,17 +1741,6 @@
    "losses": 6
   },
   {
-   "team_id": "2729",
-   "team": "William & Mary Tribe",
-   "games": 14,
-   "adj_o": 105.4,
-   "adj_d": 104.1,
-   "adj_em": 1.3,
-   "adj_t": 78.3,
-   "wins": 9,
-   "losses": 5
-  },
-  {
    "team_id": "195",
    "team": "Ohio Bobcats",
    "games": 12,
@@ -1763,15 +1752,15 @@
    "losses": 3
   },
   {
-   "team_id": "219",
-   "team": "Pennsylvania Quakers",
+   "team_id": "2729",
+   "team": "William & Mary Tribe",
    "games": 14,
-   "adj_o": 104.2,
-   "adj_d": 103.2,
-   "adj_em": 1.1,
-   "adj_t": 73.7,
-   "wins": 10,
-   "losses": 4
+   "adj_o": 105.4,
+   "adj_d": 104.1,
+   "adj_em": 1.3,
+   "adj_t": 78.3,
+   "wins": 9,
+   "losses": 5
   },
   {
    "team_id": "232",
@@ -1789,20 +1778,20 @@
    "team": "San Francisco Dons",
    "games": 15,
    "adj_o": 99.1,
-   "adj_d": 98.0,
+   "adj_d": 98.1,
    "adj_em": 1.1,
    "adj_t": 66.5,
    "wins": 9,
    "losses": 6
   },
   {
-   "team_id": "301",
-   "team": "San Diego Toreros",
+   "team_id": "219",
+   "team": "Pennsylvania Quakers",
    "games": 14,
-   "adj_o": 103.5,
-   "adj_d": 102.6,
-   "adj_em": 1.0,
-   "adj_t": 67.1,
+   "adj_o": 104.2,
+   "adj_d": 103.2,
+   "adj_em": 1.1,
+   "adj_t": 73.7,
    "wins": 10,
    "losses": 4
   },
@@ -1818,26 +1807,15 @@
    "losses": 6
   },
   {
-   "team_id": "171",
-   "team": "Columbia Lions",
-   "games": 13,
-   "adj_o": 104.5,
-   "adj_d": 103.6,
-   "adj_em": 0.9,
-   "adj_t": 68.6,
-   "wins": 9,
-   "losses": 4
-  },
-  {
-   "team_id": "2142",
-   "team": "Colgate Raiders",
+   "team_id": "301",
+   "team": "San Diego Toreros",
    "games": 14,
-   "adj_o": 102.9,
-   "adj_d": 102.0,
-   "adj_em": 0.9,
-   "adj_t": 64.6,
-   "wins": 7,
-   "losses": 7
+   "adj_o": 103.5,
+   "adj_d": 102.6,
+   "adj_em": 1.0,
+   "adj_t": 67.1,
+   "wins": 10,
+   "losses": 4
   },
   {
    "team_id": "2717",
@@ -1851,12 +1829,34 @@
    "losses": 7
   },
   {
+   "team_id": "2142",
+   "team": "Colgate Raiders",
+   "games": 14,
+   "adj_o": 102.9,
+   "adj_d": 102.0,
+   "adj_em": 0.9,
+   "adj_t": 64.6,
+   "wins": 7,
+   "losses": 7
+  },
+  {
+   "team_id": "171",
+   "team": "Columbia Lions",
+   "games": 13,
+   "adj_o": 104.5,
+   "adj_d": 103.6,
+   "adj_em": 0.9,
+   "adj_t": 68.6,
+   "wins": 9,
+   "losses": 4
+  },
+  {
    "team_id": "2097",
    "team": "Campbell Fighting Camels",
    "games": 13,
    "adj_o": 108.7,
    "adj_d": 107.9,
-   "adj_em": 0.7,
+   "adj_em": 0.8,
    "adj_t": 67.5,
    "wins": 6,
    "losses": 7
@@ -1865,9 +1865,9 @@
    "team_id": "119",
    "team": "Towson Tigers",
    "games": 13,
-   "adj_o": 95.9,
+   "adj_o": 96.1,
    "adj_d": 95.4,
-   "adj_em": 0.5,
+   "adj_em": 0.7,
    "adj_t": 66.2,
    "wins": 7,
    "losses": 6
@@ -1901,7 +1901,7 @@
    "adj_o": 100.3,
    "adj_d": 100.1,
    "adj_em": 0.2,
-   "adj_t": 71.0,
+   "adj_t": 71.1,
    "wins": 2,
    "losses": 11
   },
@@ -1939,6 +1939,28 @@
    "losses": 8
   },
   {
+   "team_id": "166",
+   "team": "New Mexico State Aggies",
+   "games": 13,
+   "adj_o": 98.4,
+   "adj_d": 99.4,
+   "adj_em": -0.9,
+   "adj_t": 69.9,
+   "wins": 5,
+   "losses": 8
+  },
+  {
+   "team_id": "189",
+   "team": "Bowling Green Falcons",
+   "games": 12,
+   "adj_o": 106.1,
+   "adj_d": 107.1,
+   "adj_em": -0.9,
+   "adj_t": 69.7,
+   "wins": 6,
+   "losses": 6
+  },
+  {
    "team_id": "2511",
    "team": "Queens University Royals",
    "games": 16,
@@ -1947,17 +1969,6 @@
    "adj_em": -0.9,
    "adj_t": 74.8,
    "wins": 8,
-   "losses": 8
-  },
-  {
-   "team_id": "166",
-   "team": "New Mexico State Aggies",
-   "games": 13,
-   "adj_o": 98.4,
-   "adj_d": 99.3,
-   "adj_em": -0.9,
-   "adj_t": 69.9,
-   "wins": 5,
    "losses": 8
   },
   {
@@ -1972,23 +1983,12 @@
    "losses": 8
   },
   {
-   "team_id": "189",
-   "team": "Bowling Green Falcons",
-   "games": 12,
-   "adj_o": 106.1,
-   "adj_d": 107.1,
-   "adj_em": -1.0,
-   "adj_t": 69.7,
-   "wins": 6,
-   "losses": 6
-  },
-  {
    "team_id": "2084",
    "team": "Buffalo Bulls",
    "games": 13,
    "adj_o": 101.0,
    "adj_d": 102.2,
-   "adj_em": -1.2,
+   "adj_em": -1.1,
    "adj_t": 67.6,
    "wins": 5,
    "losses": 8
@@ -2002,6 +2002,17 @@
    "adj_em": -1.3,
    "adj_t": 67.9,
    "wins": 9,
+   "losses": 5
+  },
+  {
+   "team_id": "172",
+   "team": "Cornell Big Red",
+   "games": 13,
+   "adj_o": 104.5,
+   "adj_d": 105.8,
+   "adj_em": -1.3,
+   "adj_t": 76.2,
+   "wins": 8,
    "losses": 5
   },
   {
@@ -2027,15 +2038,15 @@
    "losses": 6
   },
   {
-   "team_id": "172",
-   "team": "Cornell Big Red",
-   "games": 13,
-   "adj_o": 104.5,
-   "adj_d": 105.9,
-   "adj_em": -1.4,
-   "adj_t": 76.2,
+   "team_id": "2638",
+   "team": "UTEP Miners",
+   "games": 12,
+   "adj_o": 101.4,
+   "adj_d": 102.9,
+   "adj_em": -1.6,
+   "adj_t": 65.2,
    "wins": 8,
-   "losses": 5
+   "losses": 4
   },
   {
    "team_id": "2181",
@@ -2049,23 +2060,12 @@
    "losses": 6
   },
   {
-   "team_id": "2638",
-   "team": "UTEP Miners",
-   "games": 12,
-   "adj_o": 101.4,
-   "adj_d": 102.9,
-   "adj_em": -1.6,
-   "adj_t": 65.1,
-   "wins": 8,
-   "losses": 4
-  },
-  {
    "team_id": "2934",
    "team": "Cal State Bakersfield Roadrunners",
    "games": 12,
    "adj_o": 98.3,
    "adj_d": 100.0,
-   "adj_em": -1.7,
+   "adj_em": -1.8,
    "adj_t": 76.4,
    "wins": 7,
    "losses": 5
@@ -2096,9 +2096,9 @@
    "team_id": "242",
    "team": "Rice Owls",
    "games": 13,
-   "adj_o": 103.1,
+   "adj_o": 102.9,
    "adj_d": 105.1,
-   "adj_em": -2.0,
+   "adj_em": -2.1,
    "adj_t": 70.5,
    "wins": 9,
    "losses": 4
@@ -2119,22 +2119,11 @@
    "team": "Utah Valley Wolverines",
    "games": 12,
    "adj_o": 97.2,
-   "adj_d": 99.4,
+   "adj_d": 99.5,
    "adj_em": -2.3,
    "adj_t": 75.7,
    "wins": 7,
    "losses": 5
-  },
-  {
-   "team_id": "265",
-   "team": "Washington State Cougars",
-   "games": 15,
-   "adj_o": 102.5,
-   "adj_d": 104.8,
-   "adj_em": -2.3,
-   "adj_t": 67.7,
-   "wins": 6,
-   "losses": 9
   },
   {
    "team_id": "2535",
@@ -2159,15 +2148,15 @@
    "losses": 5
   },
   {
-   "team_id": "2466",
-   "team": "Northwestern State Demons",
-   "games": 13,
-   "adj_o": 98.1,
-   "adj_d": 100.6,
+   "team_id": "265",
+   "team": "Washington State Cougars",
+   "games": 15,
+   "adj_o": 102.4,
+   "adj_d": 104.8,
    "adj_em": -2.5,
-   "adj_t": 64.3,
+   "adj_t": 67.7,
    "wins": 6,
-   "losses": 7
+   "losses": 9
   },
   {
    "team_id": "159",
@@ -2181,12 +2170,23 @@
    "losses": 6
   },
   {
+   "team_id": "2466",
+   "team": "Northwestern State Demons",
+   "games": 13,
+   "adj_o": 98.1,
+   "adj_d": 100.6,
+   "adj_em": -2.5,
+   "adj_t": 64.4,
+   "wins": 6,
+   "losses": 7
+  },
+  {
    "team_id": "2172",
    "team": "Denver Pioneers",
    "games": 15,
-   "adj_o": 104.0,
+   "adj_o": 103.9,
    "adj_d": 106.7,
-   "adj_em": -2.7,
+   "adj_em": -2.8,
    "adj_t": 63.1,
    "wins": 6,
    "losses": 9
@@ -2203,6 +2203,28 @@
    "losses": 7
   },
   {
+   "team_id": "2649",
+   "team": "Toledo Rockets",
+   "games": 12,
+   "adj_o": 100.9,
+   "adj_d": 103.9,
+   "adj_em": -2.9,
+   "adj_t": 71.0,
+   "wins": 6,
+   "losses": 6
+  },
+  {
+   "team_id": "2349",
+   "team": "UMass Lowell River Hawks",
+   "games": 15,
+   "adj_o": 100.0,
+   "adj_d": 102.9,
+   "adj_em": -2.9,
+   "adj_t": 68.6,
+   "wins": 8,
+   "losses": 7
+  },
+  {
    "team_id": "2463",
    "team": "Cal State Northridge Matadors",
    "games": 12,
@@ -2212,17 +2234,6 @@
    "adj_t": 84.4,
    "wins": 7,
    "losses": 5
-  },
-  {
-   "team_id": "2349",
-   "team": "UMass Lowell River Hawks",
-   "games": 15,
-   "adj_o": 100.0,
-   "adj_d": 103.0,
-   "adj_em": -3.0,
-   "adj_t": 68.6,
-   "wins": 8,
-   "losses": 7
   },
   {
    "team_id": "44",
@@ -2236,17 +2247,6 @@
    "losses": 7
   },
   {
-   "team_id": "2649",
-   "team": "Toledo Rockets",
-   "games": 12,
-   "adj_o": 100.9,
-   "adj_d": 103.9,
-   "adj_em": -3.0,
-   "adj_t": 71.0,
-   "wins": 6,
-   "losses": 6
-  },
-  {
    "team_id": "2515",
    "team": "Radford Highlanders",
    "games": 15,
@@ -2255,6 +2255,17 @@
    "adj_em": -3.1,
    "adj_t": 69.3,
    "wins": 7,
+   "losses": 8
+  },
+  {
+   "team_id": "2739",
+   "team": "Green Bay Phoenix",
+   "games": 14,
+   "adj_o": 101.3,
+   "adj_d": 104.4,
+   "adj_em": -3.1,
+   "adj_t": 67.1,
+   "wins": 6,
    "losses": 8
   },
   {
@@ -2269,14 +2280,14 @@
    "losses": 4
   },
   {
-   "team_id": "2739",
-   "team": "Green Bay Phoenix",
-   "games": 14,
-   "adj_o": 101.2,
-   "adj_d": 104.4,
-   "adj_em": -3.2,
-   "adj_t": 67.1,
-   "wins": 6,
+   "team_id": "2565",
+   "team": "SIU Edwardsville Cougars",
+   "games": 15,
+   "adj_o": 92.5,
+   "adj_d": 95.8,
+   "adj_em": -3.3,
+   "adj_t": 67.4,
+   "wins": 7,
    "losses": 8
   },
   {
@@ -2289,17 +2300,6 @@
    "adj_t": 75.5,
    "wins": 8,
    "losses": 6
-  },
-  {
-   "team_id": "2565",
-   "team": "SIU Edwardsville Cougars",
-   "games": 15,
-   "adj_o": 92.2,
-   "adj_d": 95.9,
-   "adj_em": -3.7,
-   "adj_t": 67.5,
-   "wins": 7,
-   "losses": 8
   },
   {
    "team_id": "309",
@@ -2319,7 +2319,7 @@
    "adj_o": 99.7,
    "adj_d": 103.6,
    "adj_em": -3.9,
-   "adj_t": 59.1,
+   "adj_t": 59.2,
    "wins": 5,
    "losses": 8
   },
@@ -2335,26 +2335,26 @@
    "losses": 7
   },
   {
+   "team_id": "2815",
+   "team": "Lindenwood Lions",
+   "games": 14,
+   "adj_o": 95.1,
+   "adj_d": 99.3,
+   "adj_em": -4.1,
+   "adj_t": 75.6,
+   "wins": 5,
+   "losses": 9
+  },
+  {
    "team_id": "2747",
    "team": "Wofford Terriers",
    "games": 15,
    "adj_o": 104.7,
    "adj_d": 108.8,
    "adj_em": -4.1,
-   "adj_t": 68.8,
+   "adj_t": 68.9,
    "wins": 7,
    "losses": 8
-  },
-  {
-   "team_id": "23",
-   "team": "San Jos\u00e9 State Spartans",
-   "games": 13,
-   "adj_o": 103.7,
-   "adj_d": 108.0,
-   "adj_em": -4.2,
-   "adj_t": 67.8,
-   "wins": 8,
-   "losses": 5
   },
   {
    "team_id": "282",
@@ -2368,15 +2368,15 @@
    "losses": 9
   },
   {
-   "team_id": "2815",
-   "team": "Lindenwood Lions",
-   "games": 14,
-   "adj_o": 95.1,
-   "adj_d": 99.3,
+   "team_id": "23",
+   "team": "San Jos\u00e9 State Spartans",
+   "games": 13,
+   "adj_o": 103.8,
+   "adj_d": 108.0,
    "adj_em": -4.2,
-   "adj_t": 75.6,
-   "wins": 5,
-   "losses": 9
+   "adj_t": 67.8,
+   "wins": 8,
+   "losses": 5
   },
   {
    "team_id": "91",
@@ -2385,7 +2385,7 @@
    "adj_o": 103.6,
    "adj_d": 107.9,
    "adj_em": -4.3,
-   "adj_t": 60.7,
+   "adj_t": 60.8,
    "wins": 9,
    "losses": 7
   },
@@ -2415,23 +2415,12 @@
    "team_id": "2344",
    "team": "Longwood Lancers",
    "games": 15,
-   "adj_o": 103.7,
-   "adj_d": 108.6,
-   "adj_em": -4.9,
+   "adj_o": 103.9,
+   "adj_d": 108.5,
+   "adj_em": -4.7,
    "adj_t": 75.2,
    "wins": 8,
    "losses": 7
-  },
-  {
-   "team_id": "2275",
-   "team": "Hofstra Pride",
-   "games": 13,
-   "adj_o": 99.2,
-   "adj_d": 104.3,
-   "adj_em": -5.1,
-   "adj_t": 61.2,
-   "wins": 4,
-   "losses": 9
   },
   {
    "team_id": "2754",
@@ -2439,10 +2428,21 @@
    "games": 14,
    "adj_o": 99.2,
    "adj_d": 104.3,
-   "adj_em": -5.1,
+   "adj_em": -5.0,
    "adj_t": 74.2,
    "wins": 8,
    "losses": 6
+  },
+  {
+   "team_id": "261",
+   "team": "Vermont Catamounts",
+   "games": 15,
+   "adj_o": 106.7,
+   "adj_d": 111.9,
+   "adj_em": -5.1,
+   "adj_t": 60.3,
+   "wins": 5,
+   "losses": 10
   },
   {
    "team_id": "233",
@@ -2456,37 +2456,15 @@
    "losses": 8
   },
   {
-   "team_id": "2351",
-   "team": "Loyola Marymount Lions",
-   "games": 15,
-   "adj_o": 97.5,
-   "adj_d": 102.7,
-   "adj_em": -5.2,
-   "adj_t": 69.1,
-   "wins": 7,
-   "losses": 8
-  },
-  {
-   "team_id": "261",
-   "team": "Vermont Catamounts",
-   "games": 15,
-   "adj_o": 106.7,
-   "adj_d": 111.9,
-   "adj_em": -5.2,
-   "adj_t": 60.3,
-   "wins": 5,
-   "losses": 10
-  },
-  {
-   "team_id": "149",
-   "team": "Montana Grizzlies",
+   "team_id": "2275",
+   "team": "Hofstra Pride",
    "games": 13,
-   "adj_o": 94.9,
-   "adj_d": 100.1,
-   "adj_em": -5.2,
-   "adj_t": 64.8,
-   "wins": 6,
-   "losses": 7
+   "adj_o": 99.2,
+   "adj_d": 104.3,
+   "adj_em": -5.1,
+   "adj_t": 61.2,
+   "wins": 4,
+   "losses": 9
   },
   {
    "team_id": "111",
@@ -2498,6 +2476,39 @@
    "adj_t": 72.4,
    "wins": 5,
    "losses": 9
+  },
+  {
+   "team_id": "2351",
+   "team": "Loyola Marymount Lions",
+   "games": 15,
+   "adj_o": 97.5,
+   "adj_d": 102.7,
+   "adj_em": -5.2,
+   "adj_t": 69.1,
+   "wins": 7,
+   "losses": 8
+  },
+  {
+   "team_id": "149",
+   "team": "Montana Grizzlies",
+   "games": 13,
+   "adj_o": 94.9,
+   "adj_d": 100.1,
+   "adj_em": -5.2,
+   "adj_t": 64.9,
+   "wins": 6,
+   "losses": 7
+  },
+  {
+   "team_id": "85",
+   "team": "IU Indianapolis Jaguars",
+   "games": 14,
+   "adj_o": 103.1,
+   "adj_d": 108.4,
+   "adj_em": -5.3,
+   "adj_t": 77.0,
+   "wins": 8,
+   "losses": 6
   },
   {
    "team_id": "2655",
@@ -2520,28 +2531,6 @@
    "adj_t": 71.5,
    "wins": 7,
    "losses": 6
-  },
-  {
-   "team_id": "85",
-   "team": "IU Indianapolis Jaguars",
-   "games": 14,
-   "adj_o": 103.1,
-   "adj_d": 108.4,
-   "adj_em": -5.3,
-   "adj_t": 77.0,
-   "wins": 8,
-   "losses": 6
-  },
-  {
-   "team_id": "2184",
-   "team": "Duquesne Dukes",
-   "games": 13,
-   "adj_o": 102.2,
-   "adj_d": 107.6,
-   "adj_em": -5.4,
-   "adj_t": 64.1,
-   "wins": 8,
-   "losses": 5
   },
   {
    "team_id": "302",
@@ -2569,12 +2558,23 @@
    "team_id": "27",
    "team": "UC Riverside Highlanders",
    "games": 12,
-   "adj_o": 94.4,
+   "adj_o": 94.5,
    "adj_d": 100.0,
    "adj_em": -5.5,
    "adj_t": 75.8,
    "wins": 4,
    "losses": 8
+  },
+  {
+   "team_id": "2755",
+   "team": "Grambling Tigers",
+   "games": 13,
+   "adj_o": 97.3,
+   "adj_d": 103.0,
+   "adj_em": -5.6,
+   "adj_t": 72.8,
+   "wins": 7,
+   "losses": 6
   },
   {
    "team_id": "324",
@@ -2588,15 +2588,15 @@
    "losses": 7
   },
   {
-   "team_id": "2755",
-   "team": "Grambling Tigers",
-   "games": 13,
-   "adj_o": 97.3,
-   "adj_d": 103.0,
-   "adj_em": -5.7,
-   "adj_t": 72.8,
+   "team_id": "5",
+   "team": "UAB Blazers",
+   "games": 14,
+   "adj_o": 102.2,
+   "adj_d": 108.0,
+   "adj_em": -5.8,
+   "adj_t": 69.2,
    "wins": 7,
-   "losses": 6
+   "losses": 7
   },
   {
    "team_id": "2464",
@@ -2610,28 +2610,6 @@
    "losses": 8
   },
   {
-   "team_id": "5",
-   "team": "UAB Blazers",
-   "games": 14,
-   "adj_o": 102.2,
-   "adj_d": 108.0,
-   "adj_em": -5.8,
-   "adj_t": 69.2,
-   "wins": 7,
-   "losses": 7
-  },
-  {
-   "team_id": "339",
-   "team": "Evansville Purple Aces",
-   "games": 13,
-   "adj_o": 101.2,
-   "adj_d": 107.2,
-   "adj_em": -6.0,
-   "adj_t": 70.3,
-   "wins": 7,
-   "losses": 6
-  },
-  {
    "team_id": "2460",
    "team": "Northern Iowa Panthers",
    "games": 14,
@@ -2643,15 +2621,15 @@
    "losses": 8
   },
   {
-   "team_id": "2501",
-   "team": "Portland Pilots",
-   "games": 15,
-   "adj_o": 97.7,
-   "adj_d": 103.9,
-   "adj_em": -6.2,
-   "adj_t": 77.9,
+   "team_id": "339",
+   "team": "Evansville Purple Aces",
+   "games": 13,
+   "adj_o": 101.2,
+   "adj_d": 107.1,
+   "adj_em": -6.0,
+   "adj_t": 70.3,
    "wins": 7,
-   "losses": 8
+   "losses": 6
   },
   {
    "team_id": "314",
@@ -2662,6 +2640,17 @@
    "adj_em": -6.2,
    "adj_t": 67.0,
    "wins": 6,
+   "losses": 8
+  },
+  {
+   "team_id": "2501",
+   "team": "Portland Pilots",
+   "games": 15,
+   "adj_o": 97.6,
+   "adj_d": 103.9,
+   "adj_em": -6.3,
+   "adj_t": 77.9,
+   "wins": 7,
    "losses": 8
   },
   {
@@ -2685,6 +2674,17 @@
    "adj_t": 73.9,
    "wins": 7,
    "losses": 7
+  },
+  {
+   "team_id": "2184",
+   "team": "Duquesne Dukes",
+   "games": 14,
+   "adj_o": 102.5,
+   "adj_d": 108.9,
+   "adj_em": -6.4,
+   "adj_t": 64.7,
+   "wins": 9,
+   "losses": 5
   },
   {
    "team_id": "13",
@@ -2714,8 +2714,8 @@
    "games": 15,
    "adj_o": 99.7,
    "adj_d": 106.6,
-   "adj_em": -6.9,
-   "adj_t": 73.6,
+   "adj_em": -6.8,
+   "adj_t": 73.7,
    "wins": 7,
    "losses": 8
   },
@@ -2764,36 +2764,25 @@
    "losses": 6
   },
   {
-   "team_id": "254",
-   "team": "Utah Utes",
-   "games": 13,
-   "adj_o": 98.0,
-   "adj_d": 105.4,
-   "adj_em": -7.5,
-   "adj_t": 65.9,
-   "wins": 7,
-   "losses": 6
-  },
-  {
    "team_id": "2182",
    "team": "Drexel Dragons",
    "games": 13,
    "adj_o": 96.6,
-   "adj_d": 104.1,
-   "adj_em": -7.5,
+   "adj_d": 104.0,
+   "adj_em": -7.4,
    "adj_t": 65.9,
    "wins": 7,
    "losses": 6
   },
   {
-   "team_id": "2454",
-   "team": "North Florida Ospreys",
-   "games": 15,
-   "adj_o": 97.8,
+   "team_id": "254",
+   "team": "Utah Utes",
+   "games": 13,
+   "adj_o": 97.9,
    "adj_d": 105.4,
    "adj_em": -7.6,
-   "adj_t": 81.3,
-   "wins": 9,
+   "adj_t": 65.9,
+   "wins": 7,
    "losses": 6
   },
   {
@@ -2808,15 +2797,15 @@
    "losses": 8
   },
   {
-   "team_id": "2031",
-   "team": "Little Rock Trojans",
-   "games": 14,
-   "adj_o": 101.9,
-   "adj_d": 109.6,
-   "adj_em": -7.7,
-   "adj_t": 70.6,
-   "wins": 5,
-   "losses": 9
+   "team_id": "2454",
+   "team": "North Florida Ospreys",
+   "games": 15,
+   "adj_o": 97.8,
+   "adj_d": 105.4,
+   "adj_em": -7.6,
+   "adj_t": 81.3,
+   "wins": 9,
+   "losses": 6
   },
   {
    "team_id": "2627",
@@ -2830,15 +2819,26 @@
    "losses": 5
   },
   {
-   "team_id": "94",
-   "team": "Northern Kentucky Norse",
+   "team_id": "2031",
+   "team": "Little Rock Trojans",
    "games": 14,
-   "adj_o": 96.3,
-   "adj_d": 104.1,
+   "adj_o": 101.9,
+   "adj_d": 109.6,
+   "adj_em": -7.7,
+   "adj_t": 70.6,
+   "wins": 5,
+   "losses": 9
+  },
+  {
+   "team_id": "278",
+   "team": "Fresno State Bulldogs",
+   "games": 14,
+   "adj_o": 101.7,
+   "adj_d": 109.5,
    "adj_em": -7.8,
-   "adj_t": 74.5,
-   "wins": 8,
-   "losses": 6
+   "adj_t": 69.2,
+   "wins": 9,
+   "losses": 5
   },
   {
    "team_id": "161",
@@ -2852,15 +2852,15 @@
    "losses": 6
   },
   {
-   "team_id": "278",
-   "team": "Fresno State Bulldogs",
+   "team_id": "94",
+   "team": "Northern Kentucky Norse",
    "games": 14,
-   "adj_o": 101.7,
-   "adj_d": 109.6,
-   "adj_em": -7.8,
-   "adj_t": 69.2,
-   "wins": 9,
-   "losses": 5
+   "adj_o": 96.3,
+   "adj_d": 104.2,
+   "adj_em": -7.9,
+   "adj_t": 74.4,
+   "wins": 8,
+   "losses": 6
   },
   {
    "team_id": "294",
@@ -2868,7 +2868,7 @@
    "games": 14,
    "adj_o": 98.5,
    "adj_d": 106.5,
-   "adj_em": -8.0,
+   "adj_em": -7.9,
    "adj_t": 67.8,
    "wins": 4,
    "losses": 10
@@ -2890,20 +2890,9 @@
    "games": 14,
    "adj_o": 95.8,
    "adj_d": 103.9,
-   "adj_em": -8.2,
-   "adj_t": 69.2,
+   "adj_em": -8.1,
+   "adj_t": 69.3,
    "wins": 6,
-   "losses": 8
-  },
-  {
-   "team_id": "2046",
-   "team": "Austin Peay Governors",
-   "games": 13,
-   "adj_o": 93.6,
-   "adj_d": 102.1,
-   "adj_em": -8.5,
-   "adj_t": 76.0,
-   "wins": 5,
    "losses": 8
   },
   {
@@ -2918,15 +2907,15 @@
    "losses": 10
   },
   {
-   "team_id": "88",
-   "team": "Southern Indiana Screaming Eagles",
-   "games": 14,
-   "adj_o": 96.4,
-   "adj_d": 104.9,
-   "adj_em": -8.6,
-   "adj_t": 71.5,
+   "team_id": "2046",
+   "team": "Austin Peay Governors",
+   "games": 13,
+   "adj_o": 93.6,
+   "adj_d": 102.1,
+   "adj_em": -8.5,
+   "adj_t": 76.0,
    "wins": 5,
-   "losses": 9
+   "losses": 8
   },
   {
    "team_id": "151",
@@ -2940,12 +2929,23 @@
    "losses": 8
   },
   {
+   "team_id": "88",
+   "team": "Southern Indiana Screaming Eagles",
+   "games": 14,
+   "adj_o": 96.4,
+   "adj_d": 104.9,
+   "adj_em": -8.6,
+   "adj_t": 71.5,
+   "wins": 5,
+   "losses": 9
+  },
+  {
    "team_id": "2329",
    "team": "Lehigh Mountain Hawks",
    "games": 13,
    "adj_o": 95.8,
-   "adj_d": 104.5,
-   "adj_em": -8.7,
+   "adj_d": 104.6,
+   "adj_em": -8.8,
    "adj_t": 72.1,
    "wins": 6,
    "losses": 7
@@ -2962,6 +2962,17 @@
    "losses": 8
   },
   {
+   "team_id": "71",
+   "team": "Bradley Braves",
+   "games": 13,
+   "adj_o": 92.9,
+   "adj_d": 101.7,
+   "adj_em": -8.8,
+   "adj_t": 64.4,
+   "wins": 4,
+   "losses": 9
+  },
+  {
    "team_id": "2430",
    "team": "UNC Greensboro Spartans",
    "games": 14,
@@ -2970,17 +2981,6 @@
    "adj_em": -8.9,
    "adj_t": 68.6,
    "wins": 5,
-   "losses": 9
-  },
-  {
-   "team_id": "71",
-   "team": "Bradley Braves",
-   "games": 13,
-   "adj_o": 92.8,
-   "adj_d": 101.7,
-   "adj_em": -9.0,
-   "adj_t": 64.4,
-   "wins": 4,
    "losses": 9
   },
   {
@@ -2995,6 +2995,17 @@
    "losses": 8
   },
   {
+   "team_id": "140",
+   "team": "Kansas City Roos",
+   "games": 16,
+   "adj_o": 100.1,
+   "adj_d": 109.2,
+   "adj_em": -9.1,
+   "adj_t": 69.3,
+   "wins": 9,
+   "losses": 7
+  },
+  {
    "team_id": "2572",
    "team": "Southern Miss Golden Eagles",
    "games": 15,
@@ -3006,15 +3017,15 @@
    "losses": 9
   },
   {
-   "team_id": "140",
-   "team": "Kansas City Roos",
-   "games": 16,
-   "adj_o": 100.0,
-   "adj_d": 109.2,
+   "team_id": "2678",
+   "team": "VMI Keydets",
+   "games": 14,
+   "adj_o": 94.9,
+   "adj_d": 104.2,
    "adj_em": -9.2,
-   "adj_t": 69.3,
-   "wins": 9,
-   "losses": 7
+   "adj_t": 71.4,
+   "wins": 8,
+   "losses": 6
   },
   {
    "team_id": "331",
@@ -3026,17 +3037,6 @@
    "adj_t": 73.9,
    "wins": 5,
    "losses": 9
-  },
-  {
-   "team_id": "2678",
-   "team": "VMI Keydets",
-   "games": 14,
-   "adj_o": 94.9,
-   "adj_d": 104.2,
-   "adj_em": -9.3,
-   "adj_t": 71.4,
-   "wins": 8,
-   "losses": 6
   },
   {
    "team_id": "2698",
@@ -3094,6 +3094,28 @@
    "losses": 8
   },
   {
+   "team_id": "2217",
+   "team": "Fairfield Stags",
+   "games": 13,
+   "adj_o": 96.0,
+   "adj_d": 105.8,
+   "adj_em": -9.8,
+   "adj_t": 67.4,
+   "wins": 9,
+   "losses": 4
+  },
+  {
+   "team_id": "2198",
+   "team": "Eastern Kentucky Colonels",
+   "games": 14,
+   "adj_o": 97.7,
+   "adj_d": 107.6,
+   "adj_em": -9.8,
+   "adj_t": 75.7,
+   "wins": 6,
+   "losses": 8
+  },
+  {
    "team_id": "16",
    "team": "Sacramento State Hornets",
    "games": 11,
@@ -3105,15 +3127,15 @@
    "losses": 8
   },
   {
-   "team_id": "2217",
-   "team": "Fairfield Stags",
-   "games": 13,
-   "adj_o": 95.9,
-   "adj_d": 105.8,
+   "team_id": "56",
+   "team": "Stetson Hatters",
+   "games": 14,
+   "adj_o": 100.6,
+   "adj_d": 110.6,
    "adj_em": -9.9,
-   "adj_t": 67.3,
-   "wins": 9,
-   "losses": 4
+   "adj_t": 69.9,
+   "wins": 4,
+   "losses": 10
   },
   {
    "team_id": "2448",
@@ -3127,17 +3149,6 @@
    "losses": 6
   },
   {
-   "team_id": "2198",
-   "team": "Eastern Kentucky Colonels",
-   "games": 14,
-   "adj_o": 97.7,
-   "adj_d": 107.6,
-   "adj_em": -9.9,
-   "adj_t": 75.7,
-   "wins": 6,
-   "losses": 8
-  },
-  {
    "team_id": "288",
    "team": "Lipscomb Bisons",
    "games": 16,
@@ -3149,24 +3160,13 @@
    "losses": 11
   },
   {
-   "team_id": "56",
-   "team": "Stetson Hatters",
-   "games": 14,
-   "adj_o": 100.6,
-   "adj_d": 110.6,
-   "adj_em": -10.0,
-   "adj_t": 69.9,
-   "wins": 4,
-   "losses": 10
-  },
-  {
    "team_id": "2504",
    "team": "Prairie View A&M Panthers",
    "games": 13,
    "adj_o": 94.2,
    "adj_d": 104.2,
-   "adj_em": -10.0,
-   "adj_t": 72.5,
+   "adj_em": -10.1,
+   "adj_t": 72.6,
    "wins": 4,
    "losses": 9
   },
@@ -3182,6 +3182,17 @@
    "losses": 10
   },
   {
+   "team_id": "6",
+   "team": "South Alabama Jaguars",
+   "games": 14,
+   "adj_o": 100.7,
+   "adj_d": 111.1,
+   "adj_em": -10.4,
+   "adj_t": 63.5,
+   "wins": 7,
+   "losses": 7
+  },
+  {
    "team_id": "2010",
    "team": "Alabama A&M Bulldogs",
    "games": 13,
@@ -3190,17 +3201,6 @@
    "adj_em": -10.5,
    "adj_t": 68.9,
    "wins": 6,
-   "losses": 7
-  },
-  {
-   "team_id": "6",
-   "team": "South Alabama Jaguars",
-   "games": 14,
-   "adj_o": 100.7,
-   "adj_d": 111.2,
-   "adj_em": -10.5,
-   "adj_t": 63.5,
-   "wins": 7,
    "losses": 7
   },
   {
@@ -3215,17 +3215,6 @@
    "losses": 8
   },
   {
-   "team_id": "2437",
-   "team": "Omaha Mavericks",
-   "games": 15,
-   "adj_o": 94.2,
-   "adj_d": 104.9,
-   "adj_em": -10.7,
-   "adj_t": 69.7,
-   "wins": 6,
-   "losses": 9
-  },
-  {
    "team_id": "155",
    "team": "North Dakota Fighting Hawks",
    "games": 16,
@@ -3237,12 +3226,23 @@
    "losses": 8
   },
   {
+   "team_id": "2437",
+   "team": "Omaha Mavericks",
+   "games": 15,
+   "adj_o": 94.1,
+   "adj_d": 104.9,
+   "adj_em": -10.8,
+   "adj_t": 69.7,
+   "wins": 6,
+   "losses": 9
+  },
+  {
    "team_id": "2623",
    "team": "Missouri State Bears",
    "games": 11,
    "adj_o": 93.1,
    "adj_d": 104.0,
-   "adj_em": -10.9,
+   "adj_em": -10.8,
    "adj_t": 66.3,
    "wins": 5,
    "losses": 6
@@ -3264,7 +3264,7 @@
    "games": 15,
    "adj_o": 97.2,
    "adj_d": 108.2,
-   "adj_em": -10.9,
+   "adj_em": -11.0,
    "adj_t": 72.6,
    "wins": 7,
    "losses": 8
@@ -3281,17 +3281,6 @@
    "losses": 9
   },
   {
-   "team_id": "349",
-   "team": "Army Black Knights",
-   "games": 14,
-   "adj_o": 94.8,
-   "adj_d": 106.4,
-   "adj_em": -11.6,
-   "adj_t": 68.0,
-   "wins": 6,
-   "losses": 8
-  },
-  {
    "team_id": "253",
    "team": "Southern Utah Thunderbirds",
    "games": 14,
@@ -3303,12 +3292,23 @@
    "losses": 11
   },
   {
+   "team_id": "349",
+   "team": "Army Black Knights",
+   "games": 14,
+   "adj_o": 94.8,
+   "adj_d": 106.3,
+   "adj_em": -11.6,
+   "adj_t": 68.0,
+   "wins": 6,
+   "losses": 8
+  },
+  {
    "team_id": "2697",
    "team": "West Florida Argonauts",
    "games": 15,
    "adj_o": 97.3,
    "adj_d": 109.0,
-   "adj_em": -11.8,
+   "adj_em": -11.7,
    "adj_t": 68.0,
    "wins": 4,
    "losses": 11
@@ -3336,10 +3336,21 @@
    "losses": 9
   },
   {
+   "team_id": "2803",
+   "team": "Bryant Bulldogs",
+   "games": 15,
+   "adj_o": 94.3,
+   "adj_d": 106.6,
+   "adj_em": -12.3,
+   "adj_t": 65.9,
+   "wins": 6,
+   "losses": 9
+  },
+  {
    "team_id": "2681",
    "team": "Wagner Seahawks",
    "games": 13,
-   "adj_o": 89.5,
+   "adj_o": 89.4,
    "adj_d": 101.8,
    "adj_em": -12.3,
    "adj_t": 66.5,
@@ -3358,6 +3369,17 @@
    "losses": 7
   },
   {
+   "team_id": "2368",
+   "team": "Marist Red Foxes",
+   "games": 12,
+   "adj_o": 86.9,
+   "adj_d": 99.3,
+   "adj_em": -12.4,
+   "adj_t": 63.4,
+   "wins": 4,
+   "losses": 8
+  },
+  {
    "team_id": "2473",
    "team": "Oakland Golden Grizzlies",
    "games": 14,
@@ -3369,17 +3391,6 @@
    "losses": 13
   },
   {
-   "team_id": "2803",
-   "team": "Bryant Bulldogs",
-   "games": 15,
-   "adj_o": 94.1,
-   "adj_d": 106.6,
-   "adj_em": -12.5,
-   "adj_t": 65.9,
-   "wins": 6,
-   "losses": 9
-  },
-  {
    "team_id": "2643",
    "team": "The Citadel Bulldogs",
    "games": 14,
@@ -3388,17 +3399,6 @@
    "adj_em": -12.6,
    "adj_t": 65.7,
    "wins": 6,
-   "losses": 8
-  },
-  {
-   "team_id": "2368",
-   "team": "Marist Red Foxes",
-   "games": 12,
-   "adj_o": 86.8,
-   "adj_d": 99.4,
-   "adj_em": -12.6,
-   "adj_t": 63.4,
-   "wins": 4,
    "losses": 8
   },
   {
@@ -3416,7 +3416,7 @@
    "team_id": "2005",
    "team": "Air Force Falcons",
    "games": 13,
-   "adj_o": 100.0,
+   "adj_o": 100.1,
    "adj_d": 113.0,
    "adj_em": -12.9,
    "adj_t": 81.1,
@@ -3435,17 +3435,6 @@
    "losses": 7
   },
   {
-   "team_id": "2569",
-   "team": "South Carolina State Bulldogs",
-   "games": 14,
-   "adj_o": 88.2,
-   "adj_d": 101.3,
-   "adj_em": -13.1,
-   "adj_t": 75.1,
-   "wins": 4,
-   "losses": 10
-  },
-  {
    "team_id": "2653",
    "team": "Troy Trojans",
    "games": 14,
@@ -3455,6 +3444,17 @@
    "adj_t": 65.9,
    "wins": 6,
    "losses": 8
+  },
+  {
+   "team_id": "2569",
+   "team": "South Carolina State Bulldogs",
+   "games": 14,
+   "adj_o": 88.2,
+   "adj_d": 101.3,
+   "adj_em": -13.2,
+   "adj_t": 75.1,
+   "wins": 4,
+   "losses": 10
   },
   {
    "team_id": "2197",
@@ -3468,15 +3468,15 @@
    "losses": 11
   },
   {
-   "team_id": "304",
-   "team": "Idaho State Bengals",
-   "games": 13,
-   "adj_o": 98.4,
-   "adj_d": 111.7,
+   "team_id": "2529",
+   "team": "Sacred Heart Pioneers",
+   "games": 14,
+   "adj_o": 101.0,
+   "adj_d": 114.4,
    "adj_em": -13.4,
-   "adj_t": 67.9,
+   "adj_t": 71.5,
    "wins": 4,
-   "losses": 9
+   "losses": 10
   },
   {
    "team_id": "2856",
@@ -3490,26 +3490,26 @@
    "losses": 7
   },
   {
+   "team_id": "304",
+   "team": "Idaho State Bengals",
+   "games": 13,
+   "adj_o": 98.4,
+   "adj_d": 111.7,
+   "adj_em": -13.4,
+   "adj_t": 67.9,
+   "wins": 4,
+   "losses": 9
+  },
+  {
    "team_id": "160",
    "team": "New Hampshire Wildcats",
    "games": 15,
    "adj_o": 87.6,
    "adj_d": 101.0,
-   "adj_em": -13.5,
+   "adj_em": -13.4,
    "adj_t": 68.7,
    "wins": 6,
    "losses": 9
-  },
-  {
-   "team_id": "2529",
-   "team": "Sacred Heart Pioneers",
-   "games": 14,
-   "adj_o": 101.0,
-   "adj_d": 114.5,
-   "adj_em": -13.5,
-   "adj_t": 71.5,
-   "wins": 4,
-   "losses": 10
   },
   {
    "team_id": "2710",
@@ -3545,6 +3545,17 @@
    "losses": 7
   },
   {
+   "team_id": "2154",
+   "team": "Coppin State Eagles",
+   "games": 16,
+   "adj_o": 88.6,
+   "adj_d": 102.8,
+   "adj_em": -14.1,
+   "adj_t": 67.5,
+   "wins": 3,
+   "losses": 13
+  },
+  {
    "team_id": "2115",
    "team": "Central Connecticut Blue Devils",
    "games": 13,
@@ -3556,15 +3567,15 @@
    "losses": 7
   },
   {
-   "team_id": "2154",
-   "team": "Coppin State Eagles",
-   "games": 16,
-   "adj_o": 88.5,
-   "adj_d": 102.8,
+   "team_id": "2636",
+   "team": "UTSA Roadrunners",
+   "games": 13,
+   "adj_o": 97.1,
+   "adj_d": 111.4,
    "adj_em": -14.3,
-   "adj_t": 67.5,
-   "wins": 3,
-   "losses": 13
+   "adj_t": 70.1,
+   "wins": 6,
+   "losses": 7
   },
   {
    "team_id": "2908",
@@ -3589,17 +3600,6 @@
    "losses": 11
   },
   {
-   "team_id": "2636",
-   "team": "UTSA Roadrunners",
-   "games": 13,
-   "adj_o": 97.1,
-   "adj_d": 111.9,
-   "adj_em": -14.8,
-   "adj_t": 70.1,
-   "wins": 6,
-   "losses": 7
-  },
-  {
    "team_id": "2447",
    "team": "Nicholls Colonels",
    "games": 13,
@@ -3622,14 +3622,14 @@
    "losses": 11
   },
   {
-   "team_id": "2378",
-   "team": "UMBC Retrievers",
-   "games": 15,
-   "adj_o": 87.1,
-   "adj_d": 102.2,
+   "team_id": "2261",
+   "team": "Hampton Pirates",
+   "games": 13,
+   "adj_o": 90.8,
+   "adj_d": 105.8,
    "adj_em": -15.0,
-   "adj_t": 72.2,
-   "wins": 6,
+   "adj_t": 66.9,
+   "wins": 4,
    "losses": 9
   },
   {
@@ -3644,15 +3644,26 @@
    "losses": 8
   },
   {
-   "team_id": "2261",
-   "team": "Hampton Pirates",
+   "team_id": "2582",
+   "team": "Southern Jaguars",
    "games": 13,
-   "adj_o": 90.8,
-   "adj_d": 105.8,
+   "adj_o": 96.2,
+   "adj_d": 111.3,
    "adj_em": -15.1,
-   "adj_t": 66.9,
-   "wins": 4,
-   "losses": 9
+   "adj_t": 76.5,
+   "wins": 2,
+   "losses": 11
+  },
+  {
+   "team_id": "2428",
+   "team": "North Carolina Central Eagles",
+   "games": 15,
+   "adj_o": 90.7,
+   "adj_d": 106.0,
+   "adj_em": -15.2,
+   "adj_t": 69.1,
+   "wins": 3,
+   "losses": 12
   },
   {
    "team_id": "2066",
@@ -3660,21 +3671,10 @@
    "games": 14,
    "adj_o": 94.3,
    "adj_d": 109.6,
-   "adj_em": -15.2,
-   "adj_t": 65.8,
+   "adj_em": -15.3,
+   "adj_t": 65.7,
    "wins": 8,
    "losses": 6
-  },
-  {
-   "team_id": "2582",
-   "team": "Southern Jaguars",
-   "games": 13,
-   "adj_o": 96.2,
-   "adj_d": 111.4,
-   "adj_em": -15.2,
-   "adj_t": 76.5,
-   "wins": 2,
-   "losses": 11
   },
   {
    "team_id": "325",
@@ -3699,15 +3699,15 @@
    "losses": 9
   },
   {
-   "team_id": "2428",
-   "team": "North Carolina Central Eagles",
+   "team_id": "2378",
+   "team": "UMBC Retrievers",
    "games": 15,
-   "adj_o": 90.6,
-   "adj_d": 106.0,
-   "adj_em": -15.4,
-   "adj_t": 69.1,
-   "wins": 3,
-   "losses": 12
+   "adj_o": 87.2,
+   "adj_d": 102.8,
+   "adj_em": -15.5,
+   "adj_t": 72.2,
+   "wins": 6,
+   "losses": 9
   },
   {
    "team_id": "2514",
@@ -3719,17 +3719,6 @@
    "adj_t": 71.2,
    "wins": 4,
    "losses": 9
-  },
-  {
-   "team_id": "2916",
-   "team": "Incarnate Word Cardinals",
-   "games": 14,
-   "adj_o": 90.2,
-   "adj_d": 106.2,
-   "adj_em": -16.0,
-   "adj_t": 68.8,
-   "wins": 2,
-   "losses": 12
   },
   {
    "team_id": "2443",
@@ -3747,18 +3736,29 @@
    "team": "Saint Peter's Peacocks",
    "games": 12,
    "adj_o": 88.7,
-   "adj_d": 104.8,
-   "adj_em": -16.1,
+   "adj_d": 104.7,
+   "adj_em": -16.0,
    "adj_t": 62.6,
    "wins": 3,
    "losses": 9
+  },
+  {
+   "team_id": "2916",
+   "team": "Incarnate Word Cardinals",
+   "games": 14,
+   "adj_o": 90.2,
+   "adj_d": 106.2,
+   "adj_em": -16.0,
+   "adj_t": 68.8,
+   "wins": 2,
+   "losses": 12
   },
   {
    "team_id": "2426",
    "team": "Navy Midshipmen",
    "games": 14,
    "adj_o": 91.8,
-   "adj_d": 108.2,
+   "adj_d": 108.1,
    "adj_em": -16.4,
    "adj_t": 62.2,
    "wins": 7,
@@ -3768,9 +3768,9 @@
    "team_id": "107",
    "team": "Holy Cross Crusaders",
    "games": 14,
-   "adj_o": 88.8,
+   "adj_o": 88.9,
    "adj_d": 105.3,
-   "adj_em": -16.5,
+   "adj_em": -16.4,
    "adj_t": 72.2,
    "wins": 3,
    "losses": 11
@@ -3787,6 +3787,17 @@
    "losses": 12
   },
   {
+   "team_id": "2523",
+   "team": "Robert Morris Colonials",
+   "games": 14,
+   "adj_o": 89.6,
+   "adj_d": 106.5,
+   "adj_em": -16.8,
+   "adj_t": 64.8,
+   "wins": 3,
+   "losses": 11
+  },
+  {
    "team_id": "2640",
    "team": "Texas Southern Tigers",
    "games": 13,
@@ -3795,17 +3806,6 @@
    "adj_em": -16.8,
    "adj_t": 77.4,
    "wins": 2,
-   "losses": 11
-  },
-  {
-   "team_id": "2523",
-   "team": "Robert Morris Colonials",
-   "games": 14,
-   "adj_o": 89.7,
-   "adj_d": 106.5,
-   "adj_em": -16.8,
-   "adj_t": 64.8,
-   "wins": 3,
    "losses": 11
   },
   {
@@ -3824,11 +3824,33 @@
    "team": "Jackson State Tigers",
    "games": 13,
    "adj_o": 87.8,
-   "adj_d": 105.6,
-   "adj_em": -17.8,
-   "adj_t": 72.9,
+   "adj_d": 105.7,
+   "adj_em": -17.9,
+   "adj_t": 72.8,
    "wins": 2,
    "losses": 11
+  },
+  {
+   "team_id": "2169",
+   "team": "Delaware State Hornets",
+   "games": 14,
+   "adj_o": 90.5,
+   "adj_d": 108.8,
+   "adj_em": -18.3,
+   "adj_t": 70.1,
+   "wins": 6,
+   "losses": 8
+  },
+  {
+   "team_id": "116",
+   "team": "Mount St. Mary's Mountaineers",
+   "games": 13,
+   "adj_o": 88.2,
+   "adj_d": 106.5,
+   "adj_em": -18.3,
+   "adj_t": 69.8,
+   "wins": 4,
+   "losses": 9
   },
   {
    "team_id": "2400",
@@ -3836,21 +3858,10 @@
    "games": 12,
    "adj_o": 88.6,
    "adj_d": 106.8,
-   "adj_em": -18.2,
+   "adj_em": -18.3,
    "adj_t": 67.1,
    "wins": 0,
    "losses": 12
-  },
-  {
-   "team_id": "2169",
-   "team": "Delaware State Hornets",
-   "games": 14,
-   "adj_o": 90.6,
-   "adj_d": 108.8,
-   "adj_em": -18.2,
-   "adj_t": 70.1,
-   "wins": 6,
-   "losses": 8
   },
   {
    "team_id": "399",
@@ -3862,17 +3873,6 @@
    "adj_t": 72.7,
    "wins": 4,
    "losses": 11
-  },
-  {
-   "team_id": "116",
-   "team": "Mount St. Mary's Mountaineers",
-   "games": 13,
-   "adj_o": 88.2,
-   "adj_d": 106.5,
-   "adj_em": -18.4,
-   "adj_t": 69.8,
-   "wins": 4,
-   "losses": 9
   },
   {
    "team_id": "311",
@@ -3889,10 +3889,10 @@
    "team_id": "315",
    "team": "Niagara Purple Eagles",
    "games": 13,
-   "adj_o": 94.5,
-   "adj_d": 113.4,
+   "adj_o": 94.4,
+   "adj_d": 113.3,
    "adj_em": -18.9,
-   "adj_t": 73.0,
+   "adj_t": 72.9,
    "wins": 6,
    "losses": 7
   },
@@ -3901,11 +3901,33 @@
    "team": "Loyola Maryland Greyhounds",
    "games": 13,
    "adj_o": 89.2,
-   "adj_d": 108.2,
-   "adj_em": -19.0,
+   "adj_d": 108.1,
+   "adj_em": -18.9,
    "adj_t": 68.2,
    "wins": 4,
    "losses": 9
+  },
+  {
+   "team_id": "2174",
+   "team": "Detroit Mercy Titans",
+   "games": 11,
+   "adj_o": 91.6,
+   "adj_d": 111.6,
+   "adj_em": -20.0,
+   "adj_t": 72.0,
+   "wins": 2,
+   "losses": 9
+  },
+  {
+   "team_id": "2241",
+   "team": "Gardner-Webb Runnin' Bulldogs",
+   "games": 14,
+   "adj_o": 93.3,
+   "adj_d": 113.6,
+   "adj_em": -20.2,
+   "adj_t": 67.4,
+   "wins": 4,
+   "losses": 10
   },
   {
    "team_id": "2885",
@@ -3919,34 +3941,12 @@
    "losses": 12
   },
   {
-   "team_id": "2241",
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "games": 14,
-   "adj_o": 93.3,
-   "adj_d": 113.6,
-   "adj_em": -20.3,
-   "adj_t": 67.4,
-   "wins": 4,
-   "losses": 10
-  },
-  {
-   "team_id": "2174",
-   "team": "Detroit Mercy Titans",
-   "games": 11,
-   "adj_o": 91.7,
-   "adj_d": 112.1,
-   "adj_em": -20.4,
-   "adj_t": 72.1,
-   "wins": 2,
-   "losses": 9
-  },
-  {
    "team_id": "2415",
    "team": "Morgan State Bears",
    "games": 14,
-   "adj_o": 87.3,
+   "adj_o": 87.4,
    "adj_d": 110.4,
-   "adj_em": -23.1,
+   "adj_em": -22.9,
    "adj_t": 75.3,
    "wins": 4,
    "losses": 10
@@ -3956,7 +3956,7 @@
    "team": "Rider Broncs",
    "games": 13,
    "adj_o": 90.9,
-   "adj_d": 114.9,
+   "adj_d": 115.0,
    "adj_em": -24.0,
    "adj_t": 67.2,
    "wins": 3,
@@ -3978,9 +3978,9 @@
    "team": "Canisius Golden Griffins",
    "games": 14,
    "adj_o": 86.7,
-   "adj_d": 113.7,
+   "adj_d": 113.6,
    "adj_em": -27.0,
-   "adj_t": 68.5,
+   "adj_t": 68.4,
    "wins": 4,
    "losses": 10
   },
@@ -4011,9 +4011,9 @@
    "team": "Florida A&M Rattlers",
    "games": 13,
    "adj_o": 82.0,
-   "adj_d": 113.7,
-   "adj_em": -31.7,
-   "adj_t": 71.7,
+   "adj_d": 113.8,
+   "adj_em": -31.8,
+   "adj_t": 71.6,
    "wins": 0,
    "losses": 13
   },
@@ -4022,9 +4022,9 @@
    "team": "Arkansas-Pine Bluff Golden Lions",
    "games": 14,
    "adj_o": 82.5,
-   "adj_d": 116.4,
-   "adj_em": -33.8,
-   "adj_t": 74.9,
+   "adj_d": 116.5,
+   "adj_em": -33.9,
+   "adj_t": 74.8,
    "wins": 2,
    "losses": 12
   },
@@ -4045,7 +4045,7 @@
    "games": 3,
    "adj_o": 80.4,
    "adj_d": 115.9,
-   "adj_em": -35.6,
+   "adj_em": -35.5,
    "adj_t": 70.5,
    "wins": 0,
    "losses": 3
@@ -4055,9 +4055,9 @@
    "team": "Justice Lions",
    "games": 5,
    "adj_o": 81.0,
-   "adj_d": 117.3,
+   "adj_d": 117.2,
    "adj_em": -36.2,
-   "adj_t": 80.5,
+   "adj_t": 80.4,
    "wins": 0,
    "losses": 5
   },
@@ -4077,7 +4077,7 @@
    "team": "Johnson & Wales Griffins",
    "games": 3,
    "adj_o": 82.6,
-   "adj_d": 123.4,
+   "adj_d": 123.3,
    "adj_em": -40.7,
    "adj_t": 74.0,
    "wins": 0,
@@ -4100,7 +4100,7 @@
    "games": 3,
    "adj_o": 79.3,
    "adj_d": 122.4,
-   "adj_em": -43.1,
+   "adj_em": -43.0,
    "adj_t": 76.9,
    "wins": 0,
    "losses": 3
@@ -4111,7 +4111,7 @@
    "games": 3,
    "adj_o": 83.1,
    "adj_d": 126.2,
-   "adj_em": -43.2,
+   "adj_em": -43.1,
    "adj_t": 73.1,
    "wins": 0,
    "losses": 3
@@ -4131,7 +4131,7 @@
    "team_id": "124946",
    "team": "Lincoln (CA) Oaklanders",
    "games": 6,
-   "adj_o": 71.3,
+   "adj_o": 71.4,
    "adj_d": 115.7,
    "adj_em": -44.4,
    "adj_t": 78.1,
@@ -4143,7 +4143,7 @@
    "team": "Brescia Bearcats",
    "games": 3,
    "adj_o": 74.3,
-   "adj_d": 121.9,
+   "adj_d": 121.8,
    "adj_em": -47.5,
    "adj_t": 74.8,
    "wins": 0,
@@ -4153,10 +4153,21 @@
    "team_id": "2410",
    "team": "Montreat Cavaliers",
    "games": 3,
-   "adj_o": 68.6,
+   "adj_o": 68.7,
    "adj_d": 117.3,
    "adj_em": -48.7,
    "adj_t": 75.6,
+   "wins": 0,
+   "losses": 3
+  },
+  {
+   "team_id": "2890",
+   "team": "Reinhardt Eagles",
+   "games": 3,
+   "adj_o": 75.5,
+   "adj_d": 125.0,
+   "adj_em": -49.5,
+   "adj_t": 70.5,
    "wins": 0,
    "losses": 3
   },
@@ -4166,19 +4177,8 @@
    "games": 3,
    "adj_o": 67.8,
    "adj_d": 117.4,
-   "adj_em": -49.6,
+   "adj_em": -49.5,
    "adj_t": 75.9,
-   "wins": 0,
-   "losses": 3
-  },
-  {
-   "team_id": "2890",
-   "team": "Reinhardt Eagles",
-   "games": 3,
-   "adj_o": 75.5,
-   "adj_d": 125.1,
-   "adj_em": -49.6,
-   "adj_t": 70.5,
    "wins": 0,
    "losses": 3
   },
@@ -4188,7 +4188,7 @@
    "games": 5,
    "adj_o": 76.0,
    "adj_d": 128.5,
-   "adj_em": -52.6,
+   "adj_em": -52.5,
    "adj_t": 70.7,
    "wins": 0,
    "losses": 5
@@ -4208,7 +4208,7 @@
    "team_id": "3174",
    "team": "Trinity College of Jacksonville Eagles",
    "games": 4,
-   "adj_o": 71.4,
+   "adj_o": 71.5,
    "adj_d": 124.2,
    "adj_em": -52.7,
    "adj_t": 78.6,
@@ -4221,7 +4221,7 @@
    "games": 5,
    "adj_o": 75.3,
    "adj_d": 128.7,
-   "adj_em": -53.5,
+   "adj_em": -53.4,
    "adj_t": 78.7,
    "wins": 0,
    "losses": 5
@@ -4230,8 +4230,8 @@
    "team_id": "3243",
    "team": "Bob Jones Bruins",
    "games": 4,
-   "adj_o": 74.5,
-   "adj_d": 128.9,
+   "adj_o": 74.6,
+   "adj_d": 128.8,
    "adj_em": -54.3,
    "adj_t": 76.5,
    "wins": 0,
@@ -4242,8 +4242,8 @@
    "team": "Carolina University Bruins",
    "games": 4,
    "adj_o": 75.3,
-   "adj_d": 129.9,
-   "adj_em": -54.6,
+   "adj_d": 129.8,
+   "adj_em": -54.5,
    "adj_t": 71.2,
    "wins": 0,
    "losses": 4
@@ -4254,7 +4254,7 @@
    "games": 6,
    "adj_o": 77.5,
    "adj_d": 133.2,
-   "adj_em": -55.8,
+   "adj_em": -55.7,
    "adj_t": 76.2,
    "wins": 0,
    "losses": 6
@@ -4263,7 +4263,7 @@
    "team_id": "134743",
    "team": "Grace (CA) Talons",
    "games": 5,
-   "adj_o": 73.9,
+   "adj_o": 74.0,
    "adj_d": 129.8,
    "adj_em": -55.9,
    "adj_t": 71.4,
@@ -4276,7 +4276,7 @@
    "games": 3,
    "adj_o": 69.5,
    "adj_d": 128.4,
-   "adj_em": -58.9,
+   "adj_em": -58.8,
    "adj_t": 74.9,
    "wins": 0,
    "losses": 3
@@ -4298,7 +4298,7 @@
    "games": 7,
    "adj_o": 70.7,
    "adj_d": 130.5,
-   "adj_em": -59.8,
+   "adj_em": -59.7,
    "adj_t": 74.9,
    "wins": 0,
    "losses": 7
@@ -4308,8 +4308,8 @@
    "team": "Louisiana Christian Wildcats",
    "games": 3,
    "adj_o": 65.8,
-   "adj_d": 128.3,
-   "adj_em": -62.5,
+   "adj_d": 128.2,
+   "adj_em": -62.4,
    "adj_t": 71.2,
    "wins": 0,
    "losses": 3
@@ -4320,7 +4320,7 @@
    "games": 4,
    "adj_o": 74.5,
    "adj_d": 137.3,
-   "adj_em": -62.8,
+   "adj_em": -62.7,
    "adj_t": 78.3,
    "wins": 0,
    "losses": 4
@@ -4330,9 +4330,9 @@
    "team": "East West Phantoms",
    "games": 4,
    "adj_o": 72.4,
-   "adj_d": 136.1,
-   "adj_em": -63.7,
-   "adj_t": 77.7,
+   "adj_d": 136.0,
+   "adj_em": -63.6,
+   "adj_t": 77.6,
    "wins": 0,
    "losses": 4
   },
@@ -4352,8 +4352,8 @@
    "team": "Virginia Lynchburg Dragons",
    "games": 12,
    "adj_o": 71.8,
-   "adj_d": 142.5,
-   "adj_em": -70.7,
+   "adj_d": 142.4,
+   "adj_em": -70.6,
    "adj_t": 91.8,
    "wins": 0,
    "losses": 12
@@ -4363,8 +4363,8 @@
    "team": "Ecclesia Royals",
    "games": 5,
    "adj_o": 68.9,
-   "adj_d": 140.7,
-   "adj_em": -71.8,
+   "adj_d": 140.6,
+   "adj_em": -71.7,
    "adj_t": 82.0,
    "wins": 0,
    "losses": 5
@@ -4374,8 +4374,8 @@
    "team": "Central Penn Knights",
    "games": 3,
    "adj_o": 60.3,
-   "adj_d": 142.0,
-   "adj_em": -81.8,
+   "adj_d": 141.9,
+   "adj_em": -81.6,
    "adj_t": 73.4,
    "wins": 0,
    "losses": 3

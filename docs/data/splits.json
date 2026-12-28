@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:19:23.874932-05:00",
+ "updated": "2026-12-28T11:17:30.662110-05:00",
  "error": null,
  "games": [
   {
@@ -11,48 +11,58 @@
     "moneyline": [
      {
       "label": "Old Dominion",
-      "odds": -940,
-      "handle": 100,
-      "bets": 100
+      "odds": -850,
+      "handle": 95,
+      "bets": 96,
+      "model_agrees": false
      },
      {
       "label": "Charleston Southern",
-      "odds": 660,
-      "handle": 0,
-      "bets": 0
+      "odds": 610,
+      "handle": 5,
+      "bets": 4,
+      "model_agrees": true
      }
     ],
     "spread": [
      {
       "label": "Old Dominion -12.5",
-      "odds": -105,
-      "handle": 14,
-      "bets": 57
+      "odds": -104,
+      "handle": 15,
+      "bets": 47,
+      "model_agrees": "False"
      },
      {
       "label": "Charleston Southern +12.5",
-      "odds": -115,
-      "handle": 86,
-      "bets": 43
+      "odds": -116,
+      "handle": 85,
+      "bets": 53,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 144.5",
-      "odds": -113,
-      "handle": 90,
-      "bets": 86
+      "label": "Over 145.5",
+      "odds": -106,
+      "handle": 9,
+      "bets": 83,
+      "model_agrees": "True"
      },
      {
-      "label": "Under 144.5",
-      "odds": -107,
-      "handle": 10,
-      "bets": 14
+      "label": "Under 145.5",
+      "odds": -114,
+      "handle": 91,
+      "bets": 17,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401911388",
+   "model": {
+    "margin": 11.55,
+    "total": 148.83,
+    "home_spread": -11.5
+   }
   },
   {
    "event_id": "35247055",
@@ -60,37 +70,54 @@
    "home": "Ole Miss",
    "when": "Mon 12/28 \u00b7 7:00 PM ET",
    "markets": {
+    "moneyline": [
+     {
+      "label": "Jackson State",
+      "odds": 7100,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     }
+    ],
     "spread": [
      {
-      "label": "Ole Miss -34.5",
-      "odds": -111,
+      "label": "Ole Miss -33.5",
+      "odds": -112,
       "handle": 100,
-      "bets": 85
+      "bets": 77,
+      "model_agrees": "False"
      },
      {
-      "label": "Jackson State +34.5",
-      "odds": -109,
+      "label": "Jackson State +33.5",
+      "odds": -108,
       "handle": 0,
-      "bets": 15
+      "bets": 23,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 141.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
+      "label": "Over 140.5",
+      "odds": -111,
+      "handle": 89,
+      "bets": 88,
+      "model_agrees": "True"
      },
      {
-      "label": "Under 141.5",
-      "odds": -106,
-      "handle": 0,
-      "bets": 0
+      "label": "Under 140.5",
+      "odds": -109,
+      "handle": 11,
+      "bets": 13,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401921041",
+   "model": {
+    "margin": 32.16,
+    "total": 145.0,
+    "home_spread": -32.0
+   }
   },
   {
    "event_id": "35247054",
@@ -98,89 +125,54 @@
    "home": "Kentucky",
    "when": "Mon 12/28 \u00b7 7:00 PM ET",
    "markets": {
+    "moneyline": [
+     {
+      "label": "Gardner-Webb",
+      "odds": 5300,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": null
+     }
+    ],
     "spread": [
      {
       "label": "Kentucky -30.5",
-      "odds": -110,
-      "handle": 13,
-      "bets": 67
+      "odds": -106,
+      "handle": 61,
+      "bets": 73,
+      "model_agrees": "False"
      },
      {
       "label": "Gardner-Webb +30.5",
-      "odds": -110,
-      "handle": 87,
-      "bets": 33
+      "odds": -114,
+      "handle": 39,
+      "bets": 27,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 146.5",
-      "odds": -109,
-      "handle": 82,
-      "bets": 75
+      "odds": -115,
+      "handle": 83,
+      "bets": 80,
+      "model_agrees": "True"
      },
      {
       "label": "Under 146.5",
-      "odds": -111,
-      "handle": 18,
-      "bets": 25
+      "odds": -106,
+      "handle": 17,
+      "bets": 20,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35247056",
-   "away": "Campbell",
-   "home": "Mississippi State",
-   "when": "Mon 12/28 \u00b7 7:30 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Mississippi State",
-      "odds": -2200,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Campbell",
-      "odds": 1280,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Mississippi State -18.5",
-      "odds": -111,
-      "handle": 94,
-      "bets": 73
-     },
-     {
-      "label": "Campbell +18.5",
-      "odds": -109,
-      "handle": 6,
-      "bets": 27
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 153.5",
-      "odds": -110,
-      "handle": 77,
-      "bets": 50
-     },
-     {
-      "label": "Under 153.5",
-      "odds": -110,
-      "handle": 23,
-      "bets": 50
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401911400",
+   "model": {
+    "margin": 28.52,
+    "total": 151.28,
+    "home_spread": -28.5
+   }
   },
   {
    "event_id": "35247058",
@@ -191,48 +183,120 @@
     "moneyline": [
      {
       "label": "Central Arkansas",
-      "odds": -1060,
+      "odds": -1120,
       "handle": 100,
-      "bets": 100
+      "bets": 100,
+      "model_agrees": true
      },
      {
       "label": "Stetson",
-      "odds": 730,
+      "odds": 770,
       "handle": 0,
-      "bets": 0
+      "bets": 0,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
       "label": "Central Arkansas -14.5",
-      "odds": -108,
-      "handle": 100,
-      "bets": 50
+      "odds": -106,
+      "handle": 59,
+      "bets": 47,
+      "model_agrees": "True"
      },
      {
       "label": "Stetson +14.5",
-      "odds": -112,
-      "handle": 0,
-      "bets": 50
+      "odds": -114,
+      "handle": 41,
+      "bets": 53,
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
-      "label": "Over 156.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 100
+      "label": "Over 157.5",
+      "odds": -108,
+      "handle": 3,
+      "bets": 83,
+      "model_agrees": "True"
      },
      {
-      "label": "Under 156.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 0
+      "label": "Under 157.5",
+      "odds": -112,
+      "handle": 97,
+      "bets": 17,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401917946",
+   "model": {
+    "margin": 15.52,
+    "total": 157.51,
+    "home_spread": -15.5
+   }
+  },
+  {
+   "event_id": "35247056",
+   "away": "Campbell",
+   "home": "Mississippi State",
+   "when": "Mon 12/28 \u00b7 7:30 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Mississippi State",
+      "odds": -2500,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": false
+     },
+     {
+      "label": "Campbell",
+      "odds": 1400,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": true
+     }
+    ],
+    "spread": [
+     {
+      "label": "Mississippi State -18.5",
+      "odds": -109,
+      "handle": 12,
+      "bets": 47,
+      "model_agrees": "False"
+     },
+     {
+      "label": "Campbell +18.5",
+      "odds": -111,
+      "handle": 88,
+      "bets": 53,
+      "model_agrees": "True"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 152.5",
+      "odds": -110,
+      "handle": 71,
+      "bets": 33,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Under 152.5",
+      "odds": -110,
+      "handle": 29,
+      "bets": 67,
+      "model_agrees": "False"
+     }
+    ]
+   },
+   "espn_id": "401906799",
+   "model": {
+    "margin": 14.61,
+    "total": 156.31,
+    "home_spread": -14.5
+   }
   },
   {
    "event_id": "35247057",
@@ -243,34 +307,42 @@
     "spread": [
      {
       "label": "Texas Tech -37.5",
-      "odds": -106,
+      "odds": -107,
       "handle": 100,
-      "bets": 92
+      "bets": 80,
+      "model_agrees": "False"
      },
      {
       "label": "Mississippi Valley +37.5",
-      "odds": -114,
+      "odds": -113,
       "handle": 0,
-      "bets": 8
+      "bets": 20,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 132.5",
-      "odds": -109,
-      "handle": 100,
-      "bets": 50
+      "odds": -114,
+      "handle": 96,
+      "bets": 60,
+      "model_agrees": "False"
      },
      {
       "label": "Under 132.5",
-      "odds": -111,
-      "handle": 0,
-      "bets": 50
+      "odds": -106,
+      "handle": 4,
+      "bets": 40,
+      "model_agrees": "True"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401921138",
+   "model": {
+    "margin": 29.41,
+    "total": 131.04,
+    "home_spread": -29.5
+   }
   },
   {
    "event_id": "35247060",
@@ -281,29 +353,33 @@
     "moneyline": [
      {
       "label": "LSU",
-      "odds": -3500,
-      "handle": 28,
-      "bets": 91
+      "odds": -3900,
+      "handle": 32,
+      "bets": 93,
+      "model_agrees": true
      },
      {
       "label": "Washington State",
-      "odds": 1740,
-      "handle": 72,
-      "bets": 9
+      "odds": 1900,
+      "handle": 68,
+      "bets": 7,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
-      "label": "LSU -20.5",
-      "odds": -113,
-      "handle": 100,
-      "bets": 90
+      "label": "LSU -19.5",
+      "odds": -111,
+      "handle": 75,
+      "bets": 76,
+      "model_agrees": "True"
      },
      {
-      "label": "Washington State +20.5",
-      "odds": -107,
-      "handle": 0,
-      "bets": 10
+      "label": "Washington State +19.5",
+      "odds": -108,
+      "handle": 25,
+      "bets": 24,
+      "model_agrees": "False"
      }
     ],
     "total": [
@@ -311,18 +387,24 @@
       "label": "Over 152.5",
       "odds": -112,
       "handle": 100,
-      "bets": 100
+      "bets": 100,
+      "model_agrees": "True"
      },
      {
       "label": "Under 152.5",
       "odds": -108,
       "handle": 0,
-      "bets": 0
+      "bets": 0,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401921814",
+   "model": {
+    "margin": 22.99,
+    "total": 158.86,
+    "home_spread": -23.0
+   }
   },
   {
    "event_id": "35247059",
@@ -330,37 +412,123 @@
    "home": "Oklahoma",
    "when": "Mon 12/28 \u00b7 8:00 PM ET",
    "markets": {
+    "moneyline": [
+     {
+      "label": "Oklahoma",
+      "odds": -10000,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": false
+     },
+     {
+      "label": "ULM",
+      "odds": 4300,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": true
+     }
+    ],
     "spread": [
      {
       "label": "Oklahoma -27.5",
-      "odds": -113,
-      "handle": 100,
-      "bets": 78
+      "odds": -109,
+      "handle": 13,
+      "bets": 50,
+      "model_agrees": "False"
      },
      {
       "label": "ULM +27.5",
-      "odds": -107,
-      "handle": 0,
-      "bets": 22
+      "odds": -111,
+      "handle": 87,
+      "bets": 50,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 143.5",
-      "odds": -106,
+      "odds": -105,
       "handle": 0,
-      "bets": 25
+      "bets": 17,
+      "model_agrees": "True"
      },
      {
       "label": "Under 143.5",
-      "odds": -114,
+      "odds": -115,
       "handle": 100,
-      "bets": 75
+      "bets": 83,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401906814",
+   "model": {
+    "margin": 19.11,
+    "total": 148.68,
+    "home_spread": -19.0
+   }
+  },
+  {
+   "event_id": "35247061",
+   "away": "West Florida",
+   "home": "Tarleton State",
+   "when": "Mon 12/28 \u00b7 8:00 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Tarleton State",
+      "odds": -384,
+      "handle": 93,
+      "bets": 89,
+      "model_agrees": false
+     },
+     {
+      "label": "West Florida",
+      "odds": 304,
+      "handle": 7,
+      "bets": 11,
+      "model_agrees": true
+     }
+    ],
+    "spread": [
+     {
+      "label": "Tarleton State -8.5",
+      "odds": -117,
+      "handle": 100,
+      "bets": 70,
+      "model_agrees": "False"
+     },
+     {
+      "label": "West Florida +8.5",
+      "odds": -103,
+      "handle": 0,
+      "bets": 30,
+      "model_agrees": "True"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 141.5",
+      "odds": -110,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Under 141.5",
+      "odds": -110,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": "False"
+     }
+    ]
+   },
+   "espn_id": "401922258",
+   "model": {
+    "margin": 6.99,
+    "total": 147.2,
+    "home_spread": -7.0
+   }
   },
   {
    "event_id": "35247062",
@@ -372,33 +540,41 @@
      {
       "label": "Arizona -36.5",
       "odds": -110,
-      "handle": 100,
-      "bets": 82
+      "handle": 92,
+      "bets": 82,
+      "model_agrees": "False"
      },
      {
       "label": "Incarnate Word +36.5",
       "odds": -110,
-      "handle": 0,
-      "bets": 18
+      "handle": 8,
+      "bets": 18,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
       "label": "Over 151.5",
-      "odds": -108,
+      "odds": -113,
       "handle": 100,
-      "bets": 100
+      "bets": 80,
+      "model_agrees": "True"
      },
      {
       "label": "Under 151.5",
-      "odds": -112,
+      "odds": -107,
       "handle": 0,
-      "bets": 0
+      "bets": 20,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401909749",
+   "model": {
+    "margin": 34.01,
+    "total": 153.85,
+    "home_spread": -34.0
+   }
   },
   {
    "event_id": "35247063",
@@ -409,48 +585,58 @@
     "moneyline": [
      {
       "label": "Washington",
-      "odds": -1140,
+      "odds": -1320,
       "handle": 100,
-      "bets": 100
+      "bets": 100,
+      "model_agrees": false
      },
      {
       "label": "Cornell",
-      "odds": 780,
+      "odds": 880,
       "handle": 0,
-      "bets": 0
+      "bets": 0,
+      "model_agrees": true
      }
     ],
     "spread": [
      {
-      "label": "Washington -14.5",
-      "odds": -110,
-      "handle": 94,
-      "bets": 71
+      "label": "Washington -15.5",
+      "odds": -107,
+      "handle": 5,
+      "bets": 47,
+      "model_agrees": "False"
      },
      {
-      "label": "Cornell +14.5",
-      "odds": -110,
-      "handle": 6,
-      "bets": 29
+      "label": "Cornell +15.5",
+      "odds": -113,
+      "handle": 95,
+      "bets": 53,
+      "model_agrees": "True"
      }
     ],
     "total": [
      {
-      "label": "Over 159.5",
-      "odds": -108,
-      "handle": 64,
-      "bets": 75
+      "label": "Over 160.5",
+      "odds": -113,
+      "handle": 0,
+      "bets": 43,
+      "model_agrees": "True"
      },
      {
-      "label": "Under 159.5",
-      "odds": -112,
-      "handle": 36,
-      "bets": 25
+      "label": "Under 160.5",
+      "odds": -107,
+      "handle": 100,
+      "bets": 57,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401924726",
+   "model": {
+    "margin": 9.63,
+    "total": 161.04,
+    "home_spread": -9.5
+   }
   }
  ]
 }

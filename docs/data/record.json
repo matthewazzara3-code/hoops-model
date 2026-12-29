@@ -1,15 +1,25 @@
 {
  "overall": {
   "w": 309,
-  "l": 288,
+  "l": 289,
   "p": 0,
-  "units": 5.67,
-  "roi": 0.9,
-  "win_pct": 51.8,
+  "units": 4.67,
+  "roi": 0.8,
+  "win_pct": 51.7,
   "avg_clv": -0.02,
-  "clv_n": 597
+  "clv_n": 598
  },
  "by_market": {
+  "spread": {
+   "w": 145,
+   "l": 146,
+   "p": 0,
+   "units": -13.32,
+   "roi": -4.6,
+   "win_pct": 49.8,
+   "avg_clv": 0.1,
+   "clv_n": 291
+  },
   "total": {
    "w": 96,
    "l": 94,
@@ -19,16 +29,6 @@
    "win_pct": 50.5,
    "avg_clv": -0.08,
    "clv_n": 190
-  },
-  "spread": {
-   "w": 145,
-   "l": 145,
-   "p": 0,
-   "units": -12.32,
-   "roi": -4.2,
-   "win_pct": 50.0,
-   "avg_clv": 0.1,
-   "clv_n": 290
   },
   "moneyline": {
    "w": 68,
@@ -194,56 +194,56 @@
   },
   {
    "date": "2026-12-28",
-   "units": 5.67,
-   "day": -0.19
+   "units": 4.67,
+   "day": -1.19
   }
  ],
- "pending": 1,
+ "pending": 0,
  "today": {
   "w": 2,
-  "l": 2,
+  "l": 3,
   "p": 0,
-  "units": -0.19,
-  "roi": -4.7,
-  "win_pct": 50.0,
+  "units": -1.19,
+  "roi": -23.8,
+  "win_pct": 40.0,
   "avg_clv": -1.0,
-  "clv_n": 4,
+  "clv_n": 5,
   "date": "2026-12-28",
-  "pending": 1
+  "pending": 0
  },
  "model_sharp_agree": {
   "w": 63,
-  "l": 55,
+  "l": 56,
   "p": 0,
-  "units": 5.4,
-  "roi": 4.6,
-  "win_pct": 53.4,
-  "avg_clv": 0.03,
-  "clv_n": 118
+  "units": 4.4,
+  "roi": 3.7,
+  "win_pct": 52.9,
+  "avg_clv": 0.02,
+  "clv_n": 119
  },
  "sharp_sides": {
   "overall": {
    "w": 137,
-   "l": 163,
+   "l": 164,
    "p": 0,
-   "units": -38.54,
-   "roi": -12.8,
-   "win_pct": 45.7,
+   "units": -39.54,
+   "roi": -13.1,
+   "win_pct": 45.5,
    "avg_clv": -0.03,
-   "clv_n": 300
+   "clv_n": 301
   },
   "by_market": {
    "spread": {
     "w": 137,
-    "l": 163,
+    "l": 164,
     "p": 0,
-    "units": -38.54,
-    "roi": -12.8,
-    "win_pct": 45.7,
+    "units": -39.54,
+    "roi": -13.1,
+    "win_pct": 45.5,
     "avg_clv": -0.03,
-    "clv_n": 300
+    "clv_n": 301
    }
   },
-  "pending": 1
+  "pending": 0
  }
 }

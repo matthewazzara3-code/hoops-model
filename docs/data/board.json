@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-28T23:23:00.099911-05:00",
+ "updated": "2026-12-29T01:56:12.413804-05:00",
  "games": [
   {
    "id": "401926823",
@@ -157,7 +157,18 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0
+    },
+    "spread": {
+     "home": 43
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -422,7 +433,20 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": -36
+    },
+    "spread": {
+     "away": 11,
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -528,7 +552,16 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "spread": {
+     "home": -8,
+     "away": 8
+    },
+    "total": {
+     "over": -9,
+     "under": 9
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -634,7 +667,20 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "spread": {
+     "away": 0,
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1177,7 +1223,18 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0
+    },
+    "spread": {
+     "home": 4
+    },
+    "total": {
+     "over": -3,
+     "under": 3
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1442,7 +1499,16 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "spread": {
+     "home": -18,
+     "away": -61
+    },
+    "total": {
+     "over": -4,
+     "under": 4
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -1614,7 +1680,15 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0
+    },
+    "total": {
+     "over": -7,
+     "under": 7
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -2469,7 +2543,20 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 0,
+     "away": 0
+    },
+    "spread": {
+     "home": 0,
+     "away": 0
+    },
+    "total": {
+     "over": 3,
+     "under": -3
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -2478,16 +2565,16 @@
    "date": "2026-12-29T03:00Z",
    "neutral": false,
    "conf": false,
-   "state": "in",
-   "detail": "11:59 - 2nd",
-   "completed": false,
+   "state": "post",
+   "detail": "Final",
+   "completed": true,
    "home": {
     "id": "264",
     "name": "Washington Huskies",
     "short": "Washington",
     "abbr": "WASH",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-    "score": 59,
+    "score": 85,
     "rank": null
    },
    "away": {
@@ -2496,7 +2583,7 @@
     "short": "Cornell",
     "abbr": "COR",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
-    "score": 34,
+    "score": 64,
     "rank": null
    },
    "odds": {

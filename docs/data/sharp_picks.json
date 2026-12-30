@@ -15,8 +15,8 @@
   "diff": 34,
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
-  "close_line": 9.5,
-  "close_odds": -109.0
+  "close_line": 8.5,
+  "close_odds": -106.0
  },
  {
   "id": "401926140-total-over",
@@ -34,8 +34,8 @@
   "diff": 34,
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
-  "close_line": 146.5,
-  "close_odds": -115.0
+  "close_line": 147.5,
+  "close_odds": -107.0
  },
  {
   "id": "401921070-spread-home",
@@ -53,8 +53,8 @@
   "diff": 36,
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
-  "close_line": -5.5,
-  "close_odds": -115.0
+  "close_line": -6.5,
+  "close_odds": -109.0
  },
  {
   "id": "401921070-total-under",
@@ -72,8 +72,8 @@
   "diff": 36,
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
-  "close_line": 135.5,
-  "close_odds": -108.0
+  "close_line": 138.5,
+  "close_odds": -110.0
  },
  {
   "id": "401911344-total-under",
@@ -92,7 +92,7 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
   "close_line": 162.5,
-  "close_odds": -106.0
+  "close_odds": -111.0
  },
  {
   "id": "401911464-total-under",
@@ -110,8 +110,8 @@
   "diff": 67,
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
-  "close_line": 148.5,
-  "close_odds": -106.0
+  "close_line": 150.5,
+  "close_odds": -111.0
  },
  {
   "id": "401917591-spread-home",
@@ -148,8 +148,8 @@
   "diff": 44,
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
-  "close_line": 153.5,
-  "close_odds": -111.0
+  "close_line": 151.5,
+  "close_odds": -113.0
  },
  {
   "id": "401917594-moneyline-home",
@@ -169,6 +169,139 @@
   "model_agrees": true,
   "close_line": null,
   "close_odds": 120.0
+ },
+ {
+  "id": "401911344-moneyline-away",
+  "game_id": "401911344",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "matchup": "Air Force @ Utah",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 510,
+  "label": "Air Force",
+  "handle": 51,
+  "bets": 3,
+  "diff": 48,
+  "made_at": "2026-12-29T21:36:16.509286-05:00",
+  "model_agrees": true,
+  "close_line": null,
+  "close_odds": 510.0
+ },
+ {
+  "id": "401906768-moneyline-away",
+  "game_id": "401906768",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "matchup": "Samford @ Alabama",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 2600,
+  "label": "Samford",
+  "handle": 76,
+  "bets": 3,
+  "diff": 73,
+  "made_at": "2026-12-29T21:36:16.509286-05:00",
+  "model_agrees": true,
+  "close_line": null,
+  "close_odds": 2600.0
+ },
+ {
+  "id": "401906768-spread-away",
+  "game_id": "401906768",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "matchup": "Samford @ Alabama",
+  "market": "spread",
+  "side": "away",
+  "line": 24.5,
+  "odds": -106,
+  "label": "Samford +24.5",
+  "handle": 58,
+  "bets": 24,
+  "diff": 34,
+  "made_at": "2026-12-29T21:36:16.509286-05:00",
+  "model_agrees": "True",
+  "close_line": 24.5,
+  "close_odds": -106.0
+ },
+ {
+  "id": "401906768-total-over",
+  "game_id": "401906768",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "matchup": "Samford @ Alabama",
+  "market": "total",
+  "side": "over",
+  "line": 167.5,
+  "odds": -110,
+  "label": "Over 167.5",
+  "handle": 100,
+  "bets": 36,
+  "diff": 64,
+  "made_at": "2026-12-29T21:36:16.509286-05:00",
+  "model_agrees": "True",
+  "close_line": 167.5,
+  "close_odds": -110.0
+ },
+ {
+  "id": "401921070-moneyline-away",
+  "game_id": "401921070",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "matchup": "Yale @ San Francisco",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "odds": 220,
+  "label": "Yale",
+  "handle": 70,
+  "bets": 9,
+  "diff": 61,
+  "made_at": "2026-12-29T21:36:16.509286-05:00",
+  "model_agrees": true,
+  "close_line": null,
+  "close_odds": 220.0
+ },
+ {
+  "id": "401911464-spread-away",
+  "game_id": "401911464",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "matchup": "S Dakota St @ Nevada",
+  "market": "spread",
+  "side": "away",
+  "line": 17.5,
+  "odds": -108,
+  "label": "South Dakota State +17.5",
+  "handle": 99,
+  "bets": 63,
+  "diff": 36,
+  "made_at": "2026-12-29T21:36:16.509286-05:00",
+  "model_agrees": "True",
+  "close_line": 17.5,
+  "close_odds": -108.0
+ },
+ {
+  "id": "401917594-total-over",
+  "game_id": "401917594",
+  "date": "2026-12-29",
+  "tip": "2026-12-30T03:00Z",
+  "matchup": "Pepperdine @ LMU",
+  "market": "total",
+  "side": "over",
+  "line": 148.5,
+  "odds": -108,
+  "label": "Over 148.5",
+  "handle": 93,
+  "bets": 40,
+  "diff": 53,
+  "made_at": "2026-12-29T21:36:16.509286-05:00",
+  "model_agrees": "False",
+  "close_line": 148.5,
+  "close_odds": -108.0
  },
  {
   "id": "401917592-moneyline-away",
@@ -415,7 +548,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 3700.0
+  "close_odds": 3700.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "SEA 76, ILL 99",
+  "clv": 0.0
  },
  {
   "id": "401913534-spread-away",
@@ -434,7 +571,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
   "close_line": 28.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "W",
+  "units": 0.893,
+  "final": "SEA 76, ILL 99",
+  "clv": 0.0
  },
  {
   "id": "401913534-total-under",
@@ -453,7 +594,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
   "close_line": 168.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "SEA 76, ILL 99",
+  "clv": -0.0
  },
  {
   "id": "401921196-spread-home",
@@ -510,7 +655,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": -6.5,
-  "close_odds": -114.0
+  "close_odds": -114.0,
+  "result": "W",
+  "units": 0.877,
+  "final": "QUIN 70, RID 61",
+  "clv": 0.0
  },
  {
   "id": "401924864-total-under",
@@ -529,7 +678,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": 141.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "W",
+  "units": 0.917,
+  "final": "QUIN 70, RID 61",
+  "clv": -0.0
  },
  {
   "id": "401928839-moneyline-away",
@@ -548,7 +701,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 4100.0
+  "close_odds": 4100.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "FDU 59, VILL 76",
+  "clv": 0.0
  },
  {
   "id": "401928839-spread-home",
@@ -567,7 +724,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": -28.5,
-  "close_odds": -110.0
+  "close_odds": -110.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "FDU 59, VILL 76",
+  "clv": 0.0
  },
  {
   "id": "401920929-spread-away",
@@ -586,7 +747,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": -2.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "MRST 66, MSM 71",
+  "clv": 0.0
  },
  {
   "id": "401920929-total-under",
@@ -605,7 +770,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
   "close_line": 127.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "MRST 66, MSM 71",
+  "clv": -0.0
  },
  {
   "id": "401906859-total-under",
@@ -624,7 +793,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": 139.5,
-  "close_odds": -111.0
+  "close_odds": -111.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "NORF 62, TENN 80",
+  "clv": -0.0
  },
  {
   "id": "401923321-spread-home",
@@ -643,7 +816,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": 7.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "W",
+  "units": 0.917,
+  "final": "COLU 80, UALB 75",
+  "clv": 0.0
  },
  {
   "id": "401923321-total-over",
@@ -662,7 +839,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
   "close_line": 149.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "W",
+  "units": 0.917,
+  "final": "COLU 80, UALB 75",
+  "clv": 0.0
  },
  {
   "id": "401916302-moneyline-away",
@@ -681,7 +862,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 1980.0
+  "close_odds": 1980.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "RAD 53, MD 70",
+  "clv": 0.0
  },
  {
   "id": "401916302-total-over",
@@ -700,7 +885,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "True",
   "close_line": 144.5,
-  "close_odds": -108.0
+  "close_odds": -108.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "RAD 53, MD 70",
+  "clv": 0.0
  },
  {
   "id": "401918093-total-under",
@@ -719,7 +908,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": 152.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "W",
+  "units": 0.917,
+  "final": "SYR 53, FSU 67",
+  "clv": -0.0
  },
  {
   "id": "401911318-total-under",
@@ -738,7 +931,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": "False",
   "close_line": 134.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "W",
+  "units": 0.893,
+  "final": "ME 46, BRWN 62",
+  "clv": -0.0
  },
  {
   "id": "401926137-moneyline-away",
@@ -757,7 +954,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": false,
   "close_line": null,
-  "close_odds": 4000.0
+  "close_odds": 4000.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "DSU 51, RUTG 104",
+  "clv": 0.0
  },
  {
   "id": "401921824-moneyline-away",
@@ -776,7 +977,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 3000.0
+  "close_odds": 3000.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "SCST 63, SC 99",
+  "clv": 0.0
  },
  {
   "id": "401921752-moneyline-away",
@@ -795,7 +1000,11 @@
   "made_at": "2026-12-29T16:47:56.918230-05:00",
   "model_agrees": true,
   "close_line": null,
-  "close_odds": 2200.0
+  "close_odds": 2200.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "BCU 59, CIN 94",
+  "clv": 0.0
  },
  {
   "id": "401924726-spread-away",

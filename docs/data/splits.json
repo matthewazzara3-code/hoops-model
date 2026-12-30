@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-29T21:36:16.509286-05:00",
+ "updated": "2026-12-29T21:57:38.196362-05:00",
  "error": null,
  "games": [
   {
    "event_id": "35247117",
    "away": "San Diego State",
    "home": "UCLA",
-   "when": "Tue 12/29 \u00b7 10:00 PM ET",
+   "when": "Tue 12/29 \u00b7 10:05 PM ET",
    "markets": {
     "moneyline": [
      {
       "label": "UCLA",
-      "odds": -441,
-      "handle": 68,
+      "odds": -424,
+      "handle": 79,
       "bets": 94,
       "model_agrees": true
      },
      {
       "label": "San Diego State",
-      "odds": 345,
-      "handle": 32,
+      "odds": 333,
+      "handle": 21,
       "bets": 6,
       "model_agrees": false
      }
@@ -27,15 +27,15 @@
     "spread": [
      {
       "label": "UCLA -8.5",
-      "odds": -114,
-      "handle": 64,
+      "odds": -106,
+      "handle": 68,
       "bets": 86,
       "model_agrees": "True"
      },
      {
       "label": "San Diego State +8.5",
-      "odds": -106,
-      "handle": 36,
+      "odds": -114,
+      "handle": 32,
       "bets": 14,
       "model_agrees": "False"
      }
@@ -43,16 +43,16 @@
     "total": [
      {
       "label": "Over 147.5",
-      "odds": -107,
+      "odds": -111,
       "handle": 74,
-      "bets": 53,
+      "bets": 59,
       "model_agrees": "True"
      },
      {
       "label": "Under 147.5",
-      "odds": -113,
+      "odds": -109,
       "handle": 26,
-      "bets": 47,
+      "bets": 41,
       "model_agrees": "False"
      }
     ]
@@ -65,192 +65,6 @@
    }
   },
   {
-   "event_id": "35247113",
-   "away": "Air Force",
-   "home": "Utah",
-   "when": "Tue 12/29 \u00b7 10:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Utah",
-      "odds": -690,
-      "handle": 49,
-      "bets": 97,
-      "model_agrees": false
-     },
-     {
-      "label": "Air Force",
-      "odds": 510,
-      "handle": 51,
-      "bets": 3,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Utah -11.5",
-      "odds": -112,
-      "handle": 91,
-      "bets": 64,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Air Force +11.5",
-      "odds": -108,
-      "handle": 9,
-      "bets": 36,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 162.5",
-      "odds": -109,
-      "handle": 0,
-      "bets": 40,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Under 162.5",
-      "odds": -111,
-      "handle": 100,
-      "bets": 60,
-      "model_agrees": "True"
-     }
-    ]
-   },
-   "espn_id": "401911344",
-   "model": {
-    "margin": 8.36,
-    "total": 158.37,
-    "home_spread": -8.5
-   }
-  },
-  {
-   "event_id": "35247115",
-   "away": "Princeton",
-   "home": "Saint Marys",
-   "when": "Tue 12/29 \u00b7 10:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Saint Marys",
-      "odds": -1260,
-      "handle": 100,
-      "bets": 100,
-      "model_agrees": false
-     },
-     {
-      "label": "Princeton",
-      "odds": 840,
-      "handle": 0,
-      "bets": 0,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Saint Marys -14.5",
-      "odds": -105,
-      "handle": 96,
-      "bets": 64,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Princeton +14.5",
-      "odds": -115,
-      "handle": 4,
-      "bets": 36,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 151.5",
-      "odds": -113,
-      "handle": 82,
-      "bets": 54,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 151.5",
-      "odds": -107,
-      "handle": 18,
-      "bets": 46,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401917591",
-   "model": {
-    "margin": 14.42,
-    "total": 155.6,
-    "home_spread": -14.5
-   }
-  },
-  {
-   "event_id": "35247116",
-   "away": "Samford",
-   "home": "Alabama",
-   "when": "Tue 12/29 \u00b7 10:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Alabama",
-      "odds": -6900,
-      "handle": 24,
-      "bets": 97,
-      "model_agrees": false
-     },
-     {
-      "label": "Samford",
-      "odds": 2600,
-      "handle": 76,
-      "bets": 3,
-      "model_agrees": true
-     }
-    ],
-    "spread": [
-     {
-      "label": "Alabama -24.5",
-      "odds": -114,
-      "handle": 42,
-      "bets": 76,
-      "model_agrees": "False"
-     },
-     {
-      "label": "Samford +24.5",
-      "odds": -106,
-      "handle": 58,
-      "bets": 24,
-      "model_agrees": "True"
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 167.5",
-      "odds": -110,
-      "handle": 100,
-      "bets": 36,
-      "model_agrees": "True"
-     },
-     {
-      "label": "Under 167.5",
-      "odds": -110,
-      "handle": 0,
-      "bets": 64,
-      "model_agrees": "False"
-     }
-    ]
-   },
-   "espn_id": "401906768",
-   "model": {
-    "margin": 20.35,
-    "total": 171.94,
-    "home_spread": -20.5
-   }
-  },
-  {
    "event_id": "35247119",
    "away": "Yale",
    "home": "San Francisco",
@@ -260,15 +74,15 @@
      {
       "label": "San Francisco",
       "odds": -271,
-      "handle": 30,
-      "bets": 91,
+      "handle": 29,
+      "bets": 89,
       "model_agrees": false
      },
      {
       "label": "Yale",
       "odds": 220,
-      "handle": 70,
-      "bets": 9,
+      "handle": 71,
+      "bets": 11,
       "model_agrees": true
      }
     ],
@@ -276,14 +90,14 @@
      {
       "label": "San Francisco -6.5",
       "odds": -109,
-      "handle": 92,
+      "handle": 91,
       "bets": 53,
       "model_agrees": "False"
      },
      {
       "label": "Yale +6.5",
       "odds": -111,
-      "handle": 8,
+      "handle": 9,
       "bets": 47,
       "model_agrees": "True"
      }
@@ -293,14 +107,14 @@
       "label": "Over 138.5",
       "odds": -110,
       "handle": 13,
-      "bets": 37,
+      "bets": 40,
       "model_agrees": "False"
      },
      {
       "label": "Under 138.5",
       "odds": -110,
       "handle": 87,
-      "bets": 63,
+      "bets": 60,
       "model_agrees": "True"
      }
     ]
@@ -321,14 +135,14 @@
     "moneyline": [
      {
       "label": "Nevada",
-      "odds": -2500,
+      "odds": -2200,
       "handle": 100,
       "bets": 100,
       "model_agrees": false
      },
      {
       "label": "South Dakota State",
-      "odds": 1420,
+      "odds": 1300,
       "handle": 0,
       "bets": 0,
       "model_agrees": true
@@ -337,16 +151,16 @@
     "spread": [
      {
       "label": "Nevada -17.5",
-      "odds": -112,
+      "odds": -105,
       "handle": 1,
-      "bets": 37,
+      "bets": 40,
       "model_agrees": "False"
      },
      {
       "label": "South Dakota State +17.5",
-      "odds": -108,
+      "odds": -115,
       "handle": 99,
-      "bets": 63,
+      "bets": 60,
       "model_agrees": "True"
      }
     ],
@@ -400,15 +214,15 @@
      {
       "label": "Pepperdine -2.5",
       "odds": -110,
-      "handle": 91,
-      "bets": 70,
+      "handle": 92,
+      "bets": 67,
       "model_agrees": "False"
      },
      {
       "label": "Loyola Marymount +2.5",
       "odds": -110,
-      "handle": 9,
-      "bets": 30,
+      "handle": 8,
+      "bets": 33,
       "model_agrees": "True"
      }
     ],
@@ -417,14 +231,14 @@
       "label": "Over 148.5",
       "odds": -108,
       "handle": 93,
-      "bets": 40,
+      "bets": 50,
       "model_agrees": "False"
      },
      {
       "label": "Under 148.5",
       "odds": -112,
       "handle": 7,
-      "bets": 60,
+      "bets": 50,
       "model_agrees": "True"
      }
     ]
@@ -434,6 +248,192 @@
     "margin": -1.77,
     "total": 146.84,
     "home_spread": 2.0
+   }
+  },
+  {
+   "event_id": "35247113",
+   "away": "Air Force",
+   "home": "Utah",
+   "when": "Tue 12/29 \u00b7 10:10 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Utah",
+      "odds": -690,
+      "handle": 51,
+      "bets": 97,
+      "model_agrees": false
+     },
+     {
+      "label": "Air Force",
+      "odds": 510,
+      "handle": 49,
+      "bets": 3,
+      "model_agrees": true
+     }
+    ],
+    "spread": [
+     {
+      "label": "Utah -11.5",
+      "odds": -112,
+      "handle": 91,
+      "bets": 64,
+      "model_agrees": "False"
+     },
+     {
+      "label": "Air Force +11.5",
+      "odds": -108,
+      "handle": 9,
+      "bets": 36,
+      "model_agrees": "True"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 162.5",
+      "odds": -109,
+      "handle": 2,
+      "bets": 54,
+      "model_agrees": "False"
+     },
+     {
+      "label": "Under 162.5",
+      "odds": -111,
+      "handle": 98,
+      "bets": 46,
+      "model_agrees": "True"
+     }
+    ]
+   },
+   "espn_id": "401911344",
+   "model": {
+    "margin": 8.36,
+    "total": 158.37,
+    "home_spread": -8.5
+   }
+  },
+  {
+   "event_id": "35247115",
+   "away": "Princeton",
+   "home": "Saint Marys",
+   "when": "Tue 12/29 \u00b7 10:10 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Saint Marys",
+      "odds": -1080,
+      "handle": 100,
+      "bets": 100,
+      "model_agrees": true
+     },
+     {
+      "label": "Princeton",
+      "odds": 740,
+      "handle": 0,
+      "bets": 0,
+      "model_agrees": false
+     }
+    ],
+    "spread": [
+     {
+      "label": "Saint Marys -13.5",
+      "odds": -113,
+      "handle": 95,
+      "bets": 63,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Princeton +13.5",
+      "odds": -107,
+      "handle": 5,
+      "bets": 37,
+      "model_agrees": "False"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 152.5",
+      "odds": -110,
+      "handle": 83,
+      "bets": 63,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Under 152.5",
+      "odds": -110,
+      "handle": 17,
+      "bets": 38,
+      "model_agrees": "False"
+     }
+    ]
+   },
+   "espn_id": "401917591",
+   "model": {
+    "margin": 14.42,
+    "total": 155.6,
+    "home_spread": -14.5
+   }
+  },
+  {
+   "event_id": "35247116",
+   "away": "Samford",
+   "home": "Alabama",
+   "when": "Tue 12/29 \u00b7 10:10 PM ET",
+   "markets": {
+    "moneyline": [
+     {
+      "label": "Alabama",
+      "odds": -6900,
+      "handle": 24,
+      "bets": 97,
+      "model_agrees": false
+     },
+     {
+      "label": "Samford",
+      "odds": 2600,
+      "handle": 76,
+      "bets": 3,
+      "model_agrees": true
+     }
+    ],
+    "spread": [
+     {
+      "label": "Alabama -24.5",
+      "odds": -110,
+      "handle": 42,
+      "bets": 75,
+      "model_agrees": "False"
+     },
+     {
+      "label": "Samford +24.5",
+      "odds": -110,
+      "handle": 58,
+      "bets": 25,
+      "model_agrees": "True"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 167.5",
+      "odds": -113,
+      "handle": 100,
+      "bets": 46,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Under 167.5",
+      "odds": -107,
+      "handle": 0,
+      "bets": 54,
+      "model_agrees": "False"
+     }
+    ]
+   },
+   "espn_id": "401906768",
+   "model": {
+    "margin": 20.35,
+    "total": 171.94,
+    "home_spread": -20.5
    }
   }
  ]

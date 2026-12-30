@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-30T00:59:04.666885-05:00",
+ "updated": "2026-12-30T02:09:06.992177-05:00",
  "games": [
   {
    "id": "401918095",
@@ -157,7 +157,15 @@
     "markets": {},
     "blend": {}
    },
-   "sharp": {},
+   "sharp": {
+    "spread": {
+     "home": 0
+    },
+    "total": {
+     "over": 0,
+     "under": 0
+    }
+   },
    "passes": [],
    "picks": []
   },
@@ -236,7 +244,7 @@
     "name": "Georgian Court Lions",
     "short": "Georgian Court",
     "abbr": "GCTU",
-    "logo": "",
+    "logo": "https://a.espncdn.com/guid/dcbb33d6-fed4-3503-9b01-514a18c5553b/logos/default.png",
     "score": 56,
     "rank": null
    },
@@ -3929,14 +3937,14 @@
    },
    "sharp": {
     "moneyline": {
-     "home": 0
+     "home": 31
     },
     "spread": {
-     "home": -8
+     "home": -11
     },
     "total": {
-     "over": 0,
-     "under": 0
+     "over": -30,
+     "under": 30
     }
    },
    "passes": [],
@@ -6485,7 +6493,16 @@
      "weight": 0.7
     }
    },
-   "sharp": {},
+   "sharp": {
+    "moneyline": {
+     "home": 27,
+     "away": -27
+    },
+    "spread": {
+     "away": 0,
+     "home": 0
+    }
+   },
    "passes": [],
    "picks": [
     "401920958-spread"

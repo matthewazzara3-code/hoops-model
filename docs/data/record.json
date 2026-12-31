@@ -1,44 +1,44 @@
 {
  "overall": {
-  "w": 326,
-  "l": 312,
+  "w": 328,
+  "l": 316,
   "p": 0,
-  "units": -1.63,
-  "roi": -0.3,
-  "win_pct": 51.1,
+  "units": -3.84,
+  "roi": -0.6,
+  "win_pct": 50.9,
   "avg_clv": -0.0,
-  "clv_n": 638
+  "clv_n": 644
  },
  "by_market": {
-  "total": {
-   "w": 99,
-   "l": 99,
+  "spread": {
+   "w": 156,
+   "l": 163,
    "p": 0,
-   "units": -8.32,
-   "roi": -4.2,
-   "win_pct": 50.0,
-   "avg_clv": -0.08,
-   "clv_n": 198
+   "units": -20.22,
+   "roi": -6.3,
+   "win_pct": 48.9,
+   "avg_clv": 0.1,
+   "clv_n": 319
   },
   "moneyline": {
    "w": 72,
-   "l": 53,
+   "l": 54,
    "p": 0,
-   "units": 24.79,
-   "roi": 19.8,
-   "win_pct": 57.6,
+   "units": 23.79,
+   "roi": 18.9,
+   "win_pct": 57.1,
    "avg_clv": -0.15,
-   "clv_n": 125
+   "clv_n": 126
   },
-  "spread": {
-   "w": 155,
-   "l": 160,
+  "total": {
+   "w": 100,
+   "l": 99,
    "p": 0,
-   "units": -18.09,
-   "roi": -5.7,
-   "win_pct": 49.2,
-   "avg_clv": 0.1,
-   "clv_n": 315
+   "units": -7.41,
+   "roi": -3.7,
+   "win_pct": 50.3,
+   "avg_clv": -0.08,
+   "clv_n": 199
   }
  },
  "curve": [
@@ -206,52 +206,57 @@
    "date": "2026-12-30",
    "units": -1.63,
    "day": -1.67
+  },
+  {
+   "date": "2026-12-31",
+   "units": -3.84,
+   "day": -2.21
   }
  ],
- "pending": 23,
+ "pending": 19,
  "today": {
-  "w": 0,
-  "l": 0,
+  "w": 2,
+  "l": 4,
   "p": 0,
-  "units": 0,
-  "roi": 0.0,
-  "win_pct": 0.0,
-  "avg_clv": null,
-  "clv_n": 0,
+  "units": -2.21,
+  "roi": -36.9,
+  "win_pct": 33.3,
+  "avg_clv": 0.0,
+  "clv_n": 6,
   "date": "2026-12-31",
-  "pending": 23
+  "pending": 19
  },
  "model_sharp_agree": {
-  "w": 64,
-  "l": 61,
+  "w": 66,
+  "l": 62,
   "p": 0,
-  "units": 0.35,
-  "roi": 0.3,
-  "win_pct": 51.2,
+  "units": 1.13,
+  "roi": 0.9,
+  "win_pct": 51.6,
   "avg_clv": 0.03,
-  "clv_n": 125
+  "clv_n": 128
  },
  "sharp_sides": {
   "overall": {
-   "w": 154,
-   "l": 184,
+   "w": 158,
+   "l": 185,
    "p": 0,
-   "units": -44.09,
-   "roi": -13.0,
-   "win_pct": 45.6,
+   "units": -41.42,
+   "roi": -12.1,
+   "win_pct": 46.1,
    "avg_clv": -0.03,
-   "clv_n": 338
+   "clv_n": 343
   },
   "by_market": {
    "spread": {
-    "w": 154,
-    "l": 184,
+    "w": 158,
+    "l": 185,
     "p": 0,
-    "units": -44.09,
-    "roi": -13.0,
-    "win_pct": 45.6,
+    "units": -41.42,
+    "roi": -12.1,
+    "win_pct": 46.1,
     "avg_clv": -0.03,
-    "clv_n": 338
+    "clv_n": 343
    }
   },
   "pending": 14

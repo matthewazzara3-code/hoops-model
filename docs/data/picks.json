@@ -1,5 +1,28 @@
 [
  {
+  "market": "spread",
+  "side": "away",
+  "line": 32.5,
+  "odds": -112.0,
+  "p": 0.598,
+  "ev": 0.133,
+  "edge": 9.58,
+  "label": "Cornell +32.5",
+  "blend_line": 29.6,
+  "sharp": "agrees",
+  "moved": -1.0,
+  "id": "401924727-spread",
+  "game_id": "401924727",
+  "date": "2026-12-31",
+  "made_at": "2026-12-31T16:19:01.442409-05:00",
+  "tip": "2027-01-01T01:00Z",
+  "matchup": "Cornell @ Gonzaga",
+  "model_version": "1.2",
+  "model_line": -23.0,
+  "close_line": 32.5,
+  "close_odds": -112.0
+ },
+ {
   "market": "moneyline",
   "side": "away",
   "line": null,
@@ -20,7 +43,7 @@
   "model_version": "1.2",
   "model_line": 0.624,
   "close_line": null,
-  "close_odds": -136.0
+  "close_odds": -149.0
  },
  {
   "market": "total",
@@ -42,8 +65,8 @@
   "matchup": "UC Irvine @ Long Beach St",
   "model_version": "1.2",
   "model_line": 148.75,
-  "close_line": 143.5,
-  "close_odds": -111.0
+  "close_line": 144.5,
+  "close_odds": -104.0
  },
  {
   "market": "spread",
@@ -65,8 +88,8 @@
   "matchup": "Western KY @ Kennesaw St",
   "model_version": "1.2",
   "model_line": -4.0,
-  "close_line": 2.5,
-  "close_odds": -112.0
+  "close_line": 1.5,
+  "close_odds": -111.0
  },
  {
   "market": "total",
@@ -88,8 +111,8 @@
   "matchup": "Western KY @ Kennesaw St",
   "model_version": "1.2",
   "model_line": 153.09,
-  "close_line": 158.5,
-  "close_odds": -110.0
+  "close_line": 157.5,
+  "close_odds": -112.0
  },
  {
   "market": "spread",
@@ -112,7 +135,7 @@
   "model_version": "1.2",
   "model_line": -15.0,
   "close_line": -6.5,
-  "close_odds": -111.0
+  "close_odds": -115.0
  },
  {
   "market": "total",
@@ -134,8 +157,8 @@
   "matchup": "Cal Poly @ UC Riverside",
   "model_version": "1.2",
   "model_line": 155.05,
-  "close_line": 160.5,
-  "close_odds": -110.0
+  "close_line": 162.5,
+  "close_odds": -113.0
  },
  {
   "market": "total",
@@ -158,7 +181,30 @@
   "model_version": "1.2",
   "model_line": 148.91,
   "close_line": 139.5,
-  "close_odds": -111.0
+  "close_odds": -108.0
+ },
+ {
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "odds": -120.0,
+  "p": 0.577,
+  "ev": 0.057,
+  "edge": 0.113,
+  "label": "UC Riverside ML",
+  "blend_line": 0.577,
+  "sharp": null,
+  "moved": 0.005,
+  "id": "401917386-moneyline",
+  "game_id": "401917386",
+  "date": "2026-12-31",
+  "made_at": "2026-12-31T16:19:01.442409-05:00",
+  "tip": "2026-12-31T22:00Z",
+  "matchup": "Cal Poly @ UC Riverside",
+  "model_version": "1.2",
+  "model_line": 0.634,
+  "close_line": null,
+  "close_odds": -120.0
  },
  {
   "market": "spread",
@@ -203,7 +249,7 @@
   "matchup": "E Kentucky @ West Florida",
   "model_version": "1.2",
   "model_line": 153.24,
-  "close_line": 146.5,
+  "close_line": 148.5,
   "close_odds": -110.0
  },
  {
@@ -227,7 +273,7 @@
   "model_version": "1.2",
   "model_line": 0.624,
   "close_line": null,
-  "close_odds": -117.0
+  "close_odds": -112.0
  },
  {
   "market": "total",
@@ -342,7 +388,11 @@
   "model_version": "1.2",
   "model_line": -10.0,
   "close_line": -5.5,
-  "close_odds": -112.0
+  "close_odds": -112.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UNA 73, BELL 63",
+  "clv": 0.0
  },
  {
   "market": "moneyline",
@@ -365,7 +415,11 @@
   "model_version": "1.2",
   "model_line": 0.815,
   "close_line": null,
-  "close_odds": -220.0
+  "close_odds": -220.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "UNA 73, BELL 63",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -388,7 +442,11 @@
   "model_version": "1.2",
   "model_line": -11.5,
   "close_line": -6.5,
-  "close_odds": -115.0
+  "close_odds": -115.0,
+  "result": "W",
+  "units": 0.87,
+  "final": "APSU 70, QUC 86",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -480,7 +538,11 @@
   "model_version": "1.2",
   "model_line": -14.5,
   "close_line": -7.5,
-  "close_odds": -118.0
+  "close_odds": -118.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "TROY 85, APP 75",
+  "clv": 0.0
  },
  {
   "market": "total",
@@ -503,7 +565,11 @@
   "model_version": "1.2",
   "model_line": 141.4,
   "close_line": 135.5,
-  "close_odds": -109.0
+  "close_odds": -109.0,
+  "result": "W",
+  "units": 0.917,
+  "final": "TROY 85, APP 75",
+  "clv": 0.0
  },
  {
   "market": "spread",
@@ -526,7 +592,11 @@
   "model_version": "1.2",
   "model_line": -12.5,
   "close_line": -7.5,
-  "close_odds": -107.0
+  "close_odds": -107.0,
+  "result": "L",
+  "units": -1.0,
+  "final": "MONM 54, STBK 56",
+  "clv": 0.0
  },
  {
   "market": "total",

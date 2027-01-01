@@ -1,446 +1,68 @@
 {
- "updated": "2027-01-01T02:33:16.833718-05:00",
+ "updated": "2027-01-01T16:39:35.413902-05:00",
  "error": null,
  "games": [
   {
-   "event_id": "35277671",
-   "away": "Saint Peters",
-   "home": "Quinnipiac",
-   "when": "Fri 1/1 \u00b7 2:00 PM ET",
+   "event_id": "35277676",
+   "away": "Charleston Southern",
+   "home": "Longwood",
+   "when": "Fri 1/1 \u00b7 5:00 PM ET",
    "markets": {
     "moneyline": [
      {
-      "label": "Quinnipiac",
-      "odds": -168,
-      "handle": 99,
-      "bets": 85
+      "label": "Longwood",
+      "odds": -191,
+      "handle": 85,
+      "bets": 45,
+      "model_agrees": true
      },
      {
-      "label": "Saint Peters",
-      "odds": 138,
-      "handle": 1,
-      "bets": 15
+      "label": "Charleston Southern",
+      "odds": 157,
+      "handle": 15,
+      "bets": 55,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
-      "label": "Quinnipiac -3.5",
+      "label": "Longwood -4.5",
       "odds": -110,
-      "handle": 100,
-      "bets": 100
+      "handle": 86,
+      "bets": 65,
+      "model_agrees": "True"
      },
      {
-      "label": "Saint Peters +3.5",
-      "odds": -109,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 130.5",
-      "odds": -114,
-      "handle": 0,
-      "bets": 50
-     },
-     {
-      "label": "Under 130.5",
-      "odds": -106,
-      "handle": 100,
-      "bets": 50
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277670",
-   "away": "Niagara",
-   "home": "Sacred Heart",
-   "when": "Fri 1/1 \u00b7 2:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Sacred Heart",
-      "odds": -197,
-      "handle": 70,
-      "bets": 63
-     },
-     {
-      "label": "Niagara",
-      "odds": 162,
-      "handle": 30,
-      "bets": 37
-     }
-    ],
-    "spread": [
-     {
-      "label": "Sacred Heart -4.5",
-      "odds": -115,
-      "handle": 53,
-      "bets": 88
-     },
-     {
-      "label": "Niagara +4.5",
-      "odds": -105,
-      "handle": 47,
-      "bets": 13
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 153.5",
-      "odds": -107,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Under 153.5",
-      "odds": -113,
-      "handle": 100,
-      "bets": 100
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277667",
-   "away": "Canisius",
-   "home": "Marist",
-   "when": "Fri 1/1 \u00b7 2:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Marist",
-      "odds": -790,
-      "handle": 100,
-      "bets": 91
-     },
-     {
-      "label": "Canisius",
-      "odds": 575,
-      "handle": 0,
-      "bets": 9
-     }
-    ],
-    "spread": [
-     {
-      "label": "Marist -12.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Canisius +12.5",
-      "odds": -106,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 131.5",
-      "odds": -107,
-      "handle": 94,
-      "bets": 67
-     },
-     {
-      "label": "Under 131.5",
-      "odds": -113,
-      "handle": 6,
-      "bets": 33
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277669",
-   "away": "Merrimack",
-   "home": "Manhattan",
-   "when": "Fri 1/1 \u00b7 2:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Manhattan",
-      "odds": 141,
-      "handle": 83,
-      "bets": 39
-     },
-     {
-      "label": "Merrimack",
-      "odds": -171,
-      "handle": 17,
-      "bets": 61
-     }
-    ],
-    "spread": [
-     {
-      "label": "Merrimack -3.5",
-      "odds": -116,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Manhattan +3.5",
-      "odds": -104,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 133.5",
-      "odds": -114,
-      "handle": 10,
-      "bets": 67
-     },
-     {
-      "label": "Under 133.5",
-      "odds": -106,
-      "handle": 90,
-      "bets": 33
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277668",
-   "away": "Gardner-Webb",
-   "home": "Winthrop",
-   "when": "Fri 1/1 \u00b7 2:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Winthrop",
-      "odds": -223,
-      "handle": 89,
-      "bets": 88
-     },
-     {
-      "label": "Gardner-Webb",
-      "odds": 182,
-      "handle": 11,
-      "bets": 13
-     }
-    ],
-    "spread": [
-     {
-      "label": "Winthrop -5.5",
-      "odds": -112,
-      "handle": 7,
-      "bets": 50
-     },
-     {
-      "label": "Gardner-Webb +5.5",
-      "odds": -108,
-      "handle": 93,
-      "bets": 50
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 157.5",
-      "odds": -107,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Under 157.5",
-      "odds": -113,
-      "handle": 100,
-      "bets": 100
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277672",
-   "away": "UNC Asheville",
-   "home": "USC Upstate",
-   "when": "Fri 1/1 \u00b7 2:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "USC Upstate",
-      "odds": -116,
-      "handle": 67,
-      "bets": 54
-     },
-     {
-      "label": "UNC Asheville",
-      "odds": -104,
-      "handle": 33,
-      "bets": 46
-     }
-    ],
-    "spread": [
-     {
-      "label": "USC Upstate -1.5",
-      "odds": -105,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "UNC Asheville +1.5",
-      "odds": -115,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277673",
-   "away": "Iona",
-   "home": "Siena",
-   "when": "Fri 1/1 \u00b7 3:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Siena",
-      "odds": -375,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Iona",
-      "odds": 297,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Siena -8.5",
-      "odds": -109,
-      "handle": 100,
-      "bets": 90
-     },
-     {
-      "label": "Iona +8.5",
-      "odds": -111,
-      "handle": 0,
-      "bets": 10
+      "label": "Charleston Southern +4.5",
+      "odds": -110,
+      "handle": 14,
+      "bets": 35,
+      "model_agrees": "False"
      }
     ],
     "total": [
      {
       "label": "Over 162.5",
-      "odds": -107,
-      "handle": 0,
-      "bets": 0
+      "odds": -113,
+      "handle": 31,
+      "bets": 45,
+      "model_agrees": "False"
      },
      {
       "label": "Under 162.5",
-      "odds": -113,
-      "handle": 100,
-      "bets": 100
+      "odds": -107,
+      "handle": 69,
+      "bets": 55,
+      "model_agrees": "True"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277674",
-   "away": "Drake",
-   "home": "Murray State",
-   "when": "Fri 1/1 \u00b7 4:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Murray State",
-      "odds": -1820,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Drake",
-      "odds": 1120,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Murray State -16.5",
-      "odds": -108,
-      "handle": 97,
-      "bets": 67
-     },
-     {
-      "label": "Drake +16.5",
-      "odds": -112,
-      "handle": 3,
-      "bets": 33
-     }
-    ],
-    "total": [
-     {
-      "label": "Over 153.5",
-      "odds": -114,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Under 153.5",
-      "odds": -106,
-      "handle": 0,
-      "bets": 0
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277675",
-   "away": "Presbyterian",
-   "home": "Radford",
-   "when": "Fri 1/1 \u00b7 4:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Radford",
-      "odds": -131,
-      "handle": 100,
-      "bets": 100
-     },
-     {
-      "label": "Presbyterian",
-      "odds": 109,
-      "handle": 0,
-      "bets": 0
-     }
-    ],
-    "spread": [
-     {
-      "label": "Radford -1.5",
-      "odds": -116,
-      "handle": 0,
-      "bets": 0
-     },
-     {
-      "label": "Presbyterian +1.5",
-      "odds": -104,
-      "handle": 100,
-      "bets": 100
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401924031",
+   "model": {
+    "margin": 5.71,
+    "total": 161.79,
+    "home_spread": -5.5
+   }
   },
   {
    "event_id": "35277677",
@@ -451,72 +73,58 @@
     "moneyline": [
      {
       "label": "Belmont",
-      "odds": -107,
-      "handle": 93,
-      "bets": 73
+      "odds": 101,
+      "handle": 71,
+      "bets": 45,
+      "model_agrees": true
      },
      {
       "label": "Illinois Chicago",
-      "odds": -113,
-      "handle": 7,
-      "bets": 27
+      "odds": -122,
+      "handle": 29,
+      "bets": 55,
+      "model_agrees": true
      }
     ],
     "spread": [
      {
       "label": "Illinois Chicago -1.5",
-      "odds": -106,
-      "handle": 1,
-      "bets": 50
+      "odds": -112,
+      "handle": 10,
+      "bets": 30,
+      "model_agrees": "True"
      },
      {
       "label": "Belmont +1.5",
-      "odds": -114,
-      "handle": 99,
-      "bets": 50
-     }
-    ]
-   },
-   "espn_id": null,
-   "model": null
-  },
-  {
-   "event_id": "35277676",
-   "away": "Charleston Southern",
-   "home": "Longwood",
-   "when": "Fri 1/1 \u00b7 5:00 PM ET",
-   "markets": {
-    "moneyline": [
-     {
-      "label": "Longwood",
-      "odds": -220,
-      "handle": 100,
-      "bets": 88
-     },
-     {
-      "label": "Charleston Southern",
-      "odds": 180,
-      "handle": 0,
-      "bets": 13
+      "odds": -108,
+      "handle": 90,
+      "bets": 70,
+      "model_agrees": "True"
      }
     ],
-    "spread": [
+    "total": [
      {
-      "label": "Longwood -5.5",
-      "odds": -111,
-      "handle": 100,
-      "bets": 100
+      "label": "Over 134.5",
+      "odds": -106,
+      "handle": 84,
+      "bets": 50,
+      "model_agrees": "True"
      },
      {
-      "label": "Charleston Southern +5.5",
-      "odds": -109,
-      "handle": 0,
-      "bets": 0
+      "label": "Under 134.5",
+      "odds": -115,
+      "handle": 16,
+      "bets": 50,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401922527",
+   "model": {
+    "margin": 2.11,
+    "total": 137.18,
+    "home_spread": -2.0
+   }
   },
   {
    "event_id": "35277678",
@@ -527,34 +135,58 @@
     "moneyline": [
      {
       "label": "Rider",
-      "odds": 366,
-      "handle": 0,
-      "bets": 0
+      "odds": 351,
+      "handle": 5,
+      "bets": 6,
+      "model_agrees": true
      },
      {
       "label": "Fairfield",
-      "odds": -471,
-      "handle": 100,
-      "bets": 100
+      "odds": -450,
+      "handle": 95,
+      "bets": 94,
+      "model_agrees": false
      }
     ],
     "spread": [
      {
       "label": "Fairfield -9.5",
-      "odds": -107,
-      "handle": 100,
-      "bets": 100
+      "odds": -104,
+      "handle": 35,
+      "bets": 57,
+      "model_agrees": "False"
      },
      {
       "label": "Rider +9.5",
-      "odds": -113,
-      "handle": 0,
-      "bets": 0
+      "odds": -116,
+      "handle": 65,
+      "bets": 43,
+      "model_agrees": "True"
+     }
+    ],
+    "total": [
+     {
+      "label": "Over 138.5",
+      "odds": -109,
+      "handle": 22,
+      "bets": 38,
+      "model_agrees": "True"
+     },
+     {
+      "label": "Under 138.5",
+      "odds": -111,
+      "handle": 78,
+      "bets": 62,
+      "model_agrees": "False"
      }
     ]
    },
-   "espn_id": null,
-   "model": null
+   "espn_id": "401924768",
+   "model": {
+    "margin": -5.71,
+    "total": 140.39,
+    "home_spread": 5.5
+   }
   }
  ]
 }

@@ -1,24 +1,24 @@
 {
  "overall": {
-  "w": 334,
+  "w": 335,
   "l": 329,
   "p": 0,
-  "units": -11.71,
-  "roi": -1.8,
-  "win_pct": 50.4,
+  "units": -10.78,
+  "roi": -1.6,
+  "win_pct": 50.5,
   "avg_clv": 0.0,
-  "clv_n": 663
+  "clv_n": 664
  },
  "by_market": {
   "spread": {
-   "w": 157,
+   "w": 158,
    "l": 168,
    "p": 0,
-   "units": -24.29,
-   "roi": -7.5,
-   "win_pct": 48.3,
+   "units": -23.36,
+   "roi": -7.2,
+   "win_pct": 48.5,
    "avg_clv": 0.1,
-   "clv_n": 325
+   "clv_n": 326
   },
   "moneyline": {
    "w": 74,
@@ -211,20 +211,25 @@
    "date": "2026-12-31",
    "units": -11.71,
    "day": -10.08
+  },
+  {
+   "date": "2027-01-01",
+   "units": -10.78,
+   "day": 0.93
   }
  ],
- "pending": 1,
+ "pending": 0,
  "today": {
-  "w": 0,
+  "w": 1,
   "l": 0,
   "p": 0,
-  "units": 0,
-  "roi": 0.0,
-  "win_pct": 0.0,
-  "avg_clv": null,
-  "clv_n": 0,
+  "units": 0.93,
+  "roi": 92.6,
+  "win_pct": 100.0,
+  "avg_clv": 0.0,
+  "clv_n": 1,
   "date": "2027-01-01",
-  "pending": 1
+  "pending": 0
  },
  "model_sharp_agree": {
   "w": 66,
